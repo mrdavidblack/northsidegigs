@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-11-29T00:19:00.120Z",
+ "generatedAt": "2026-11-29T13:59:10.404Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 33,
+   "count": 30,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 44,
+    "fetched": 41,
     "failed": [],
-    "ticketLinks": 41,
+    "ticketLinks": 38,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -26,31 +26,31 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 23,
+    "fetched": 27,
     "failed": [],
-    "ticketLinks": 16,
+    "ticketLinks": 18,
     "noEventData": [
-     "https://theoldbar.oztix.com.au/outlet/event/9a4c6fb4-9e9f-4a87-ad0f-d984bc787507",
      "https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387",
+     "https://theoldbar.oztix.com.au/outlet/event/9a4c6fb4-9e9f-4a87-ad0f-d984bc787507",
      "https://theoldbar.oztix.com.au/outlet/event/78523c6d-ecd6-4d79-9e03-53c716fcb35c"
     ],
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/9a4c6fb4-9e9f-4a87-ad0f-d984bc787507"
+     "200 https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387"
     ]
    }
   },
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 36,
+   "count": 32,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 67,
+    "fetched": 63,
     "failed": [],
-    "ticketLinks": 64,
+    "ticketLinks": 60,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,25 +62,25 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 26,
+   "count": 25,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 54,
+    "fetched": 53,
     "failed": [],
-    "ticketLinks": 52,
+    "ticketLinks": 51,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
      "200 (rendered) https://northcotesocialclub.com/gigs/",
-     "200 https://tickets.northcotesocialclub.com/outlet/event/92afd542-0164-4b96-b817-5646f8e6a24a"
+     "200 https://tickets.northcotesocialclub.com/outlet/event/bba528e5-784d-4e09-8b3b-9cfe4f6dc949"
     ]
    }
   },
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 19,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -98,47 +98,47 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 9,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 11,
+    "fetched": 10,
     "failed": [],
-    "ticketLinks": 10,
+    "ticketLinks": 9,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
-     "200 https://johncurtinhotel.oztix.com.au/outlet/event/57c822c7-dc9d-4efc-8790-3e0e63894026",
-     "200 https://johncurtinhotel.oztix.com.au/outlet/event/e5251cae-d21e-44c1-b5f4-e292d36eea5b"
+     "200 https://johncurtinhotel.oztix.com.au/outlet/event/e5251cae-d21e-44c1-b5f4-e292d36eea5b",
+     "200 https://johncurtinhotel.oztix.com.au/outlet/event/5252a830-5f9c-46b3-8c95-872c80ed59dd"
     ]
    }
   },
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 47,
+   "count": 45,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 67,
+    "fetched": 65,
     "failed": [],
-    "ticketLinks": 66,
+    "ticketLinks": 64,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/d823c515-c812-4f5e-b10b-32e7cead8422",
-     "200 https://tickets.oztix.com.au/outlet/event/7eb17602-3b14-4cf4-8b3f-e3183385f86d"
+     "200 https://tickets.oztix.com.au/outlet/event/488bbe14-833c-4c58-bba4-71d014f627d7",
+     "200 https://tickets.oztix.com.au/outlet/event/b50a003d-3f92-4671-963a-d9827f8ee17c"
     ]
    }
   },
   {
    "id": "cactus",
    "name": "Cactus Room",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 17,
+    "fetched": 18,
     "failed": [],
     "ticketLinks": 13,
     "noEventData": [
@@ -156,7 +156,7 @@
   {
    "id": "baropen",
    "name": "Bar Open",
-   "count": 17,
+   "count": 15,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
@@ -173,7 +173,7 @@
   {
    "id": "lulie",
    "name": "Lulie Tavern",
-   "count": 7,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -207,61 +207,59 @@
   {
    "id": "bergy",
    "name": "Bergy Bandroom",
-   "count": 22,
-   "keptFromLastRun": false,
+   "count": 21,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 25,
+    "fetched": 1,
     "failed": [],
-    "ticketLinks": 24,
+    "ticketLinks": 0,
     "noEventData": [],
     "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/",
-     "200 https://tickets.oztix.com.au/outlet/event/aaf501b7-cfb9-4398-9375-2f3f0c4638c8",
-     "200 https://tickets.oztix.com.au/outlet/event/63a5f452-a9c3-4107-9c6b-dcabbb287b85"
+     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
     ]
    }
   },
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 14,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 18,
+    "fetched": 17,
     "failed": [],
-    "ticketLinks": 17,
+    "ticketLinks": 16,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=252939",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=253824"
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=253824",
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=251774"
     ]
    }
   },
   {
    "id": "smith",
    "name": "Smith St Hotel",
-   "count": 9,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 25,
+    "fetched": 23,
     "failed": [],
-    "ticketLinks": 12,
+    "ticketLinks": 11,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
-     "200 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-deepa-solar-suite/203",
-     "200 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-deepa-solar-suite/203020"
+     "200 (alt) https://alternate.moshtix.com.au/v2/event/ctrl-alt-pop/202526",
+     "200 https://www.moshtix.com.au/v2/event/ctrl-alt-pop/202526"
     ]
    }
   },
   {
    "id": "howler",
    "name": "Howler",
-   "count": 19,
+   "count": 18,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -294,11 +292,11 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 21,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 21,
     "failed": [
      "404 https://events.humanitix.com/summer-s-call-quiet-essence-live-with-calder-park-and-the-mor"
     ],
@@ -306,19 +304,19 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://nighthawksbar.com.au/allgigs?format=json",
-     "200 https://events.humanitix.com/mopoke-nighthawks-bar-nov-29",
-     "200 https://events.humanitix.com/sad-bots-the-clags-soft-taco"
+     "200 https://events.humanitix.com/sad-bots-the-clags-soft-taco",
+     "200 https://events.humanitix.com/sugargum-lemonade-single-launch"
     ]
    }
   },
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 16,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 25,
+    "fetched": 24,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
@@ -329,8 +327,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/rachel-clarksep-pwg9d-296zw-anlx8",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec"
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec",
+     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
     ]
    }
   },
@@ -355,7 +353,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 14,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -371,18 +369,18 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 15,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 16,
+    "fetched": 14,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/11/29/beer-garden-gabe-fatin-and-",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/9/28/fine-and-good-life-drawing-e"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/10/7/tinky-tuesday-4gmlk-43r37-g8",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/2/harper-dawsons-collection-of"
     ]
    }
   },
@@ -407,7 +405,7 @@
   {
    "id": "deserthighways",
    "name": "Desert Highways",
-   "count": 5,
+   "count": 4,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -441,25 +439,25 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 39,
+   "count": 37,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 46,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://events.humanitix.com/alice-and-jackson-hurwood-live-in-concert",
-     "200 https://wesleyanne.com.au/events/tony-j-king-2868a-ps3r5-ksg4c-3d8yj-bzswd-ycjah-hmzrg-dkx"
+     "200 https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l",
+     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 11,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -475,18 +473,18 @@
   {
    "id": "lomond",
    "name": "The Lomond Hotel",
-   "count": 11,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 42,
+    "fetched": 30,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.lomondhotel.com.au/events",
-     "200 https://www.lomondhotel.com.au/node/802",
-     "200 https://www.eventbrite.com.au/e/lowie-live-presents-the-cartridge-family-tickets-200385443"
+     "200 https://www.lomondhotel.com.au/node/810",
+     "200 https://www.eventbrite.com.au/e/lowie-live-presents-sweet-felicia-the-honeytones-tickets-2"
     ]
    }
   },
@@ -509,18 +507,18 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 44,
+   "count": 41,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 133,
+    "fetched": 127,
     "failed": [],
-    "ticketLinks": 66,
+    "ticketLinks": 63,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "200 (alt) https://alternate.moshtix.com.au/v2/event/a-little-bit-of-hope-an-afternoon-with",
-     "200 https://www.moshtix.com.au/v2/event/a-little-bit-of-hope-an-afternoon-with-the-brunswick-w"
+     "200 (alt) https://alternate.moshtix.com.au/v2/event/tsitsanis-bellou-a-legacy-in-song/1976",
+     "200 https://www.moshtix.com.au/v2/event/tsitsanis-bellou-a-legacy-in-song/197613"
     ]
    }
   },
@@ -545,7 +543,7 @@
   {
    "id": "baddecisions",
    "name": "Bad Decisions Bar",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -562,7 +560,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -610,7 +608,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 19,
+   "count": 17,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -626,25 +624,25 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 17,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 21,
+    "fetched": 19,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 18,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
-     "200 https://tickets.oztix.com.au/outlet/event/d205a112-ffc1-40a0-8459-a9f3e159a7bb",
-     "200 https://tickets.oztix.com.au/outlet/event/28e36934-8c97-4b0f-b3ed-1be66df6fc45"
+     "200 https://tickets.oztix.com.au/outlet/event/dc385bd2-1c6f-4a1c-b12d-03e81471f34a",
+     "200 https://tickets.oztix.com.au/outlet/event/01d3ffc0-7f34-4b50-becc-a69b9603bb91"
     ]
    }
   },
   {
    "id": "thornburylocal",
    "name": "Thornbury Local",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
