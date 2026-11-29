@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T13:55:58.422Z",
+ "generatedAt": "2026-11-29T00:19:00.120Z",
  "venues": [
   {
    "id": "tote",
@@ -84,17 +84,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 58,
+    "fetched": 52,
     "failed": [],
-    "ticketLinks": 27,
-    "noEventData": [
-     "https://tickets.oztix.com.au/outlet/event/3f2a0903-f2b3-41f0-87cf-e714d18bc41e",
-     "https://tickets.oztix.com.au/outlet/event/92c9e707-4bd8-4bd3-b925-7bca5c74d300"
-    ],
+    "ticketLinks": 25,
+    "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-249772"
+     "200 https://evelynhotel.com.au/events/event-254671"
     ]
    }
   },
@@ -250,14 +247,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 27,
+    "fetched": 25,
     "failed": [],
-    "ticketLinks": 13,
+    "ticketLinks": 12,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
-     "200 (alt) https://alternate.moshtix.com.au/v2/event/bennys-not-so-open-air-melbourne-ft-c1",
-     "200 https://www.moshtix.com.au/v2/event/bennys-not-so-open-air-melbourne-ft-c100/203036"
+     "200 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-deepa-solar-suite/203",
+     "200 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-deepa-solar-suite/203020"
     ]
    }
   },
@@ -281,7 +278,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -410,7 +407,7 @@
   {
    "id": "deserthighways",
    "name": "Desert Highways",
-   "count": 4,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
