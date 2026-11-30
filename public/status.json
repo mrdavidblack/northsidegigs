@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T01:12:54.882Z",
+ "generatedAt": "2026-11-30T16:38:37.481Z",
  "venues": [
   {
    "id": "tote",
@@ -22,7 +22,7 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 13,
+   "count": 14,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 32,
+   "count": 34,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 63,
+    "fetched": 61,
     "failed": [],
-    "ticketLinks": 60,
+    "ticketLinks": 58,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,18 +62,18 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 25,
+   "count": 26,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 54,
+    "fetched": 55,
     "failed": [],
-    "ticketLinks": 52,
+    "ticketLinks": 53,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
      "200 (rendered) https://northcotesocialclub.com/gigs/",
-     "200 https://tickets.northcotesocialclub.com/outlet/event/bba528e5-784d-4e09-8b3b-9cfe4f6dc949"
+     "200 https://tickets.northcotesocialclub.com/outlet/event/7fd6d38b-436b-4b7e-9f11-3856b9250ee2"
     ]
    }
   },
@@ -116,18 +116,18 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 45,
+   "count": 48,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 65,
+    "fetched": 69,
     "failed": [],
-    "ticketLinks": 64,
+    "ticketLinks": 68,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/488bbe14-833c-4c58-bba4-71d014f627d7",
-     "200 https://tickets.oztix.com.au/outlet/event/b50a003d-3f92-4671-963a-d9827f8ee17c"
+     "200 https://tickets.oztix.com.au/outlet/event/b50a003d-3f92-4671-963a-d9827f8ee17c",
+     "200 https://tickets.oztix.com.au/outlet/event/c2b928c9-24ed-480d-993e-5a7c5694b569"
     ]
    }
   },
@@ -190,7 +190,7 @@
   {
    "id": "croxton",
    "name": "The Croxton Bandroom",
-   "count": 4,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -311,13 +311,12 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 21,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 38,
     "failed": [
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec"
@@ -326,7 +325,7 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec",
+     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec",
      "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
     ]
    }
@@ -352,7 +351,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 13,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -442,21 +441,21 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 46,
+    "fetched": 45,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l",
-     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma"
+     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma",
+     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 10,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -506,11 +505,11 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 42,
+   "count": 44,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 129,
+    "fetched": 127,
     "failed": [],
     "ticketLinks": 64,
     "noEventData": [],
@@ -533,9 +532,9 @@
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
-     "200 https://www.uptownjazzcafe.com/nov.php",
      "200 https://www.uptownjazzcafe.com/dec.php",
-     "200 https://www.uptownjazzcafe.com/jan.php"
+     "200 https://www.uptownjazzcafe.com/jan.php",
+     "200 https://www.uptownjazzcafe.com/feb.php"
     ]
    }
   },
@@ -607,7 +606,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 17,
+   "count": 25,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
