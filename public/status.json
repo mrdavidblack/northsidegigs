@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-11-29T13:59:10.404Z",
+ "generatedAt": "2026-11-30T01:12:54.882Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 30,
+   "count": 40,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 41,
+    "fetched": 51,
     "failed": [],
-    "ticketLinks": 38,
+    "ticketLinks": 48,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -22,22 +22,22 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 9,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 27,
     "failed": [],
-    "ticketLinks": 18,
+    "ticketLinks": 20,
     "noEventData": [
-     "https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387",
      "https://theoldbar.oztix.com.au/outlet/event/9a4c6fb4-9e9f-4a87-ad0f-d984bc787507",
+     "https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387",
      "https://theoldbar.oztix.com.au/outlet/event/78523c6d-ecd6-4d79-9e03-53c716fcb35c"
     ],
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387"
+     "200 https://theoldbar.oztix.com.au/outlet/event/4d7327be-3fd5-4085-a0a9-23474af593a3"
     ]
    }
   },
@@ -66,9 +66,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 53,
+    "fetched": 54,
     "failed": [],
-    "ticketLinks": 51,
+    "ticketLinks": 52,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
@@ -156,17 +156,18 @@
   {
    "id": "baropen",
    "name": "Bar Open",
-   "count": 15,
-   "keptFromLastRun": true,
+   "count": 18,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 2,
+    "fetched": 22,
     "failed": [],
-    "ticketLinks": 0,
+    "ticketLinks": 20,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/"
+     "200 (rendered) https://baropen.com.au/",
+     "200 https://baropen.oztix.com.au/outlet/event/a4c7e7c7-7854-4b55-b276-063b2bdd23b1"
     ]
    }
   },
@@ -211,13 +212,11 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
-    ]
+    "firstFetches": []
    }
   },
   {
@@ -312,11 +311,11 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 15,
+   "count": 21,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 24,
+    "fetched": 37,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
@@ -507,13 +506,13 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 41,
+   "count": 42,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 127,
+    "fetched": 129,
     "failed": [],
-    "ticketLinks": 63,
+    "ticketLinks": 64,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -624,13 +623,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 15,
+   "count": 16,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 19,
+    "fetched": 20,
     "failed": [],
-    "ticketLinks": 18,
+    "ticketLinks": 19,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
@@ -643,7 +642,7 @@
    "id": "thornburylocal",
    "name": "Thornbury Local",
    "count": 9,
-   "keptFromLastRun": true,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 1,
