@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T08:55:57.071Z",
+ "generatedAt": "2026-12-01T23:30:11.202Z",
  "venues": [
   {
    "id": "tote",
@@ -26,9 +26,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 27,
+    "fetched": 25,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 19,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/9a4c6fb4-9e9f-4a87-ad0f-d984bc787507",
      "https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387",
@@ -48,9 +48,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 63,
+    "fetched": 61,
     "failed": [],
-    "ticketLinks": 60,
+    "ticketLinks": 58,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,7 +62,7 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 27,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -120,14 +120,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 69,
+    "fetched": 68,
     "failed": [],
-    "ticketLinks": 68,
+    "ticketLinks": 67,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/b50a003d-3f92-4671-963a-d9827f8ee17c",
-     "200 https://tickets.oztix.com.au/outlet/event/c2b928c9-24ed-480d-993e-5a7c5694b569"
+     "200 https://tickets.oztix.com.au/outlet/event/c2b928c9-24ed-480d-993e-5a7c5694b569",
+     "200 https://tickets.oztix.com.au/outlet/event/ec5dc6be-9c38-4ced-9dae-2eee230c0251"
     ]
    }
   },
@@ -236,18 +236,18 @@
   {
    "id": "smith",
    "name": "Smith St Hotel",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 23,
+    "fetched": 25,
     "failed": [],
-    "ticketLinks": 11,
+    "ticketLinks": 12,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
-     "200 (alt) https://alternate.moshtix.com.au/v2/event/ctrl-alt-pop/202526",
-     "200 https://www.moshtix.com.au/v2/event/ctrl-alt-pop/202526"
+     "200 (alt) https://alternate.moshtix.com.au/v2/event/nani-nani-w-sleepazoid-the-empty-threa",
+     "200 https://www.moshtix.com.au/v2/event/nani-nani-w-sleepazoid-the-empty-threats-horse-linen-c"
     ]
    }
   },
@@ -307,11 +307,11 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 22,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 38,
+    "fetched": 37,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
@@ -321,8 +321,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-1st-dec",
-     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
+     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe-rz6a5"
     ]
    }
   },
@@ -347,7 +347,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 17,
+   "count": 16,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -373,8 +373,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/10/7/tinky-tuesday-4gmlk-43r37-g8",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/2/harper-dawsons-collection-of"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/2/harper-dawsons-collection-of",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/10/2/community-chess-club-6y5p3-h"
     ]
    }
   },
@@ -505,9 +505,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 131,
+    "fetched": 133,
     "failed": [],
-    "ticketLinks": 65,
+    "ticketLinks": 66,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -602,7 +602,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 25,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
