@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-01T23:30:11.202Z",
+ "generatedAt": "2026-12-02T15:32:18.419Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 42,
+   "count": 41,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 55,
+    "fetched": 54,
     "failed": [],
-    "ticketLinks": 52,
+    "ticketLinks": 51,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -22,13 +22,13 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 14,
+   "count": 18,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 25,
+    "fetched": 29,
     "failed": [],
-    "ticketLinks": 19,
+    "ticketLinks": 23,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/9a4c6fb4-9e9f-4a87-ad0f-d984bc787507",
      "https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 36,
+   "count": 38,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 61,
+    "fetched": 63,
     "failed": [],
-    "ticketLinks": 58,
+    "ticketLinks": 60,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -80,14 +80,16 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 20,
+   "count": 19,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 52,
+    "fetched": 53,
     "failed": [],
     "ticketLinks": 25,
-    "noEventData": [],
+    "noEventData": [
+     "https://tickets.oztix.com.au/outlet/event/f4642c2a-08f7-4c01-981c-f2020c6c68c1"
+    ],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
@@ -120,14 +122,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 68,
+    "fetched": 67,
     "failed": [],
-    "ticketLinks": 67,
+    "ticketLinks": 66,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/c2b928c9-24ed-480d-993e-5a7c5694b569",
-     "200 https://tickets.oztix.com.au/outlet/event/ec5dc6be-9c38-4ced-9dae-2eee230c0251"
+     "200 https://tickets.oztix.com.au/outlet/event/ec5dc6be-9c38-4ced-9dae-2eee230c0251",
+     "200 https://tickets.oztix.com.au/outlet/event/4488cd98-d75c-45bc-a59b-40b92b0e8c24"
     ]
    }
   },
@@ -163,7 +165,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/483918a6-1e91-4785-ba19-95c0c6c85e6a"
+     "200 https://baropen.oztix.com.au/outlet/event/85ec2e9e-7d72-4052-809b-0c0befb7702d"
     ]
    }
   },
@@ -271,7 +273,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 12,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -307,11 +309,11 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 23,
+   "count": 27,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 39,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
@@ -321,8 +323,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe-rz6a5"
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe-rz6a5",
+     "200 https://www.edinburghcastle.net.au/gig-guide/kier-stevens-aug-jms89"
     ]
    }
   },
@@ -347,7 +349,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 16,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -363,31 +365,31 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 13,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 14,
+    "fetched": 13,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/2/harper-dawsons-collection-of",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/10/2/community-chess-club-6y5p3-h"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/10/2/community-chess-club-6y5p3-h",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/2/12/michelle-nicolle-friends-jon"
     ]
    }
   },
   {
    "id": "graveyard",
    "name": "The Graveyard",
-   "count": 5,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 7,
+    "fetched": 8,
     "failed": [],
-    "ticketLinks": 6,
+    "ticketLinks": 7,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.thegraveyardbar.com/shows-1",
@@ -433,18 +435,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 36,
+   "count": 39,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 44,
+    "fetched": 46,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx",
-     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp"
+     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp",
+     "200 https://events.humanitix.com/northside-comedy-clash-presents-the-n-u-p-cup"
     ]
    }
   },
@@ -467,7 +469,7 @@
   {
    "id": "lomond",
    "name": "The Lomond Hotel",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -477,8 +479,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.lomondhotel.com.au/events",
-     "200 https://www.lomondhotel.com.au/node/810",
-     "200 https://www.eventbrite.com.au/e/lowie-live-presents-sweet-felicia-the-honeytones-tickets-2"
+     "200 https://www.lomondhotel.com.au/node/684",
+     "200 https://www.eventbrite.com.au/e/lowie-live-presents-the-pheasantry-band-tickets-2004879212"
     ]
    }
   },
@@ -501,7 +503,7 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 45,
+   "count": 46,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -519,7 +521,7 @@
   {
    "id": "uptown",
    "name": "Uptown Jazz Cafe",
-   "count": 16,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -537,7 +539,7 @@
   {
    "id": "baddecisions",
    "name": "Bad Decisions Bar",
-   "count": 11,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -554,7 +556,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -602,7 +604,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 24,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
