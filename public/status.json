@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T15:32:18.419Z",
+ "generatedAt": "2026-12-03T04:39:32.888Z",
  "venues": [
   {
    "id": "tote",
@@ -80,20 +80,18 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 19,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 53,
+    "fetched": 52,
     "failed": [],
     "ticketLinks": 25,
-    "noEventData": [
-     "https://tickets.oztix.com.au/outlet/event/f4642c2a-08f7-4c01-981c-f2020c6c68c1"
-    ],
+    "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-254671"
+     "200 https://evelynhotel.com.au/events/event-252240"
     ]
    }
   },
@@ -273,7 +271,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -365,11 +363,11 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 12,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 13,
+    "fetched": 14,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -435,11 +433,11 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 39,
+   "count": 40,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 46,
+    "fetched": 47,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -503,13 +501,13 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 46,
+   "count": 47,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 133,
+    "fetched": 135,
     "failed": [],
-    "ticketLinks": 66,
+    "ticketLinks": 67,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -556,7 +554,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
