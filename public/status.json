@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:08:12.304Z",
+ "generatedAt": "2026-12-04T05:45:45.582Z",
  "venues": [
   {
    "id": "tote",
@@ -26,9 +26,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 29,
+    "fetched": 27,
     "failed": [],
-    "ticketLinks": 23,
+    "ticketLinks": 22,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/9a4c6fb4-9e9f-4a87-ad0f-d984bc787507",
      "https://theoldbar.oztix.com.au/outlet/event/1bd11310-20f7-4d61-8f33-351f141d6387",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 36,
+   "count": 38,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 61,
+    "fetched": 63,
     "failed": [],
-    "ticketLinks": 58,
+    "ticketLinks": 60,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -102,9 +102,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 10,
+    "fetched": 11,
     "failed": [],
-    "ticketLinks": 9,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
@@ -116,13 +116,13 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 49,
+   "count": 50,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 67,
+    "fetched": 68,
     "failed": [],
-    "ticketLinks": 66,
+    "ticketLinks": 67,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
@@ -190,9 +190,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 20,
+    "fetched": 21,
     "failed": [],
-    "ticketLinks": 18,
+    "ticketLinks": 19,
     "noEventData": [],
     "firstFetches": [
      "200 http://thecroxton.com.au/",
@@ -208,25 +208,23 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
-    ]
+    "firstFetches": []
    }
   },
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 12,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 16,
+    "fetched": 17,
     "failed": [],
-    "ticketLinks": 15,
+    "ticketLinks": 16,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
@@ -238,13 +236,13 @@
   {
    "id": "smith",
    "name": "Smith St Hotel",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 27,
+    "fetched": 28,
     "failed": [],
-    "ticketLinks": 13,
+    "ticketLinks": 14,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
@@ -435,11 +433,11 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 39,
+   "count": 43,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 45,
+    "fetched": 53,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
