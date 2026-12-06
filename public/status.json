@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T14:02:30.492Z",
+ "generatedAt": "2026-12-06T00:50:17.320Z",
  "venues": [
   {
    "id": "tote",
@@ -84,17 +84,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 54,
+    "fetched": 48,
     "failed": [],
-    "ticketLinks": 25,
-    "noEventData": [
-     "https://tickets.oztix.com.au/outlet/event/ee6c2f38-55e2-4dd9-af50-a54e2bda3334",
-     "https://tickets.oztix.com.au/outlet/event/ee569692-a937-4bbf-b857-42a669f19dc4"
-    ],
+    "ticketLinks": 23,
+    "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-251437"
+     "200 https://evelynhotel.com.au/events/event-255016"
     ]
    }
   },
@@ -276,7 +273,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -387,14 +384,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 8,
+    "fetched": 7,
     "failed": [],
-    "ticketLinks": 7,
+    "ticketLinks": 6,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.thegraveyardbar.com/shows-1",
-     "200 https://www.eventbrite.com.au/e/graveyard-hardcore-with-copulaters-knife-yikes-red-bellied",
-     "200 https://www.eventbrite.com.au/e/obscure-structures-vol-04-tickets-2004573613640"
+     "200 https://www.eventbrite.com.au/e/obscure-structures-vol-04-tickets-2004573613640",
+     "200 https://www.eventbrite.com.au/e/get-tiki-freakee-with-plastic-section-cat-crawl-cloven-fan"
     ]
    }
   },
