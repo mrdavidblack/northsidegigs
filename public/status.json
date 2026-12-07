@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T14:13:01.727Z",
+ "generatedAt": "2026-12-07T01:04:36.955Z",
  "venues": [
   {
    "id": "tote",
@@ -26,18 +26,18 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 27,
+    "fetched": 25,
     "failed": [],
-    "ticketLinks": 19,
+    "ticketLinks": 18,
     "noEventData": [
-     "https://theoldbar.oztix.com.au/outlet/event/806a861e-7b98-4d5f-9be3-c39ee604a003",
      "https://theoldbar.oztix.com.au/outlet/event/d3f4f3db-63e1-4782-b349-d428be088ac9",
+     "https://theoldbar.oztix.com.au/outlet/event/806a861e-7b98-4d5f-9be3-c39ee604a003",
      "https://theoldbar.oztix.com.au/outlet/event/4d7327be-3fd5-4085-a0a9-23474af593a3"
     ],
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/806a861e-7b98-4d5f-9be3-c39ee604a003"
+     "200 https://theoldbar.oztix.com.au/outlet/event/1b334aa8-93c7-4084-9707-77668f5caf6b"
     ]
    }
   },
@@ -66,9 +66,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 53,
+    "fetched": 54,
     "failed": [],
-    "ticketLinks": 51,
+    "ticketLinks": 52,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
@@ -84,17 +84,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 50,
+    "fetched": 44,
     "failed": [],
-    "ticketLinks": 23,
-    "noEventData": [
-     "https://tickets.oztix.com.au/outlet/event/9f6dd713-fb31-4c29-a463-9ce298edeeea",
-     "https://tickets.oztix.com.au/outlet/event/288d2797-8126-4a2a-8ec3-7b248b91038a"
-    ],
+    "ticketLinks": 21,
+    "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-255016"
+     "200 https://evelynhotel.com.au/events/event-254673"
     ]
    }
   },
@@ -119,13 +116,13 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 41,
+   "count": 43,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 59,
+    "fetched": 61,
     "failed": [],
-    "ticketLinks": 58,
+    "ticketLinks": 60,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
@@ -435,11 +432,11 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 38,
+   "count": 42,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 52,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
