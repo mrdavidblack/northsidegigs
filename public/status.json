@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-08T06:23:31.045Z",
+ "generatedAt": "2026-12-08T16:16:33.176Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 36,
+   "count": 35,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 47,
     "failed": [],
-    "ticketLinks": 45,
+    "ticketLinks": 44,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -22,17 +22,17 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 12,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 25,
     "failed": [],
-    "ticketLinks": 18,
+    "ticketLinks": 17,
     "noEventData": [
+     "https://theoldbar.oztix.com.au/outlet/event/1b334aa8-93c7-4084-9707-77668f5caf6b",
      "https://theoldbar.oztix.com.au/outlet/event/d3f4f3db-63e1-4782-b349-d428be088ac9",
-     "https://theoldbar.oztix.com.au/outlet/event/806a861e-7b98-4d5f-9be3-c39ee604a003",
-     "https://theoldbar.oztix.com.au/outlet/event/4d7327be-3fd5-4085-a0a9-23474af593a3"
+     "https://theoldbar.oztix.com.au/outlet/event/806a861e-7b98-4d5f-9be3-c39ee604a003"
     ],
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
@@ -48,9 +48,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 57,
+    "fetched": 55,
     "failed": [],
-    "ticketLinks": 54,
+    "ticketLinks": 52,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,7 +62,7 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 25,
+   "count": 26,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -102,9 +102,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 10,
+    "fetched": 11,
     "failed": [],
-    "ticketLinks": 9,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
@@ -116,31 +116,31 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 45,
+   "count": 44,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 62,
+    "fetched": 60,
     "failed": [],
-    "ticketLinks": 61,
+    "ticketLinks": 59,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/6d589bdb-f7ef-4359-a725-b92ef1a68a17",
-     "200 https://tickets.oztix.com.au/outlet/event/d1d91a79-f8eb-40b9-9043-63e20e1ae861"
+     "200 https://tickets.oztix.com.au/outlet/event/8bd6b6f6-4a46-432c-b0ed-9a0a78489885",
+     "200 https://tickets.oztix.com.au/outlet/event/ec4836bc-d2a1-432b-acbe-4e920e3810b7"
     ]
    }
   },
   {
    "id": "cactus",
    "name": "Cactus Room",
-   "count": 7,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 8,
+    "fetched": 9,
     "failed": [],
-    "ticketLinks": 7,
+    "ticketLinks": 8,
     "noEventData": [],
     "firstFetches": [
      "200 http://www.cactusroom.com.au/events.html",
@@ -152,7 +152,7 @@
   {
    "id": "baropen",
    "name": "Bar Open",
-   "count": 19,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -163,7 +163,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/73d73cce-d0df-47c1-bd33-0e364720f516"
+     "200 https://baropen.oztix.com.au/outlet/event/2566952b-85a7-47be-bd98-d2f1bff3dfe8"
     ]
    }
   },
@@ -236,13 +236,13 @@
   {
    "id": "smith",
    "name": "Smith St Hotel",
-   "count": 7,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 18,
+    "fetched": 20,
     "failed": [],
-    "ticketLinks": 9,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
@@ -254,7 +254,7 @@
   {
    "id": "howler",
    "name": "Howler",
-   "count": 17,
+   "count": 16,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -291,7 +291,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 16,
+    "fetched": 17,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -309,7 +309,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 34,
+    "fetched": 33,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec"
@@ -318,8 +318,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
-     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
+     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe"
     ]
    }
   },
@@ -359,18 +359,18 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 7,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 8,
+    "fetched": 10,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.trybooking.com/DSDNW",
-     "200 https://www.eventbrite.com.au/e/gossip-tango-at-the-brunswick-green-tickets-2004619494872"
+     "200 https://www.eventbrite.com.au/e/gossip-tango-at-the-brunswick-green-tickets-2004619494872",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/2/12/michelle-nicolle-friends-jon"
     ]
    }
   },
@@ -429,25 +429,25 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 47,
+   "count": 46,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 58,
+    "fetched": 57,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr",
-     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx"
+     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx",
+     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 9,
+   "count": 17,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -497,7 +497,7 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 40,
+   "count": 41,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -598,17 +598,15 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 18,
-   "keptFromLastRun": false,
-   "error": null,
+   "count": 17,
+   "keptFromLastRun": true,
+   "error": "fetch failed",
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
-    "firstFetches": [
-     "200 https://www.thedrunkenpoet.com.au/gig-guide/"
-    ]
+    "firstFetches": []
    }
   },
   {
