@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-07T01:04:36.955Z",
+ "generatedAt": "2026-12-08T06:23:31.045Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 33,
+   "count": 36,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 45,
+    "fetched": 48,
     "failed": [],
-    "ticketLinks": 42,
+    "ticketLinks": 45,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 28,
+   "count": 30,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 53,
+    "fetched": 57,
     "failed": [],
-    "ticketLinks": 50,
+    "ticketLinks": 54,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -73,20 +73,20 @@
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
      "200 (rendered) https://northcotesocialclub.com/gigs/",
-     "200 https://tickets.northcotesocialclub.com/outlet/event/1b9ebf39-bb16-4788-8026-dcebab249872"
+     "200 https://tickets.northcotesocialclub.com/outlet/event/3bba0d57-372e-418d-b493-1dd79f9dbd5b"
     ]
    }
   },
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 16,
+   "count": 17,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 44,
+    "fetched": 46,
     "failed": [],
-    "ticketLinks": 21,
+    "ticketLinks": 22,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
@@ -116,18 +116,18 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 43,
+   "count": 45,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 61,
+    "fetched": 62,
     "failed": [],
-    "ticketLinks": 60,
+    "ticketLinks": 61,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/6f827abe-3092-4776-b2a1-27f5ed7b6bcb",
-     "200 https://tickets.oztix.com.au/outlet/event/c26406ef-a0ad-4fed-86de-b0dcbd990ce5"
+     "200 https://tickets.oztix.com.au/outlet/event/6d589bdb-f7ef-4359-a725-b92ef1a68a17",
+     "200 https://tickets.oztix.com.au/outlet/event/d1d91a79-f8eb-40b9-9043-63e20e1ae861"
     ]
    }
   },
@@ -138,16 +138,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 13,
+    "fetched": 8,
     "failed": [],
-    "ticketLinks": 11,
-    "noEventData": [
-     "https://tickets.oztix.com.au/outlet/event/492c158e-64ed-41d3-a04c-44aec42d7b59"
-    ],
+    "ticketLinks": 7,
+    "noEventData": [],
     "firstFetches": [
      "200 http://www.cactusroom.com.au/events.html",
-     "200 https://tickets.oztix.com.au/outlet/event/492c158e-64ed-41d3-a04c-44aec42d7b59",
-     "200 (rendered) https://tickets.oztix.com.au/outlet/event/492c158e-64ed-41d3-a04c-44aec42d7b59"
+     "200 https://tickets.oztix.com.au/outlet/event/970aa74f-fbc8-4c40-8169-264c8817a02a",
+     "200 https://tickets.oztix.com.au/outlet/event/e7c7eed5-a7f8-4512-9516-f3d8ce50a779"
     ]
    }
   },
@@ -172,7 +170,7 @@
   {
    "id": "lulie",
    "name": "Lulie Tavern",
-   "count": 4,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -188,7 +186,7 @@
   {
    "id": "croxton",
    "name": "The Croxton Bandroom",
-   "count": 3,
+   "count": 4,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -220,7 +218,7 @@
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -256,7 +254,7 @@
   {
    "id": "howler",
    "name": "Howler",
-   "count": 16,
+   "count": 17,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -289,11 +287,11 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 14,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 15,
+    "fetched": 16,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -307,13 +305,12 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 22,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 34,
     "failed": [
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec"
     ],
@@ -321,7 +318,7 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
+     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-8th-dec",
      "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
     ]
    }
@@ -346,7 +343,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 9,
+   "count": 14,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -362,11 +359,11 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 8,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 9,
+    "fetched": 8,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -380,7 +377,7 @@
   {
    "id": "graveyard",
    "name": "The Graveyard",
-   "count": 5,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -432,18 +429,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 42,
+   "count": 47,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 52,
+    "fetched": 58,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l",
-     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr"
+     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr",
+     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx"
     ]
    }
   },
@@ -500,13 +497,13 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 38,
+   "count": 40,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 115,
+    "fetched": 119,
     "failed": [],
-    "ticketLinks": 57,
+    "ticketLinks": 59,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -617,13 +614,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 14,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 18,
+    "fetched": 19,
     "failed": [],
-    "ticketLinks": 17,
+    "ticketLinks": 18,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
