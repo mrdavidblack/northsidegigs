@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-08T16:16:33.176Z",
+ "generatedAt": "2026-12-09T04:02:48.125Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 35,
+   "count": 37,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 47,
+    "fetched": 49,
     "failed": [],
-    "ticketLinks": 44,
+    "ticketLinks": 46,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -26,9 +26,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 25,
+    "fetched": 23,
     "failed": [],
-    "ticketLinks": 17,
+    "ticketLinks": 16,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/1b334aa8-93c7-4084-9707-77668f5caf6b",
      "https://theoldbar.oztix.com.au/outlet/event/d3f4f3db-63e1-4782-b349-d428be088ac9",
@@ -37,7 +37,7 @@
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/1b334aa8-93c7-4084-9707-77668f5caf6b"
+     "200 https://theoldbar.oztix.com.au/outlet/event/ae941cb3-3225-4096-9b18-2796ad71b60e"
     ]
    }
   },
@@ -305,11 +305,11 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 23,
+   "count": 32,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 33,
+    "fetched": 43,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec"
@@ -319,7 +319,7 @@
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
      "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe"
+     "200 https://www.edinburghcastle.net.au/gig-guide/georgia-rodgers-yrm6j-spkh2-l2lwd-5r3zc-b9zrh"
     ]
    }
   },
@@ -343,7 +343,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 14,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -429,11 +429,11 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 46,
+   "count": 53,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 57,
+    "fetched": 65,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -497,13 +497,13 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 41,
+   "count": 42,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 119,
+    "fetched": 121,
     "failed": [],
-    "ticketLinks": 59,
+    "ticketLinks": 60,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -599,14 +599,16 @@
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
    "count": 17,
-   "keptFromLastRun": true,
-   "error": "fetch failed",
+   "keptFromLastRun": false,
+   "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 1,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 https://www.thedrunkenpoet.com.au/gig-guide/"
+    ]
    }
   },
   {
