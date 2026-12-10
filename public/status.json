@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-09T18:44:06.943Z",
+ "generatedAt": "2026-12-10T08:09:25.949Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 35,
+   "count": 25,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 47,
+    "fetched": 38,
     "failed": [],
-    "ticketLinks": 44,
+    "ticketLinks": 35,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -80,13 +80,13 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 16,
+   "count": 18,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 44,
+    "fetched": 48,
     "failed": [],
-    "ticketLinks": 21,
+    "ticketLinks": 23,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
@@ -153,17 +153,16 @@
    "id": "baropen",
    "name": "Bar Open",
    "count": 20,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 2,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 0,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/3fbf5b76-326d-4477-bf18-7f607828841b"
+     "200 (rendered) https://baropen.com.au/"
     ]
    }
   },
@@ -208,25 +207,23 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
-    ]
+    "firstFetches": []
    }
   },
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 14,
+    "fetched": 15,
     "failed": [],
-    "ticketLinks": 13,
+    "ticketLinks": 14,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
@@ -242,9 +239,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 20,
+    "fetched": 22,
     "failed": [],
-    "ticketLinks": 10,
+    "ticketLinks": 11,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
@@ -435,7 +432,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 64,
+    "fetched": 65,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -499,13 +496,13 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 42,
+   "count": 45,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 123,
+    "fetched": 133,
     "failed": [],
-    "ticketLinks": 61,
+    "ticketLinks": 66,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -635,7 +632,7 @@
    "id": "thornburylocal",
    "name": "Thornbury Local",
    "count": 6,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
     "fetched": 1,
