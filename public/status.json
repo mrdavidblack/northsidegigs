@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:37:52.338Z",
+ "generatedAt": "2026-12-11T09:38:14.821Z",
  "venues": [
   {
    "id": "tote",
@@ -8,9 +8,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 46,
+    "fetched": 47,
     "failed": [],
-    "ticketLinks": 43,
+    "ticketLinks": 44,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -116,13 +116,13 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 42,
+   "count": 43,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 58,
+    "fetched": 59,
     "failed": [],
-    "ticketLinks": 57,
+    "ticketLinks": 58,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
@@ -165,7 +165,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/9b70e243-ce88-4fe7-befe-9ee8a0e02c28"
+     "200 https://baropen.oztix.com.au/outlet/event/140457ff-d7c2-42bd-bb60-b7f2885e9af1"
     ]
    }
   },
@@ -256,7 +256,7 @@
   {
    "id": "howler",
    "name": "Howler",
-   "count": 14,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -289,11 +289,11 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 17,
+   "count": 18,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 23,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -328,17 +328,18 @@
   {
    "id": "hex",
    "name": "The Hex",
-   "count": 1,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 2,
+    "fetched": 6,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://thehex.au/",
-     "200 https://thehex.au/?20261218_dark_fascination"
+     "200 https://thehex.au/?20261220_chris_keogh",
+     "200 https://thehex.au/?20261211_aeonium"
     ]
    }
   },
@@ -431,18 +432,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 52,
+   "count": 51,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 64,
+    "fetched": 63,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/retratos-ensemble-aswpz-tfl4w-pke3t-h28g2-xkb5y-j5mby-beb",
-     "200 https://events.humanitix.com/shaun-kirk-live-at-wesley-anne-northcote"
+     "200 https://events.humanitix.com/shaun-kirk-live-at-wesley-anne-northcote",
+     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-gdwnr"
     ]
    }
   },
@@ -499,13 +500,13 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 43,
+   "count": 45,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 129,
+    "fetched": 133,
     "failed": [],
-    "ticketLinks": 64,
+    "ticketLinks": 66,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -552,7 +553,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
