@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T20:27:28.718Z",
+ "generatedAt": "2026-12-13T07:54:33.504Z",
  "venues": [
   {
    "id": "tote",
@@ -166,7 +166,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/2e526698-b31a-42de-b259-abe6fbcde223"
+     "200 https://baropen.oztix.com.au/outlet/event/40c6b1d0-967a-45f2-8482-3952afe109f1"
     ]
    }
   },
@@ -290,29 +290,29 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 15,
+   "count": 14,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 20,
+    "fetched": 19,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://nighthawksbar.com.au/allgigs?format=json",
-     "200 https://events.humanitix.com/ash-archer-with-traps-and-convertible-at-nighthawks",
-     "200 https://events.humanitix.com/groom-epoch-shadow-kaleidoscope-album-tour"
+     "200 https://events.humanitix.com/groom-epoch-shadow-kaleidoscope-album-tour",
+     "200 https://events.humanitix.com/the-legendary-cowthey-and-the-screamin-cowbirds-in-space-nigh"
     ]
    }
   },
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 28,
+   "count": 27,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 38,
+    "fetched": 37,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec"
@@ -321,8 +321,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/jadepaw-aweb2-kynxc-aacf9-tzglm-3hmhp",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec"
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
+     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
     ]
    }
   },
@@ -347,7 +347,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -363,31 +363,31 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 7,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 8,
+    "fetched": 7,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/13/moreland-city-soul-revue",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/13/the-darlings-family-trust-a"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/13/the-darlings-family-trust-a",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/15/2026-fish-convention-coral-"
     ]
    }
   },
   {
    "id": "graveyard",
    "name": "The Graveyard",
-   "count": 4,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 5,
+    "fetched": 6,
     "failed": [],
-    "ticketLinks": 4,
+    "ticketLinks": 5,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.thegraveyardbar.com/shows-1",
@@ -467,15 +467,19 @@
   {
    "id": "lomond",
    "name": "The Lomond Hotel",
-   "count": 4,
-   "keptFromLastRun": true,
-   "error": "fetch failed",
+   "count": 5,
+   "keptFromLastRun": false,
+   "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 20,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 https://www.lomondhotel.com.au/events",
+     "200 https://www.lomondhotel.com.au/node/615",
+     "200 https://www.eventbrite.com.au/e/the-band-who-knew-too-much-xmas-party-tickets-200487236822"
+    ]
    }
   },
   {
@@ -497,18 +501,18 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 41,
+   "count": 39,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 123,
+    "fetched": 119,
     "failed": [],
-    "ticketLinks": 61,
+    "ticketLinks": 59,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "200 (alt) https://alternate.moshtix.com.au/v2/event/tony-gaga-an-opulent-big-band-christma",
-     "200 https://www.moshtix.com.au/v2/event/tony-gaga-an-opulent-big-band-christmas/199098"
+     "200 (alt) https://alternate.moshtix.com.au/v2/event/xmas-market/202602",
+     "200 https://www.moshtix.com.au/v2/event/xmas-market/202602"
     ]
    }
   },
@@ -614,13 +618,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 15,
+    "fetched": 16,
     "failed": [],
-    "ticketLinks": 14,
+    "ticketLinks": 15,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
