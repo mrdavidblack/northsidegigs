@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:32:08.133Z",
+ "generatedAt": "2026-12-14T22:00:12.306Z",
  "venues": [
   {
    "id": "tote",
@@ -8,9 +8,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 42,
+    "fetched": 41,
     "failed": [],
-    "ticketLinks": 39,
+    "ticketLinks": 38,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -48,9 +48,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 43,
+    "fetched": 41,
     "failed": [],
-    "ticketLinks": 40,
+    "ticketLinks": 38,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,25 +62,25 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 22,
+   "count": 21,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 49,
+    "fetched": 48,
     "failed": [],
-    "ticketLinks": 47,
+    "ticketLinks": 46,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
      "200 (rendered) https://northcotesocialclub.com/gigs/",
-     "200 https://tickets.northcotesocialclub.com/outlet/event/d86a384b-ff35-4e3f-8474-97ab597dbef3"
+     "200 https://tickets.northcotesocialclub.com/outlet/event/ed747c80-fa1f-4b01-84e7-3cfc38f52602"
     ]
    }
   },
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 16,
+   "count": 17,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -98,7 +98,7 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 5,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -120,14 +120,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 52,
+    "fetched": 51,
     "failed": [],
-    "ticketLinks": 51,
+    "ticketLinks": 50,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/b9590d0c-9fbc-4462-8db6-0dc28e6f0d6b",
-     "200 https://tickets.oztix.com.au/outlet/event/a949aa4f-52e9-4e6e-b22e-76eccc6d0cb9"
+     "200 https://tickets.oztix.com.au/outlet/event/a949aa4f-52e9-4e6e-b22e-76eccc6d0cb9",
+     "200 https://tickets.oztix.com.au/outlet/event/254ef3e9-caad-458a-a570-ab16893b2030"
     ]
    }
   },
@@ -305,7 +305,7 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 28,
+   "count": 29,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -343,7 +343,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -429,25 +429,25 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 48,
+   "count": 47,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 63,
+    "fetched": 62,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l",
-     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr-emten"
+     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr-emten",
+     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
