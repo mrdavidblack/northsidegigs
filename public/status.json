@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-13T19:45:06.689Z",
+ "generatedAt": "2026-12-14T08:32:08.133Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 27,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 41,
+    "fetched": 42,
     "failed": [],
-    "ticketLinks": 38,
+    "ticketLinks": 39,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -22,13 +22,13 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 6,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 21,
+    "fetched": 25,
     "failed": [],
-    "ticketLinks": 13,
+    "ticketLinks": 17,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/e6d4599f-6c85-4ab1-9132-6d62cc588e53",
      "https://theoldbar.oztix.com.au/outlet/event/ae941cb3-3225-4096-9b18-2796ad71b60e",
@@ -37,7 +37,7 @@
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/e6d4599f-6c85-4ab1-9132-6d62cc588e53"
+     "200 https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf"
     ]
    }
   },
@@ -62,13 +62,13 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 21,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 49,
     "failed": [],
-    "ticketLinks": 46,
+    "ticketLinks": 47,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
@@ -80,13 +80,13 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 14,
+   "count": 16,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 36,
+    "fetched": 40,
     "failed": [],
-    "ticketLinks": 17,
+    "ticketLinks": 19,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
@@ -134,22 +134,18 @@
   {
    "id": "cactus",
    "name": "Cactus Room",
-   "count": 4,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 12,
+    "fetched": 7,
     "failed": [],
-    "ticketLinks": 8,
-    "noEventData": [
-     "https://tickets.oztix.com.au/outlet/event/970aa74f-fbc8-4c40-8169-264c8817a02a",
-     "https://tickets.oztix.com.au/outlet/event/e7c7eed5-a7f8-4512-9516-f3d8ce50a779",
-     "https://tickets.oztix.com.au/outlet/event/54f8bcd9-0f94-4754-b280-b282b18f32e5"
-    ],
+    "ticketLinks": 6,
+    "noEventData": [],
     "firstFetches": [
      "200 http://www.cactusroom.com.au/events.html",
-     "200 https://tickets.oztix.com.au/outlet/event/970aa74f-fbc8-4c40-8169-264c8817a02a",
-     "200 (rendered) https://tickets.oztix.com.au/outlet/event/970aa74f-fbc8-4c40-8169-264c8817a02a"
+     "200 https://tickets.oztix.com.au/outlet/event/e5d12f69-8202-464c-97d3-59820e804983",
+     "200 https://tickets.oztix.com.au/outlet/event/644be4b5-89be-4915-b2f2-db3a9930037b"
     ]
    }
   },
@@ -222,13 +218,13 @@
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 12,
+    "fetched": 13,
     "failed": [],
-    "ticketLinks": 11,
+    "ticketLinks": 12,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
@@ -275,7 +271,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -309,20 +305,19 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 27,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 40,
     "failed": [
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec"
     ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
+     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
      "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
     ]
    }
@@ -348,7 +343,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -438,7 +433,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 60,
+    "fetched": 63,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -472,14 +467,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 20,
+    "fetched": 18,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.lomondhotel.com.au/events",
-     "200 https://www.lomondhotel.com.au/node/615",
-     "200 https://www.eventbrite.com.au/e/the-band-who-knew-too-much-xmas-party-tickets-200487236822"
+     "200 https://www.lomondhotel.com.au/node/778",
+     "200 https://www.eventbrite.com.au/e/lomond-acoustica-presents-tickets-2005770701161"
     ]
    }
   },
@@ -502,13 +497,13 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 38,
+   "count": 39,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 117,
+    "fetched": 121,
     "failed": [],
-    "ticketLinks": 58,
+    "ticketLinks": 60,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -555,7 +550,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 6,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -619,13 +614,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 15,
+    "fetched": 16,
     "failed": [],
-    "ticketLinks": 14,
+    "ticketLinks": 15,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
