@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-14T22:00:12.306Z",
+ "generatedAt": "2026-12-15T14:37:34.821Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 28,
+   "count": 18,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 41,
+    "fetched": 31,
     "failed": [],
-    "ticketLinks": 38,
+    "ticketLinks": 28,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 18,
+   "count": 19,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 41,
+    "fetched": 40,
     "failed": [],
-    "ticketLinks": 38,
+    "ticketLinks": 37,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,7 +62,7 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 21,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -98,13 +98,13 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 6,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 9,
+    "fetched": 10,
     "failed": [],
-    "ticketLinks": 8,
+    "ticketLinks": 9,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
@@ -116,7 +116,7 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 37,
+   "count": 39,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -126,8 +126,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/a949aa4f-52e9-4e6e-b22e-76eccc6d0cb9",
-     "200 https://tickets.oztix.com.au/outlet/event/254ef3e9-caad-458a-a570-ab16893b2030"
+     "200 https://tickets.oztix.com.au/outlet/event/254ef3e9-caad-458a-a570-ab16893b2030",
+     "200 https://tickets.oztix.com.au/outlet/event/9b22c61c-db3f-4b75-a745-453a6f25df58"
     ]
    }
   },
@@ -152,18 +152,17 @@
   {
    "id": "baropen",
    "name": "Bar Open",
-   "count": 20,
-   "keptFromLastRun": false,
+   "count": 19,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 2,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 0,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/7bd08750-23ca-4ca7-bdd8-4a191dabba94"
+     "200 (rendered) https://baropen.com.au/"
     ]
    }
   },
@@ -208,17 +207,19 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 1,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
+    ]
    }
   },
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -236,13 +237,13 @@
   {
    "id": "smith",
    "name": "Smith St Hotel",
-   "count": 4,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 15,
+    "fetched": 19,
     "failed": [],
-    "ticketLinks": 7,
+    "ticketLinks": 9,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
@@ -254,7 +255,7 @@
   {
    "id": "howler",
    "name": "Howler",
-   "count": 14,
+   "count": 15,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -271,7 +272,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 12,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -292,7 +293,9 @@
    "error": null,
    "debug": {
     "fetched": 18,
-    "failed": [],
+    "failed": [
+     "404 https://www.trybooking.com/DRZBK"
+    ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
@@ -305,20 +308,24 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 29,
+   "count": 31,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 40,
+    "fetched": 55,
     "failed": [
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec"
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-2nd-feb-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027"
     ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-15th-dec",
-     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
+     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe-y5r6z"
     ]
    }
   },
@@ -359,18 +366,18 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 5,
+   "count": 4,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 6,
+    "fetched": 5,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/15/2026-fish-convention-coral-",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/5/21/bluegrass-jam-night-nf8tj-2x"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/5/21/bluegrass-jam-night-nf8tj-2x",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/2/12/michelle-nicolle-friends-jon"
     ]
    }
   },
@@ -433,14 +440,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 62,
+    "fetched": 61,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr-emten",
-     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx"
+     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx",
+     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z"
     ]
    }
   },
@@ -463,11 +470,11 @@
   {
    "id": "lomond",
    "name": "The Lomond Hotel",
-   "count": 4,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 18,
+    "fetched": 22,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -497,7 +504,7 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 39,
+   "count": 40,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -598,7 +605,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 9,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -614,18 +621,18 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 12,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 16,
+    "fetched": 15,
     "failed": [],
-    "ticketLinks": 15,
+    "ticketLinks": 14,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
-     "200 https://tickets.oztix.com.au/outlet/event/f4e8f02a-e66b-4798-9dde-3ca7c2d045fa",
-     "200 https://tickets.oztix.com.au/outlet/event/040bd8c2-0afa-41ba-a973-80a4e1ff618d"
+     "200 https://tickets.oztix.com.au/outlet/event/040bd8c2-0afa-41ba-a973-80a4e1ff618d",
+     "200 https://tickets.oztix.com.au/outlet/event/448867db-83b1-40d1-a21f-21dd20d00e9b"
     ]
    }
   },
@@ -633,7 +640,7 @@
    "id": "thornburylocal",
    "name": "Thornbury Local",
    "count": 3,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
     "fetched": 1,
