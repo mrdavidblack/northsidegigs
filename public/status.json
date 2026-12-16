@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:56:59.286Z",
+ "generatedAt": "2026-12-16T08:54:34.831Z",
  "venues": [
   {
    "id": "tote",
@@ -26,9 +26,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 24,
+    "fetched": 26,
     "failed": [],
-    "ticketLinks": 17,
+    "ticketLinks": 18,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/e6d4599f-6c85-4ab1-9132-6d62cc588e53",
      "https://theoldbar.oztix.com.au/outlet/event/ae941cb3-3225-4096-9b18-2796ad71b60e",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 19,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 40,
+    "fetched": 43,
     "failed": [],
-    "ticketLinks": 37,
+    "ticketLinks": 40,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,13 +62,13 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 23,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 49,
+    "fetched": 50,
     "failed": [],
-    "ticketLinks": 47,
+    "ticketLinks": 48,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
@@ -116,13 +116,13 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 40,
+   "count": 65,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 52,
+    "fetched": 81,
     "failed": [],
-    "ticketLinks": 51,
+    "ticketLinks": 84,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
@@ -208,25 +208,23 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
-    ]
+    "firstFetches": []
    }
   },
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 13,
+    "fetched": 14,
     "failed": [],
-    "ticketLinks": 12,
+    "ticketLinks": 13,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
@@ -238,13 +236,13 @@
   {
    "id": "smith",
    "name": "Smith St Hotel",
-   "count": 6,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 19,
+    "fetched": 21,
     "failed": [],
-    "ticketLinks": 9,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
@@ -309,7 +307,7 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 31,
+   "count": 32,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -437,31 +435,25 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 56,
+   "count": 57,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 151,
-    "failed": [
-     "404 https://events.humanitix.com/host",
-     "404 https://events.humanitix.com/host",
-     "404 https://events.humanitix.com/host",
-     "404 https://events.humanitix.com/host",
-     "404 https://events.humanitix.com/host"
-    ],
+    "fetched": 85,
+    "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
      "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx",
-     "404 https://events.humanitix.com/host"
+     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -511,7 +503,7 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 40,
+   "count": 41,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
