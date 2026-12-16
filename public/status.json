@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-15T14:37:34.821Z",
+ "generatedAt": "2026-12-16T00:56:59.286Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 18,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 31,
+    "fetched": 41,
     "failed": [],
-    "ticketLinks": 28,
+    "ticketLinks": 38,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -26,7 +26,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 25,
+    "fetched": 24,
     "failed": [],
     "ticketLinks": 17,
     "noEventData": [
@@ -62,13 +62,13 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 22,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 49,
     "failed": [],
-    "ticketLinks": 46,
+    "ticketLinks": 47,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
@@ -84,9 +84,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 40,
+    "fetched": 42,
     "failed": [],
-    "ticketLinks": 19,
+    "ticketLinks": 20,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
@@ -116,13 +116,13 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 39,
+   "count": 40,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 51,
+    "fetched": 52,
     "failed": [],
-    "ticketLinks": 50,
+    "ticketLinks": 51,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
@@ -152,17 +152,18 @@
   {
    "id": "baropen",
    "name": "Bar Open",
-   "count": 19,
-   "keptFromLastRun": true,
+   "count": 20,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 2,
+    "fetched": 22,
     "failed": [],
-    "ticketLinks": 0,
+    "ticketLinks": 20,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/"
+     "200 (rendered) https://baropen.com.au/",
+     "200 https://baropen.oztix.com.au/outlet/event/495537ca-f207-4565-8470-a8e82a69d33c"
     ]
    }
   },
@@ -272,7 +273,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -436,18 +437,24 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 47,
+   "count": 56,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 61,
-    "failed": [],
+    "fetched": 151,
+    "failed": [
+     "404 https://events.humanitix.com/host",
+     "404 https://events.humanitix.com/host",
+     "404 https://events.humanitix.com/host",
+     "404 https://events.humanitix.com/host",
+     "404 https://events.humanitix.com/host"
+    ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
      "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx",
-     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z"
+     "404 https://events.humanitix.com/host"
     ]
    }
   },
@@ -508,9 +515,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 121,
+    "fetched": 123,
     "failed": [],
-    "ticketLinks": 60,
+    "ticketLinks": 61,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
@@ -621,13 +628,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 11,
+   "count": 13,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 15,
+    "fetched": 17,
     "failed": [],
-    "ticketLinks": 14,
+    "ticketLinks": 16,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
@@ -640,7 +647,7 @@
    "id": "thornburylocal",
    "name": "Thornbury Local",
    "count": 3,
-   "keptFromLastRun": true,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 1,
