@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:54:34.831Z",
+ "generatedAt": "2026-12-16T15:49:56.145Z",
  "venues": [
   {
    "id": "tote",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 24,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 43,
+    "fetched": 41,
     "failed": [],
-    "ticketLinks": 40,
+    "ticketLinks": 38,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -80,18 +80,20 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 17,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 42,
-    "failed": [],
-    "ticketLinks": 20,
+    "fetched": 55,
+    "failed": [
+     "500 https://evelynhotel.com.au/events/event-254674"
+    ],
+    "ticketLinks": 26,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-254674"
+     "500 https://evelynhotel.com.au/events/event-254674"
     ]
    }
   },
@@ -116,18 +118,18 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 65,
+   "count": 64,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 84,
+    "ticketLinks": 83,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/254ef3e9-caad-458a-a570-ab16893b2030",
-     "200 https://tickets.oztix.com.au/outlet/event/9b22c61c-db3f-4b75-a745-453a6f25df58"
+     "200 https://tickets.oztix.com.au/outlet/event/9b22c61c-db3f-4b75-a745-453a6f25df58",
+     "200 https://tickets.oztix.com.au/outlet/event/35d4a674-69a5-4a61-b90e-a9bd66606c4b"
     ]
    }
   },
@@ -163,7 +165,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/495537ca-f207-4565-8470-a8e82a69d33c"
+     "200 https://baropen.oztix.com.au/outlet/event/fc6cb988-8e3c-45f0-aac4-099ebde283ab"
     ]
    }
   },
@@ -218,18 +220,18 @@
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 12,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 14,
+    "fetched": 12,
     "failed": [],
-    "ticketLinks": 13,
+    "ticketLinks": 11,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=255629",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=252022"
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=252022",
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=254724"
     ]
    }
   },
@@ -237,17 +239,27 @@
    "id": "smith",
    "name": "Smith St Hotel",
    "count": 7,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 21,
-    "failed": [],
+    "fetched": 41,
+    "failed": [
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146",
+     "403 https://www.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-blac",
+     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-black-dave-ewan-cart",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770"
+    ],
     "ticketLinks": 10,
-    "noEventData": [],
+    "noEventData": [
+     "https://www.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146",
+     "https://www.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-black-dave-ewan-cart",
+     "https://www.moshtix.com.au/v2/event/nye-day-party/203770"
+    ],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
-     "200 (alt) https://alternate.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146",
-     "200 https://www.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146",
+     "403 https://www.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146"
     ]
    }
   },
@@ -255,23 +267,27 @@
    "id": "howler",
    "name": "Howler",
    "count": 15,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 2,
-    "failed": [],
+    "fetched": 3,
+    "failed": [
+     "403 (alt) https://alternate.moshtix.com.au/v2/Home/VenueDetail/4534",
+     "403 https://www.moshtix.com.au/v2/Home/VenueDetail/4534"
+    ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
-     "200 (alt) https://alternate.moshtix.com.au/v2/Home/VenueDetail/4534",
-     "200 https://www.moshtix.com.au/v2/Home/VenueDetail/4534"
+     "403 (alt) https://alternate.moshtix.com.au/v2/Home/VenueDetail/4534",
+     "403 https://www.moshtix.com.au/v2/Home/VenueDetail/4534",
+     "200 (rendered) https://www.moshtix.com.au/v2/Home/VenueDetail/4534"
     ]
    }
   },
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 12,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -311,7 +327,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 55,
+    "fetched": 54,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
@@ -323,8 +339,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe-y5r6z"
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe-y5r6z",
+     "200 https://www.edinburghcastle.net.au/gig-guide/tony-j-kingjuly-65p64-p9zb4-glgpw"
     ]
    }
   },
@@ -365,18 +381,18 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 4,
+   "count": 3,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 5,
+    "fetched": 4,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2025/5/21/bluegrass-jam-night-nf8tj-2x",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/2/12/michelle-nicolle-friends-jon"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/2/12/michelle-nicolle-friends-jon",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/19/van-walker-amp-greg-field"
     ]
    }
   },
@@ -439,21 +455,21 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 85,
+    "fetched": 84,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/fk3mwz8eyhfslls-kysce-6h2m7-nmcye-3pfka-bjede-79pcs-3glrx",
-     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z"
+     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z",
+     "200 https://events.humanitix.com/wesley-anne-end-of-year-party"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 11,
+   "count": 26,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -469,7 +485,7 @@
   {
    "id": "lomond",
    "name": "The Lomond Hotel",
-   "count": 6,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -487,7 +503,7 @@
   {
    "id": "creature",
    "name": "Creature Bar",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -504,24 +520,34 @@
    "id": "ballroom",
    "name": "Brunswick Ballroom",
    "count": 41,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 123,
-    "failed": [],
-    "ticketLinks": 61,
-    "noEventData": [],
+    "fetched": 137,
+    "failed": [
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/mikelangelo-christmas-in-the-drunk-tan",
+     "403 https://www.moshtix.com.au/v2/event/mikelangelo-christmas-in-the-drunk-tank-the-songs-of-s",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/yacht-rock-revival-studio-54-christmas",
+     "403 https://www.moshtix.com.au/v2/event/yacht-rock-revival-studio-54-christmas-edition/200663",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/northern-voices-social-choir/201346"
+    ],
+    "ticketLinks": 34,
+    "noEventData": [
+     "https://www.moshtix.com.au/v2/event/mikelangelo-christmas-in-the-drunk-tank-the-songs-of-s",
+     "https://www.moshtix.com.au/v2/event/yacht-rock-revival-studio-54-christmas-edition/200663",
+     "https://www.moshtix.com.au/v2/event/northern-voices-social-choir/201346"
+    ],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "200 (alt) https://alternate.moshtix.com.au/v2/event/xmas-market/202602",
-     "200 https://www.moshtix.com.au/v2/event/xmas-market/202602"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/mikelangelo-christmas-in-the-drunk-tan",
+     "403 https://www.moshtix.com.au/v2/event/mikelangelo-christmas-in-the-drunk-tank-the-songs-of-s"
     ]
    }
   },
   {
    "id": "uptown",
    "name": "Uptown Jazz Cafe",
-   "count": 8,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -540,16 +566,20 @@
    "id": "baddecisions",
    "name": "Bad Decisions Bar",
    "count": 7,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 2,
-    "failed": [],
+    "fetched": 3,
+    "failed": [
+     "403 (alt) https://alternate.moshtix.com.au/v2/venues/bad-decisions-bar/8683",
+     "403 https://www.moshtix.com.au/v2/venues/bad-decisions-bar/8683"
+    ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
-     "200 (alt) https://alternate.moshtix.com.au/v2/venues/bad-decisions-bar/8683",
-     "200 https://www.moshtix.com.au/v2/venues/bad-decisions-bar/8683"
+     "403 (alt) https://alternate.moshtix.com.au/v2/venues/bad-decisions-bar/8683",
+     "403 https://www.moshtix.com.au/v2/venues/bad-decisions-bar/8683",
+     "200 (rendered) https://www.moshtix.com.au/v2/venues/bad-decisions-bar/8683"
     ]
    }
   },
@@ -604,7 +634,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 8,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
