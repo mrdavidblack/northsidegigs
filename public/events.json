@@ -1,697 +1,10 @@
 {
- "generatedAt": "2026-12-16T15:49:56.145Z",
+ "generatedAt": "2026-12-18T22:40:49.093Z",
  "timezone": "Australia/Melbourne",
  "events": [
   {
    "id": 1,
-   "title": "Our Golden Friend 10th Birthday Christmas Extravaganza",
-   "start": "2026-12-17T07:00:00.000Z",
-   "price": 39.3,
-   "status": "onsale",
-   "url": "https://thetotehotel.oztix.com.au/outlet/event/b67f03cb-4ce7-45dd-8762-0001d7222791",
-   "linkType": "tickets",
-   "venueId": "tote",
-   "venue": "The Tote",
-   "suburb": "Collingwood"
-  },
-  {
-   "id": 2,
-   "title": "Pierre Jacquinot Trio",
-   "start": "2026-12-17T07:00:00.541Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-zx9ya",
-   "linkType": "details",
-   "venueId": "wesleyanne",
-   "venue": "Wesley Anne",
-   "suburb": "Northcote"
-  },
-  {
-   "id": 3,
-   "title": "**FREE ENTRY** Skabhangers (Front Bar)",
-   "start": "2026-12-17T07:30:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://baropen.oztix.com.au/outlet/event/fc6cb988-8e3c-45f0-aac4-099ebde283ab",
-   "linkType": "tickets",
-   "venueId": "baropen",
-   "venue": "Bar Open",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 14,
-   "title": "MIKELANGELO - CHRISTMAS IN THE DRUNK TANK, THE SONGS OF SHANE MACGOWAN & THE POGUES",
-   "start": "2026-12-17T07:30:00.000Z",
-   "price": 57.63,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/mikelangelo-christmas-in-the-drunk-tank-the-songs-of-shane-macgowan-the-pogu/202282",
-   "linkType": "tickets",
-   "venueId": "ballroom",
-   "venue": "Brunswick Ballroom",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 15,
-   "title": "THE BIGGEST THURSDAY NIGHT...@ BAD DECISIONS",
-   "start": "2026-12-17T08:00:00.000Z",
-   "price": 16.31,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/the-biggest-thursday-night-bad-decisions/203117",
-   "linkType": "tickets",
-   "venueId": "baddecisions",
-   "venue": "Bad Decisions Bar",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 355,
-   "title": "Loose Content - EVERY DAY I CLEAN MY ROOM single tour",
-   "start": "2026-12-17T08:00:00.000Z",
-   "price": 22.95,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/5ac23117-97a7-4220-a763-2d788182fda1",
-   "linkType": "tickets",
-   "venueId": "bergy",
-   "venue": "Bergy Bandroom",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 7,
-   "title": "OH! GOODY! End of The Year Party x Birthday Bash",
-   "start": "2026-12-17T08:00:00.000Z",
-   "price": 18.9,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/e5d12f69-8202-464c-97d3-59820e804983",
-   "linkType": "tickets",
-   "venueId": "cactus",
-   "venue": "Cactus Room",
-   "suburb": "Thornbury"
-  },
-  {
-   "id": 18,
-   "title": "THY ART IS MURDER - Squeeze Australia Tour 2026 with Body Prison + Apate + Deathrow",
-   "start": "2026-12-17T08:00:00.000Z",
-   "price": 68.85,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/thy-art-is-murder-squeeze-australia-tour-2026-with-body-prison-apate-deathr/202109",
-   "linkType": "tickets",
-   "venueId": "howler",
-   "venue": "Howler",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 9,
-   "title": "Anna Du Vé \"Take a Minute\" Single Launch",
-   "start": "2026-12-17T08:00:00.000Z",
-   "price": 45.3,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/040bd8c2-0afa-41ba-a973-80a4e1ff618d",
-   "linkType": "tickets",
-   "venueId": "shotkickers",
-   "venue": "Shotkickers",
-   "suburb": "Thornbury"
-  },
-  {
-   "id": 10,
-   "title": "Body Tax's Sad Christmas Special",
-   "start": "2026-12-17T08:00:00.000Z",
-   "price": 15.85,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/9b22c61c-db3f-4b75-a745-453a6f25df58",
-   "linkType": "tickets",
-   "venueId": "retreat",
-   "venue": "The Retreat Hotel",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 11,
-   "title": "Howling Walshe",
-   "start": "2026-12-17T08:00:00.578Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://www.edinburghcastle.net.au/gig-guide/2026/12/10/howling-walshe-y5r6z",
-   "linkType": "details",
-   "venueId": "edi",
-   "venue": "Edinburgh Castle",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 12,
-   "title": "Hue Blanes: House of Bop – JL Room",
-   "start": "2026-12-17T08:30:00.000Z",
-   "price": 25,
-   "status": "onsale",
-   "url": "https://thejazzlab.com.au/event/miro-lauritz/",
-   "linkType": "tickets",
-   "venueId": "jazzlab",
-   "venue": "The Jazzlab",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 13,
-   "title": "One Year of Unregistered Firearm Celebration",
-   "start": "2026-12-17T08:30:00.000Z",
-   "price": 16.35,
-   "status": "onsale",
-   "url": "https://thelastchance.oztix.com.au/outlet/event/9dc3b2bb-bd36-4a9a-8e4b-ea98751e6bad",
-   "linkType": "tickets",
-   "venueId": "lastchance",
-   "venue": "The Last Chance",
-   "suburb": "North Melbourne"
-  },
-  {
-   "id": 14,
-   "title": "Good Music Thursdays",
-   "start": "2026-12-17T08:30:00.000Z",
-   "price": 10,
-   "status": "onsale",
-   "url": "https://events.humanitix.com/gmthursdays",
-   "linkType": "tickets",
-   "venueId": "oldbar",
-   "venue": "The Old Bar",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 15,
-   "title": "Matahara",
-   "start": "2026-12-17T09:00:00.000Z",
-   "price": 25,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/b143b17d-74bc-4e33-abe3-04ab11f348cb",
-   "linkType": "tickets",
-   "venueId": "evelyn",
-   "venue": "The Evelyn",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 16,
-   "title": "Private Function",
-   "start": "2026-12-17T09:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://www.uptownjazzcafe.com/dec.php",
-   "linkType": "details",
-   "venueId": "uptown",
-   "venue": "Uptown Jazz Cafe",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 17,
-   "title": "Michelle Nicolle + Guests Mat Jodrell (trumpet) and Tom Lee (bass)",
-   "start": "2026-12-17T09:00:00.896Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://www.thebrunswickgreen.com/gigs-at-the-green/2026/2/12/michelle-nicolle-friends-jon-hunt-clarinet-tom-lee-bass-trkga-tjxpe-45nb2-5pmzp-t8x7g-5smjp-kssat-nw6gy-kt2da",
-   "linkType": "details",
-   "venueId": "brunswickgreen",
-   "venue": "Brunswick Green",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 18,
-   "title": "The Legendary Cowthey and the Screamin' Cowbirds in Space",
-   "start": "2026-12-17T09:15:00.481Z",
-   "price": 12,
-   "status": "onsale",
-   "url": "https://events.humanitix.com/the-legendary-cowthey-and-the-screamin-cowbirds-in-space-nighthawks",
-   "linkType": "tickets",
-   "venueId": "nighthawks",
-   "venue": "Nighthawks",
-   "suburb": "Collingwood"
-  },
-  {
-   "id": 29,
-   "title": "JAMES FAHY / MANDY CONNELL / MICHAELEAH",
-   "start": "2026-12-17T09:30:00.000Z",
-   "price": null,
-   "status": "free",
-   "url": "https://www.moshtix.com.au/v2/event/james-fahy-mandy-connell-michaeleah/202268",
-   "linkType": "tickets",
-   "venueId": "ballroom",
-   "venue": "Brunswick Ballroom",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 20,
-   "title": "tom petty tribute",
-   "start": "2026-12-17T13:00:00.000Z",
-   "timeTba": true,
-   "price": null,
-   "status": "unknown",
-   "url": "https://www.lulietavern.com/gig-guide",
-   "linkType": "details",
-   "venueId": "lulie",
-   "venue": "Lulie Tavern",
-   "suburb": "Abbotsford"
-  },
-  {
-   "id": 21,
-   "title": "Mike Gurrieri",
-   "start": "2026-12-17T13:00:00.000Z",
-   "timeTba": true,
-   "price": null,
-   "status": "unknown",
-   "url": "https://www.puntersclubfitzroy.com/whats-on",
-   "linkType": "details",
-   "venueId": "punters",
-   "venue": "Punters Club",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 22,
-   "title": "Dark Fascination",
-   "start": "2026-12-17T13:00:00.000Z",
-   "timeTba": true,
-   "price": null,
-   "status": "free",
-   "url": "https://thehex.au/?20261218_dark_fascination",
-   "linkType": "details",
-   "venueId": "hex",
-   "venue": "The Hex",
-   "suburb": "Clifton Hill"
-  },
-  {
-   "id": 23,
-   "title": "Wesley Anne End Of Year Party",
-   "start": "2026-12-18T05:00:00.318Z",
-   "price": null,
-   "status": "free",
-   "url": "https://events.humanitix.com/wesley-anne-end-of-year-party",
-   "linkType": "tickets",
-   "venueId": "wesleyanne",
-   "venue": "Wesley Anne",
-   "suburb": "Northcote"
-  },
-  {
-   "id": 34,
-   "title": "THE BROKEN HILLS - 'JUKEBOX' ALBUM LAUNCH",
-   "start": "2026-12-18T07:00:00.000Z",
-   "price": 18.36,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/the-broken-hills-jukebox-album-launch/202777",
-   "linkType": "tickets",
-   "venueId": "ballroom",
-   "venue": "Brunswick Ballroom",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 25,
-   "title": "POPULAR FREAK B2B LOU ROSE AT THE EV [FREE ENTRY]",
-   "start": "2026-12-18T07:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://tickets.oztix.com.au/outlet/event/71b182ae-dd6a-4af3-b30c-5fb820a6906c",
-   "linkType": "tickets",
-   "venueId": "evelyn",
-   "venue": "The Evelyn",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 26,
-   "title": "AKA Zeb",
-   "start": "2026-12-18T07:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://tickets.oztix.com.au/outlet/event/35d4a674-69a5-4a61-b90e-a9bd66606c4b",
-   "linkType": "tickets",
-   "venueId": "retreat",
-   "venue": "The Retreat Hotel",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 27,
-   "title": "Ania Reynolds",
-   "start": "2026-12-18T07:00:00.425Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://wesleyanne.com.au/events/ania-reynolds-2026",
-   "linkType": "details",
-   "venueId": "wesleyanne",
-   "venue": "Wesley Anne",
-   "suburb": "Northcote"
-  },
-  {
-   "id": 28,
-   "title": "**FREE ENTRY** The Jude Quintet (Front Bar)",
-   "start": "2026-12-18T07:30:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://baropen.oztix.com.au/outlet/event/3faf312d-47cf-4224-ad7f-064360ccedf9",
-   "linkType": "tickets",
-   "venueId": "baropen",
-   "venue": "Bar Open",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 39,
-   "title": "YACHT ROCK REVIVAL - STUDIO 54 CHRISTMAS EDITION",
-   "start": "2026-12-18T07:30:00.000Z",
-   "price": 55.08,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/yacht-rock-revival-studio-54-christmas-edition/200663",
-   "linkType": "tickets",
-   "venueId": "ballroom",
-   "venue": "Brunswick Ballroom",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 30,
-   "title": "Monkey Stick",
-   "start": "2026-12-18T08:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://events.baroussou.com.au/monkey-stick-1796715723561",
-   "linkType": "details",
-   "venueId": "baroussou",
-   "venue": "Bar Oussou",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 41,
-   "title": "Cigarettes and Alcohol",
-   "start": "2026-12-18T08:00:00.000Z",
-   "price": 22.43,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/cigarettes-and-alcohol/203146",
-   "linkType": "tickets",
-   "venueId": "smith",
-   "venue": "Smith St Hotel",
-   "suburb": "Collingwood"
-  },
-  {
-   "id": 32,
-   "title": "TERINA'S 35TH BIRTHDAY FUNDRAISER",
-   "start": "2026-12-18T08:00:53.000Z",
-   "price": 17.19,
-   "status": "onsale",
-   "url": "https://www.eventbrite.com.au/e/terinas-35th-birthday-fundraiser-tickets-2005825601369",
-   "linkType": "tickets",
-   "venueId": "graveyard",
-   "venue": "The Graveyard",
-   "suburb": "Coburg North"
-  },
-  {
-   "id": 43,
-   "title": "Into The Sun - Holiday Bangers at Bad Decision",
-   "start": "2026-12-18T08:30:00.000Z",
-   "price": 21.41,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/into-the-sun-holiday-bangers-at-bad-decision/202093",
-   "linkType": "tickets",
-   "venueId": "baddecisions",
-   "venue": "Bad Decisions Bar",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 34,
-   "title": "Harajuku Man Single Launch (+Aleks' Birthday Bash)",
-   "start": "2026-12-18T08:30:00.000Z",
-   "price": 16.35,
-   "status": "onsale",
-   "url": "https://thelastchance.oztix.com.au/outlet/event/dccd6960-04a5-4d88-b4ff-4fa0f0fa5c1a",
-   "linkType": "tickets",
-   "venueId": "lastchance",
-   "venue": "The Last Chance",
-   "suburb": "North Melbourne"
-  },
-  {
-   "id": 35,
-   "title": "Chanel Louise Stay Single Launch",
-   "start": "2026-12-18T08:30:00.000Z",
-   "price": 17.85,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/2e8fd315-ec51-4d35-9d8c-92bd07080b50",
-   "linkType": "tickets",
-   "venueId": "retreat",
-   "venue": "The Retreat Hotel",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 36,
-   "title": "JAMIE LENA KERSLAKE with Harmony Byrne and Jib at Nighthawks",
-   "start": "2026-12-18T08:45:00.994Z",
-   "price": 20,
-   "status": "onsale",
-   "url": "https://events.humanitix.com/jamie-lena-kerslake-with-harmony-byrne-and-jib-at-nighthawks",
-   "linkType": "tickets",
-   "venueId": "nighthawks",
-   "venue": "Nighthawks",
-   "suburb": "Collingwood"
-  },
-  {
-   "id": 381,
-   "title": "The Seven Ups Xmas Special",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 38.25,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/6bc9f2fb-8883-4f7f-98d6-711aa4d3e502",
-   "linkType": "tickets",
-   "venueId": "bergy",
-   "venue": "Bergy Bandroom",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 38,
-   "title": "Y-Street X-MAS PARTY",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 13.8,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/644be4b5-89be-4915-b2f2-db3a9930037b",
-   "linkType": "tickets",
-   "venueId": "cactus",
-   "venue": "Cactus Room",
-   "suburb": "Thornbury"
-  },
-  {
-   "id": 39,
-   "title": "Nadia Reid",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 48.05,
-   "status": "onsale",
-   "url": "https://tickets.northcotesocialclub.com/outlet/event/ed747c80-fa1f-4b01-84e7-3cfc38f52602",
-   "linkType": "tickets",
-   "venueId": "nsc",
-   "venue": "Northcote Social Club",
-   "suburb": "Northcote"
-  },
-  {
-   "id": 40,
-   "title": "Think About You",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 18.4,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/2057afab-e720-4835-ab7c-8477e4876f86",
-   "linkType": "tickets",
-   "venueId": "railway",
-   "venue": "Railway Hotel",
-   "suburb": "Fitzroy North"
-  },
-  {
-   "id": 41,
-   "title": "CRYPTIC SHIFT (UK)",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 57.5,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/448867db-83b1-40d1-a21f-21dd20d00e9b",
-   "linkType": "tickets",
-   "venueId": "shotkickers",
-   "venue": "Shotkickers",
-   "suburb": "Thornbury"
-  },
-  {
-   "id": 42,
-   "title": "The Pearly Shells Swing Orchestra’s Famous Xmas Show! With Guests Galore! – Bennetts Lane Jazz Club",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 45,
-   "status": "onsale",
-   "url": "https://thejazzlab.com.au/event/the-pearly-shells-swing-orchestra-christmas-show/",
-   "linkType": "tickets",
-   "venueId": "jazzlab",
-   "venue": "The Jazzlab",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 43,
-   "title": "JAY MOTHMAN",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 13.3,
-   "status": "onsale",
-   "url": "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf",
-   "linkType": "tickets",
-   "venueId": "oldbar",
-   "venue": "The Old Bar",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 44,
-   "title": "SCC 18th Dec at the Tote upstairs!",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 11.25,
-   "status": "onsale",
-   "url": "https://thetotehotel.oztix.com.au/outlet/event/6be347cd-1403-4280-856e-4799dfe4e76a",
-   "linkType": "tickets",
-   "venueId": "tote",
-   "venue": "The Tote",
-   "suburb": "Collingwood"
-  },
-  {
-   "id": 45,
-   "title": "CLAMM ‘And In Glue’ Australian Album Tour",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 28.6,
-   "status": "onsale",
-   "url": "https://thetotehotel.oztix.com.au/outlet/event/390509ee-8332-42d9-90e2-37996772b366",
-   "linkType": "tickets",
-   "venueId": "tote",
-   "venue": "The Tote",
-   "suburb": "Collingwood"
-  },
-  {
-   "id": 46,
-   "title": "GLASSHOUSE",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": 17.85,
-   "status": "onsale",
-   "url": "https://theworkersclub.oztix.com.au/outlet/event/a4386999-2594-4007-8274-f8918d96eace",
-   "linkType": "tickets",
-   "venueId": "workers",
-   "venue": "The Workers Club",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 47,
-   "title": "Tim Woodz Christmas Show",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://thethornburylocal.com/whats-on/",
-   "linkType": "details",
-   "venueId": "thornburylocal",
-   "venue": "Thornbury Local",
-   "suburb": "Thornbury"
-  },
-  {
-   "id": 48,
-   "title": "The Brett Williams Trio",
-   "start": "2026-12-18T09:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://www.uptownjazzcafe.com/dec.php",
-   "linkType": "details",
-   "venueId": "uptown",
-   "venue": "Uptown Jazz Cafe",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 49,
-   "title": "Two Bean Soup",
-   "start": "2026-12-18T09:00:00.428Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://www.edinburghcastle.net.au/gig-guide/tony-j-kingjuly-65p64-p9zb4-glgpw",
-   "linkType": "details",
-   "venueId": "edi",
-   "venue": "Edinburgh Castle",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 50,
-   "title": "ANGLERR w/ Spillkit + Comatose",
-   "start": "2026-12-18T09:30:00.000Z",
-   "price": 13.3,
-   "status": "onsale",
-   "url": "https://baropen.oztix.com.au/outlet/event/e3d79845-6fef-455f-b0ec-2f5b3e02354b",
-   "linkType": "tickets",
-   "venueId": "baropen",
-   "venue": "Bar Open",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 51,
-   "title": "Kier Stevens",
-   "start": "2026-12-18T09:30:00.000Z",
-   "price": null,
-   "status": "free",
-   "url": "https://www.thedrunkenpoet.com.au/gig-guide/",
-   "linkType": "details",
-   "venueId": "drunkenpoet",
-   "venue": "The Drunken Poet",
-   "suburb": "North Melbourne"
-  },
-  {
-   "id": 52,
-   "title": "**FREE ENTRY** Smoking Vinyl (Front Bar)",
-   "start": "2026-12-18T10:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://baropen.oztix.com.au/outlet/event/6baea981-58cd-4279-8d23-05baea4afb43",
-   "linkType": "tickets",
-   "venueId": "baropen",
-   "venue": "Bar Open",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 53,
-   "title": "Buttered Loaf",
-   "start": "2026-12-18T10:00:00.000Z",
-   "price": 15,
-   "status": "onsale",
-   "url": "https://www.eventbrite.com.au/e/lowie-live-presents-buttered-loaf-tickets-2006477777044",
-   "linkType": "tickets",
-   "venueId": "lomond",
-   "venue": "The Lomond Hotel",
-   "suburb": "Brunswick East"
-  },
-  {
-   "id": 54,
-   "title": "Balkanism",
-   "start": "2026-12-18T11:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://events.baroussou.com.au/balkanism-2026-12-18",
-   "linkType": "details",
-   "venueId": "baroussou",
-   "venue": "Bar Oussou",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 55,
-   "title": "Jazz Jam with Monty + Cocktail Hour",
-   "start": "2026-12-18T11:00:00.384Z",
-   "price": null,
-   "status": "free",
-   "url": "https://www.edinburghcastle.net.au/gig-guide/kier-stevens-aug-jms89-ne77r-2b68n-plfye",
-   "linkType": "details",
-   "venueId": "edi",
-   "venue": "Edinburgh Castle",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 66,
-   "title": "N1GHTSH1FT",
-   "start": "2026-12-18T12:00:00.000Z",
-   "price": 31.6,
-   "status": "onsale",
-   "url": "https://www.moshtix.com.au/v2/event/n1ghtsh1ft/202940",
-   "linkType": "tickets",
-   "venueId": "baddecisions",
-   "venue": "Bad Decisions Bar",
-   "suburb": "Fitzroy"
-  },
-  {
-   "id": 57,
-   "title": "DJ TIM",
-   "start": "2026-12-18T12:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://tickets.oztix.com.au/outlet/event/04c9d535-c1f2-4cee-b653-a94ae83097b4",
-   "linkType": "tickets",
-   "venueId": "retreat",
-   "venue": "The Retreat Hotel",
-   "suburb": "Brunswick"
-  },
-  {
-   "id": 58,
-   "title": "Popular Freak",
+   "title": "Silicone Prairie + Techno666",
    "start": "2026-12-18T13:00:00.000Z",
    "timeTba": true,
    "price": null,
@@ -703,7 +16,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 59,
+   "id": 2,
    "title": "Boom Bass Stick",
    "start": "2026-12-18T13:00:00.000Z",
    "timeTba": true,
@@ -740,7 +53,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 62,
+   "id": 5,
    "title": "DB4",
    "start": "2026-12-19T03:00:00.000Z",
    "price": null,
@@ -752,7 +65,7 @@
    "suburb": "Reservoir"
   },
   {
-   "id": 63,
+   "id": 6,
    "title": "Fast Castle and Friends Free Fundraiser For Foodbank",
    "start": "2026-12-19T03:00:00.000Z",
    "price": null,
@@ -764,7 +77,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 64,
+   "id": 7,
    "title": "The Rookies",
    "start": "2026-12-19T03:00:00.000Z",
    "price": null,
@@ -776,7 +89,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 65,
+   "id": 8,
    "title": "Year's End Rock Celebration",
    "start": "2026-12-19T03:00:00.742Z",
    "price": 20,
@@ -788,7 +101,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 66,
+   "id": 9,
    "title": "Sofra Sonora",
    "start": "2026-12-19T04:00:00.000Z",
    "price": null,
@@ -800,7 +113,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 67,
+   "id": 10,
    "title": "Safra Sonora (DJ collective)",
    "start": "2026-12-19T04:00:00.000Z",
    "price": null,
@@ -812,7 +125,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 68,
+   "id": 11,
    "title": "Pat McKernan",
    "start": "2026-12-19T04:00:00.000Z",
    "price": null,
@@ -824,7 +137,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 69,
+   "id": 12,
    "title": "Golden Scissor Puppets Presents GSPTV!",
    "start": "2026-12-19T04:00:00.000Z",
    "price": 29.1,
@@ -836,7 +149,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 70,
+   "id": 13,
    "title": "Will Jones Big Band: The Andrews Sisters Christmas Special- BL Room",
    "start": "2026-12-19T04:00:00.000Z",
    "price": 40,
@@ -848,7 +161,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 71,
+   "id": 14,
    "title": "Sleazetacular 7: Hypno Sex Ray play The Cramps w Kreep 500",
    "start": "2026-12-19T04:30:00.000Z",
    "price": null,
@@ -860,7 +173,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 72,
+   "id": 15,
    "title": "Beer Garden: Van Walker & Greg Field",
    "start": "2026-12-19T05:00:00.264Z",
    "price": null,
@@ -884,7 +197,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 74,
+   "id": 17,
+   "title": "DJ WOLFIE",
+   "start": "2026-12-19T06:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/65968716-bd07-436d-92b0-370fea7fd2a1",
+   "linkType": "tickets",
+   "venueId": "retreat",
+   "venue": "The Retreat Hotel",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 18,
    "title": "Sweetie & Friends",
    "start": "2026-12-19T07:00:00.000Z",
    "price": null,
@@ -896,7 +221,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 75,
+   "id": 19,
    "title": "DJ STUPID F*CK THE SILLY CLOWN AT THE EV [FREE ENTRY]",
    "start": "2026-12-19T07:00:00.000Z",
    "price": null,
@@ -908,7 +233,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 76,
+   "id": 20,
    "title": "Sweet Whirl",
    "start": "2026-12-19T07:00:00.000Z",
    "price": 25,
@@ -920,7 +245,7 @@
    "suburb": "Fitzroy North"
   },
   {
-   "id": 77,
+   "id": 21,
    "title": "A Man Called Son",
    "start": "2026-12-19T07:00:00.051Z",
    "price": null,
@@ -932,7 +257,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 78,
+   "id": 22,
    "title": "BA PRESENTS XMAS AT LAST CHANCE",
    "start": "2026-12-19T07:30:00.000Z",
    "price": null,
@@ -956,7 +281,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 80,
+   "id": 24,
    "title": "Brazaman",
    "start": "2026-12-19T08:00:00.000Z",
    "price": null,
@@ -980,7 +305,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 82,
+   "id": 26,
    "title": "funky kingston & Que rico",
    "start": "2026-12-19T08:00:00.000Z",
    "timeTba": false,
@@ -993,7 +318,7 @@
    "suburb": "Abbotsford"
   },
   {
-   "id": 83,
+   "id": 27,
    "title": "THE GNOMES (and Friends)",
    "start": "2026-12-19T08:00:00.000Z",
    "price": 35,
@@ -1005,7 +330,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 84,
+   "id": 28,
    "title": "HEY PUNK! IT'S THE GRAVEYARD XMAS SLAY",
    "start": "2026-12-19T08:00:17.000Z",
    "price": 17.19,
@@ -1017,7 +342,7 @@
    "suburb": "Coburg North"
   },
   {
-   "id": 85,
+   "id": 29,
    "title": "Home For Christmas",
    "start": "2026-12-19T08:30:00.000Z",
    "price": 28.6,
@@ -1029,7 +354,7 @@
    "suburb": "Fitzroy North"
   },
   {
-   "id": 86,
+   "id": 30,
    "title": "The Pirate Christmas Musical",
    "start": "2026-12-19T08:30:00.000Z",
    "price": 20,
@@ -1041,7 +366,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 87,
+   "id": 31,
    "title": "BELLA DEER - 'BLACK DOTS' SINGLE LAUNCH TOUR w/ AMANDUH + MEGAN KENNEDY",
    "start": "2026-12-19T08:30:00.000Z",
    "price": 22.95,
@@ -1053,7 +378,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 88,
+   "id": 32,
    "title": "GREAT AUSTRALIAN BANK Live at The Tote (Upstairs), featuring Ebi Nori and the Phantom Fingers, Celltowers + Post Ghost",
    "start": "2026-12-19T08:30:00.000Z",
    "price": 16.35,
@@ -1077,7 +402,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 90,
+   "id": 34,
    "title": "POLLYMAS 2 - ELECTRIC BOOGALOO",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 18.9,
@@ -1087,6 +412,18 @@
    "venueId": "cactus",
    "venue": "Cactus Room",
    "suburb": "Thornbury"
+  },
+  {
+   "id": 35,
+   "title": "4th Birthday - Blood in the Champagne & Hearts and Rockets",
+   "start": "2026-12-19T09:00:00.000Z",
+   "price": null,
+   "status": "free",
+   "linkType": "details",
+   "url": "https://www.creaturebar.com.au/events/",
+   "venueId": "creature",
+   "venue": "Creature Bar",
+   "suburb": "Brunswick East"
   },
   {
    "id": 101,
@@ -1101,7 +438,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 92,
+   "id": 37,
    "title": "CURTIN XMAS - BIG NOTER + MUDRAT",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 39.75,
@@ -1113,7 +450,7 @@
    "suburb": "Carlton"
   },
   {
-   "id": 93,
+   "id": 38,
    "title": "Icecream Hands (Xmas Show)",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 46,
@@ -1125,7 +462,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 94,
+   "id": 39,
    "title": "Ashley Naylor's Jimi HendriXmas Freakout",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 34.35,
@@ -1137,7 +474,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 95,
+   "id": 40,
    "title": "Loretta Miller",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 18.1,
@@ -1149,7 +486,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 96,
+   "id": 41,
    "title": "LA INFLUENCIA Afro-Cuban Salsa Night- Bennetts Lane Jazz Club",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 40,
@@ -1161,7 +498,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 97,
+   "id": 42,
    "title": "THE OPALS - launch",
    "start": "2026-12-19T09:00:00.000Z",
    "price": null,
@@ -1173,7 +510,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 98,
+   "id": 43,
    "title": "Ceres Xmas Show",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 55.6,
@@ -1185,7 +522,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 99,
+   "id": 44,
    "title": "The Chordroys",
    "start": "2026-12-19T09:00:00.000Z",
    "price": 17.85,
@@ -1197,7 +534,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 100,
+   "id": 45,
    "title": "Dusty Dimes",
    "start": "2026-12-19T09:00:00.000Z",
    "price": null,
@@ -1209,7 +546,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 101,
+   "id": 46,
    "title": "THE SHACKMEN",
    "start": "2026-12-19T09:00:00.000Z",
    "price": null,
@@ -1221,7 +558,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 102,
+   "id": 47,
    "title": "Glenn Waverley and the Mentones",
    "start": "2026-12-19T09:00:00.428Z",
    "price": null,
@@ -1233,7 +570,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 103,
+   "id": 48,
    "title": "Good Dogs Bite",
    "start": "2026-12-19T09:00:00.953Z",
    "price": 15,
@@ -1257,7 +594,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 105,
+   "id": 50,
    "title": "Matt Dwyer",
    "start": "2026-12-19T10:00:00.000Z",
    "price": null,
@@ -1269,7 +606,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 106,
+   "id": 51,
    "title": "Ras Jahknow",
    "start": "2026-12-19T11:00:00.000Z",
    "price": null,
@@ -1281,7 +618,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 107,
+   "id": 52,
    "title": "DJ TIM",
    "start": "2026-12-19T11:30:00.000Z",
    "price": null,
@@ -1293,7 +630,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 108,
+   "id": 53,
    "title": "Chris Keogh and Cap Jan",
    "start": "2026-12-19T13:00:00.000Z",
    "timeTba": true,
@@ -1306,7 +643,7 @@
    "suburb": "Clifton Hill"
   },
   {
-   "id": 109,
+   "id": 54,
    "title": "What Goes On!",
    "start": "2026-12-20T02:00:00.000Z",
    "price": 28.6,
@@ -1318,7 +655,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 110,
+   "id": 55,
    "title": "The Modern History",
    "start": "2026-12-20T02:45:00.706Z",
    "price": 15,
@@ -1330,7 +667,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 111,
+   "id": 56,
    "title": "Grytt",
    "start": "2026-12-20T03:00:00.000Z",
    "price": null,
@@ -1354,7 +691,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 113,
+   "id": 58,
    "title": "[FREE ENTRY] BODY LANGUAGE | WITH DIRTY DISCO |",
    "start": "2026-12-20T03:00:00.000Z",
    "price": null,
@@ -1366,7 +703,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 114,
+   "id": 59,
    "title": "Desert Fire (and The Flames) - \"Let Things Go\" Single Launch with guests The Suburban",
    "start": "2026-12-20T03:30:00.000Z",
    "price": null,
@@ -1378,7 +715,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 115,
+   "id": 60,
    "title": "A VERY BIG BAND CHRISTMAS — YEAR 11! -BL Room",
    "start": "2026-12-20T04:00:00.000Z",
    "price": 45,
@@ -1390,7 +727,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 116,
+   "id": 61,
+   "title": "OBI STRIP'S PARTICIPANT EP Launch with SMOOTH BRAINS DEC 20 - FREE ENTRY",
+   "start": "2026-12-20T04:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://thelastchance.oztix.com.au/outlet/event/8f17bac2-23cf-42d3-9ff5-a969bc1fc08b",
+   "linkType": "tickets",
+   "venueId": "lastchance",
+   "venue": "The Last Chance",
+   "suburb": "North Melbourne"
+  },
+  {
+   "id": 62,
    "title": "STUPID FUCKIN' CHRISTMAS",
    "start": "2026-12-20T04:00:00.000Z",
    "price": 37.25,
@@ -1402,7 +751,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 117,
+   "id": 63,
    "title": "Xmas Knock off with Walls & Waves, Otrera and Liatris.",
    "start": "2026-12-20T04:00:32.000Z",
    "price": 17.19,
@@ -1414,10 +763,10 @@
    "suburb": "Coburg North"
   },
   {
-   "id": 118,
+   "id": 64,
    "title": "Rocket Science",
    "start": "2026-12-20T04:30:00.000Z",
-   "price": 28.3,
+   "price": null,
    "status": "onsale",
    "url": "https://tickets.oztix.com.au/outlet/event/541628fe-b989-414f-ba82-a2ac9c681cbf?utm_source=Whatslively&utm_medium=eventFeed",
    "linkType": "tickets",
@@ -1426,7 +775,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 119,
+   "id": 65,
    "title": "Beer Garden: Thomas Deer and Friends",
    "start": "2026-12-20T05:00:00.018Z",
    "price": null,
@@ -1438,7 +787,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 120,
+   "id": 66,
    "title": "Danny Ross",
    "start": "2026-12-20T05:00:00.095Z",
    "price": null,
@@ -1462,7 +811,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 122,
+   "id": 68,
    "title": "The Woobly Boots Old Time String Band",
    "start": "2026-12-20T06:00:00.000Z",
    "price": 15,
@@ -1474,7 +823,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 123,
+   "id": 69,
    "title": "Winner Winner Chicken Dinner DJs",
    "start": "2026-12-20T06:00:00.000Z",
    "price": null,
@@ -1498,7 +847,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 125,
+   "id": 71,
    "title": "Kier Stevens",
    "start": "2026-12-20T07:00:00.425Z",
    "price": null,
@@ -1510,7 +859,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 126,
+   "id": 72,
    "title": "**FREE ENTRY** Edward York (Front Bar)",
    "start": "2026-12-20T07:30:00.000Z",
    "price": null,
@@ -1522,7 +871,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 127,
+   "id": 73,
    "title": "Lucky Max w/ Sliq Mick + Dove Creek Band",
    "start": "2026-12-20T08:00:00.000Z",
    "price": 13.3,
@@ -1534,7 +883,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 128,
+   "id": 74,
    "title": "SEX ON TOAST - Christmas Spectacular!",
    "start": "2026-12-20T08:00:00.000Z",
    "price": 23.8,
@@ -1546,7 +895,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 129,
+   "id": 75,
    "title": "It's a very Roarcuss Xmas",
    "start": "2026-12-20T08:00:00.000Z",
    "price": null,
@@ -1558,7 +907,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 130,
+   "id": 76,
    "title": "NIRAN DASIKA & MATEUSZ GWIZDAŁŁA (Finland) Presents “SILVER LETTERS”- JL Room",
    "start": "2026-12-20T08:30:00.000Z",
    "price": 25,
@@ -1570,7 +919,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 131,
+   "id": 77,
    "title": "UNDER PRINT COLOMBIA x MELBOURNE",
    "start": "2026-12-20T08:30:00.000Z",
    "price": null,
@@ -1582,11 +931,11 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 132,
+   "id": 78,
    "title": "Ben Salter with Kate Alexander",
    "start": "2026-12-20T08:30:00.959Z",
-   "price": null,
-   "status": "unknown",
+   "price": 30,
+   "status": "onsale",
    "url": "https://www.trybooking.com/DRZBK",
    "linkType": "tickets",
    "venueId": "nighthawks",
@@ -1594,7 +943,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 133,
+   "id": 79,
    "title": "King Marong",
    "start": "2026-12-20T09:00:00.000Z",
    "price": null,
@@ -1606,7 +955,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 134,
+   "id": 80,
    "title": "Dan & Al (Xmas Show)",
    "start": "2026-12-20T09:00:00.000Z",
    "price": 45,
@@ -1618,7 +967,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 135,
+   "id": 81,
    "title": "Cooper Nathanael",
    "start": "2026-12-20T09:00:00.000Z",
    "price": null,
@@ -1630,7 +979,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 136,
+   "id": 82,
    "title": "‘Social Sanctuary’ with Sarah Rossy (CAN), Imogen Cygler + Jamie Lena Kerslake",
    "start": "2026-12-21T07:00:00.000Z",
    "price": null,
@@ -1642,7 +991,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 137,
+   "id": 83,
    "title": "Sunflower Jam",
    "start": "2026-12-21T07:00:00.618Z",
    "price": null,
@@ -1654,7 +1003,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 138,
+   "id": 84,
    "title": "Gravy Day With The Humbuckin' Pickups",
    "start": "2026-12-21T08:00:00.000Z",
    "price": 20,
@@ -1666,7 +1015,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 139,
+   "id": 85,
    "title": "JAZZPARTY CHRISTMAS - FREE FRONT BAR SHOW",
    "start": "2026-12-21T09:00:00.000Z",
    "price": null,
@@ -1678,7 +1027,7 @@
    "suburb": "Carlton"
   },
   {
-   "id": 140,
+   "id": 86,
    "title": "OUR WEEKENDS END ON MONDAYS with Ruby Taylor + Alexander Biggs",
    "start": "2026-12-21T09:00:00.000Z",
    "price": null,
@@ -1690,7 +1039,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 141,
+   "id": 87,
    "title": "Fliryte",
    "start": "2026-12-22T07:00:00.861Z",
    "price": null,
@@ -1702,7 +1051,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 142,
+   "id": 88,
    "title": "Shannen James | Christmas Party!",
    "start": "2026-12-22T08:00:00.000Z",
    "price": 29.9,
@@ -1726,7 +1075,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 144,
+   "id": 90,
    "title": "Oscar LaDell plays the songs of Gary Clark Jr",
    "start": "2026-12-22T09:00:00.000Z",
    "price": null,
@@ -1738,7 +1087,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 145,
+   "id": 91,
    "title": "Ania Reynolds",
    "start": "2026-12-23T07:00:00.202Z",
    "price": null,
@@ -1750,7 +1099,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 146,
+   "id": 92,
    "title": "The Next Wave w/ Kailee + Copycats + Kiss and Tell + J Atlantic",
    "start": "2026-12-23T08:00:00.000Z",
    "price": 10,
@@ -1762,7 +1111,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 147,
+   "id": 93,
    "title": "Creature Feature",
    "start": "2026-12-23T08:00:00.000Z",
    "price": 5,
@@ -1774,7 +1123,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 148,
+   "id": 94,
    "title": "Brian El Dorado and The Tuesday People w/ Secret History + Montremes + Garage Joe",
    "start": "2026-12-23T08:00:00.000Z",
    "price": null,
@@ -1786,7 +1135,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 149,
+   "id": 95,
    "title": "THE RONSON HANGUP CHRISTMAS SHOW",
    "start": "2026-12-23T08:00:00.000Z",
    "price": 28.6,
@@ -1798,7 +1147,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 150,
+   "id": 96,
    "title": "Elly McK & The Unbelievers",
    "start": "2026-12-23T09:00:00.000Z",
    "price": null,
@@ -1810,7 +1159,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 151,
+   "id": 97,
    "title": "[FREE ENTRY] JACKSON & FRIENDS | DECEMBER RESIDENCY",
    "start": "2026-12-23T09:00:00.000Z",
    "price": null,
@@ -1822,7 +1171,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 152,
+   "id": 98,
    "title": "Private Function",
    "start": "2026-12-23T09:00:00.000Z",
    "price": null,
@@ -1846,7 +1195,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 154,
+   "id": 100,
    "title": "Christmas Eve at The Poet!",
    "start": "2026-12-24T03:30:00.000Z",
    "price": null,
@@ -1870,7 +1219,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 156,
+   "id": 102,
    "title": "Steely Ann",
    "start": "2026-12-24T07:00:00.000Z",
    "price": null,
@@ -1882,7 +1231,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 157,
+   "id": 103,
    "title": "Clu$terfuck's Evil Christmas Show, With Bitimus & Fuck Machine 9000",
    "start": "2026-12-24T07:00:00.000Z",
    "price": null,
@@ -1894,7 +1243,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 158,
+   "id": 104,
    "title": "Pierre Jacquinot Trio",
    "start": "2026-12-24T07:00:00.955Z",
    "price": null,
@@ -1906,7 +1255,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 159,
+   "id": 105,
    "title": "**FREE ENTRY** Skylark Trio (Front Bar)",
    "start": "2026-12-24T07:30:00.000Z",
    "price": null,
@@ -1918,7 +1267,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 160,
+   "id": 106,
    "title": "Kier Stevens",
    "start": "2026-12-24T08:00:00.384Z",
    "price": null,
@@ -1930,7 +1279,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 161,
+   "id": 107,
    "title": "Private Function",
    "start": "2026-12-24T09:00:00.000Z",
    "price": null,
@@ -1942,7 +1291,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 162,
+   "id": 108,
    "title": "DJ Arabella",
    "start": "2026-12-24T12:00:00.000Z",
    "price": null,
@@ -1954,7 +1303,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 163,
+   "id": 109,
+   "title": "JAMES BROWN XMAS",
+   "start": "2026-12-25T09:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://johncurtinhotel.oztix.com.au/outlet/event/b15aad52-c718-4e7b-96d3-b46c3baafdbd",
+   "linkType": "tickets",
+   "venueId": "curtin",
+   "venue": "John Curtin Hotel",
+   "suburb": "Carlton"
+  },
+  {
+   "id": 110,
    "title": "MERRY XMAS",
    "start": "2026-12-25T09:00:00.000Z",
    "price": null,
@@ -1966,7 +1327,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 164,
+   "id": 111,
    "title": "[FREE ENTRY] MIXXY ELLIOT AT THE EV",
    "start": "2026-12-26T07:00:00.000Z",
    "price": null,
@@ -1978,7 +1339,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 165,
+   "id": 112,
    "title": "PARASITE FARM - launch",
    "start": "2026-12-26T09:00:00.000Z",
    "price": 13.3,
@@ -1990,7 +1351,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 166,
+   "id": 113,
    "title": "Julien Wilson Quartet",
    "start": "2026-12-26T09:00:00.000Z",
    "price": null,
@@ -2002,7 +1363,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 167,
+   "id": 114,
    "title": "FAST GRIND FEVER #4",
    "start": "2026-12-26T10:00:00.000Z",
    "price": null,
@@ -2014,7 +1375,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 168,
+   "id": 115,
    "title": "Kobya Panguana",
    "start": "2026-12-26T11:00:00.000Z",
    "price": null,
@@ -2026,7 +1387,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 169,
+   "id": 116,
    "title": "[FREE ENTRY] BODY LANGUAGE | WITH DIRTY DISCO",
    "start": "2026-12-27T03:00:00.000Z",
    "price": null,
@@ -2038,7 +1399,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 170,
+   "id": 117,
    "title": "Brooklyn '86 Brass Band",
    "start": "2026-12-27T03:00:00.000Z",
    "price": null,
@@ -2062,7 +1423,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 172,
+   "id": 119,
    "title": "LEMMY DAY - FREE ENTRY",
    "start": "2026-12-27T04:00:00.000Z",
    "price": null,
@@ -2074,7 +1435,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 173,
+   "id": 120,
    "title": "The Punters - Live Trad Jazz",
    "start": "2026-12-27T05:00:00.000Z",
    "price": null,
@@ -2086,7 +1447,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 174,
+   "id": 121,
    "title": "David Knight",
    "start": "2026-12-27T05:00:00.246Z",
    "price": null,
@@ -2098,7 +1459,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 175,
+   "id": 122,
    "title": "Crispi",
    "start": "2026-12-27T06:00:00.000Z",
    "price": null,
@@ -2122,7 +1483,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 177,
+   "id": 124,
    "title": "Kier Stevens",
    "start": "2026-12-27T07:00:00.778Z",
    "price": null,
@@ -2134,7 +1495,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 178,
+   "id": 125,
    "title": "Kobya Panguana",
    "start": "2026-12-27T09:00:00.000Z",
    "price": null,
@@ -2146,7 +1507,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 179,
+   "id": 126,
    "title": "James De La Cruz",
    "start": "2026-12-27T11:00:00.000Z",
    "price": null,
@@ -2158,7 +1519,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 180,
+   "id": 127,
    "title": "Gracie Sann",
    "start": "2026-12-27T11:00:00.000Z",
    "price": null,
@@ -2170,19 +1531,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 181,
-   "title": "Sunflower Jam",
-   "start": "2026-12-28T07:00:00.381Z",
-   "price": null,
-   "status": "free",
-   "url": "https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l-8bc7d-jflnf-lbdx8-3k488-h3psn-sdlxf-dc64e-4megl-ewj2h",
-   "linkType": "details",
-   "venueId": "wesleyanne",
-   "venue": "Wesley Anne",
-   "suburb": "Northcote"
-  },
-  {
-   "id": 182,
+   "id": 128,
    "title": "Edinburgh Gardens Jazz Manouche",
    "start": "2026-12-29T07:00:00.765Z",
    "price": null,
@@ -2194,7 +1543,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 183,
+   "id": 129,
    "title": "Joey Rossin",
    "start": "2026-12-29T08:00:00.171Z",
    "price": null,
@@ -2206,7 +1555,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 184,
+   "id": 130,
+   "title": "Kantankin plays the ladies of the 90s!",
+   "start": "2026-12-29T09:00:00.000Z",
+   "price": null,
+   "status": "free",
+   "url": "https://www.thedrunkenpoet.com.au/gig-guide/",
+   "linkType": "details",
+   "venueId": "drunkenpoet",
+   "venue": "The Drunken Poet",
+   "suburb": "North Melbourne"
+  },
+  {
+   "id": 131,
    "title": "Ania Reynolds",
    "start": "2026-12-30T07:00:00.941Z",
    "price": null,
@@ -2218,7 +1579,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 185,
+   "id": 132,
    "title": "**FREE ENTRY** Edward York (Front Bar)",
    "start": "2026-12-30T07:30:00.000Z",
    "price": null,
@@ -2230,7 +1591,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 186,
+   "id": 133,
    "title": "Creature Feature",
    "start": "2026-12-30T08:00:00.000Z",
    "price": 5,
@@ -2242,7 +1603,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 187,
+   "id": 134,
    "title": "Amadou Suso in The Retreat front bar",
    "start": "2026-12-30T08:00:00.000Z",
    "price": null,
@@ -2254,7 +1615,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 188,
+   "id": 135,
    "title": "Jay Fraser (UK) & Hugh McGinlay",
    "start": "2026-12-30T08:00:00.246Z",
    "price": null,
@@ -2266,7 +1627,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 189,
+   "id": 136,
    "title": "Suzie So Blue",
    "start": "2026-12-30T09:00:00.000Z",
    "price": null,
@@ -2278,7 +1639,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 190,
+   "id": 137,
    "title": "[FREE ENTRY] JACKSON & FRIENDS | DECEMBER RESIDENCY",
    "start": "2026-12-30T09:00:00.000Z",
    "price": null,
@@ -2290,7 +1651,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 191,
+   "id": 138,
    "title": "Second hand news & House of Cheese & DJ babyshakes",
    "start": "2026-12-30T13:00:00.000Z",
    "timeTba": true,
@@ -2303,7 +1664,7 @@
    "suburb": "Abbotsford"
   },
   {
-   "id": 192,
+   "id": 139,
    "title": "The Retreat NYE feat. WAFT!",
    "start": "2026-12-31T05:00:00.000Z",
    "price": null,
@@ -2339,7 +1700,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 195,
+   "id": 142,
    "title": "The Lost Girls (New Years Eve Party!)",
    "start": "2026-12-31T06:30:00.000Z",
    "price": 25,
@@ -2351,7 +1712,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 196,
+   "id": 143,
    "title": "Seben Brothers 10 Year Anniversary",
    "start": "2026-12-31T08:00:00.000Z",
    "price": null,
@@ -2375,7 +1736,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 198,
+   "id": 145,
    "title": "NEW YEARS EVE - FREE ENTRY",
    "start": "2026-12-31T09:00:00.000Z",
    "price": null,
@@ -2387,7 +1748,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 199,
+   "id": 146,
    "title": "BONEZ PUNK ROCK DISCO NYE",
    "start": "2026-12-31T09:00:00.000Z",
    "price": 40,
@@ -2399,7 +1760,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 200,
+   "id": 147,
    "title": "New Year's Sleaze: Indie Sleaze NYE Party - Melbourne",
    "start": "2026-12-31T10:00:00.000Z",
    "price": 17.85,
@@ -2411,7 +1772,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 201,
+   "id": 148,
    "title": "Mo Year's Eve With The Prayerbabies",
    "start": "2026-12-31T10:00:00.000Z",
    "price": 25,
@@ -2423,7 +1784,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 202,
+   "id": 149,
    "title": "**FREE ENTRY** Black Jesus eXperience (New Years Eve)",
    "start": "2026-12-31T11:30:00.000Z",
    "price": null,
@@ -2447,7 +1808,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 204,
+   "id": 151,
    "title": "**FREE ENTRY** Tim Pledger Trio (Front Bar)",
    "start": "2027-01-01T07:30:00.000Z",
    "price": null,
@@ -2459,7 +1820,19 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 205,
+   "id": 152,
+   "title": "DJ WOLFIE",
+   "start": "2027-01-02T06:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/86210c03-5bcd-4ec3-8d23-14567702c522",
+   "linkType": "tickets",
+   "venueId": "retreat",
+   "venue": "The Retreat Hotel",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 153,
    "title": "Sweetie & Friends",
    "start": "2027-01-02T07:00:00.000Z",
    "price": null,
@@ -2471,7 +1844,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 206,
+   "id": 154,
    "title": "Rachel Clark",
    "start": "2027-01-02T07:00:00.388Z",
    "price": null,
@@ -2495,7 +1868,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 208,
+   "id": 156,
    "title": "Scowls Postcards EP Launch",
    "start": "2027-01-02T08:30:00.000Z",
    "price": 12.75,
@@ -2507,7 +1880,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 209,
+   "id": 157,
    "title": "BURLYROCK 2027",
    "start": "2027-01-02T09:00:00.000Z",
    "price": 40.2,
@@ -2519,7 +1892,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 210,
+   "id": 158,
    "title": "Dan Dinnen and Shorty",
    "start": "2027-01-02T09:00:00.176Z",
    "price": null,
@@ -2531,7 +1904,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 211,
+   "id": 159,
    "title": "half glass tongue (debut show) w/ niulyfe + Mia Lucy",
    "start": "2027-01-02T09:30:00.000Z",
    "price": 17.35,
@@ -2543,7 +1916,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 212,
+   "id": 160,
    "title": "Gracie Sann",
    "start": "2027-01-02T12:00:00.000Z",
    "price": null,
@@ -2555,7 +1928,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 213,
+   "id": 161,
    "title": "[FREE ENTRY] BODY LANGUAGE | WITH WALKING DISTANCE",
    "start": "2027-01-03T03:00:00.000Z",
    "price": null,
@@ -2567,7 +1940,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 214,
+   "id": 162,
    "title": "Otracami",
    "start": "2027-01-03T03:30:00.000Z",
    "price": null,
@@ -2579,7 +1952,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 215,
+   "id": 163,
    "title": "Tyrannamen",
    "start": "2027-01-03T04:30:00.000Z",
    "price": 28.3,
@@ -2591,7 +1964,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 216,
+   "id": 164,
    "title": "Orphia",
    "start": "2027-01-03T05:00:00.418Z",
    "price": null,
@@ -2603,7 +1976,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 217,
+   "id": 165,
    "title": "Crispi",
    "start": "2027-01-03T06:00:00.000Z",
    "price": null,
@@ -2615,7 +1988,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 218,
+   "id": 166,
    "title": "Sonia Serin",
    "start": "2027-01-03T07:00:00.493Z",
    "price": null,
@@ -2627,7 +2000,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 219,
+   "id": 167,
    "title": "**FREE ENTRY** -escent (Front Bar)",
    "start": "2027-01-03T07:30:00.000Z",
    "price": null,
@@ -2639,7 +2012,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 220,
+   "id": 168,
    "title": "Mr Dalliard",
    "start": "2027-01-03T08:00:00.000Z",
    "price": null,
@@ -2651,7 +2024,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 221,
+   "id": 169,
    "title": "STOPWATCH - SINGLE LAUNCH feat. Publ",
    "start": "2027-01-03T08:00:00.000Z",
    "price": 13.8,
@@ -2663,7 +2036,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 222,
+   "id": 170,
    "title": "CONRAD KEELY (...AND YOU WILL KNOW US BY THE TRAIL OF DEAD - USA)",
    "start": "2027-01-03T08:30:00.000Z",
    "price": 17.35,
@@ -2675,7 +2048,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 223,
+   "id": 171,
    "title": "Moz Groove",
    "start": "2027-01-03T09:00:00.000Z",
    "price": null,
@@ -2687,7 +2060,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 224,
+   "id": 172,
    "title": "Sunflower Jam",
    "start": "2027-01-04T07:00:00.854Z",
    "price": null,
@@ -2699,7 +2072,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 225,
+   "id": 173,
    "title": "‘Social Sanctuary’ with Margo Mann, Grace Vandals + Ladybitch",
    "start": "2027-01-04T08:00:00.000Z",
    "price": null,
@@ -2711,7 +2084,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 226,
+   "id": 174,
    "title": "The Wesley Jamme",
    "start": "2027-01-05T08:00:00.316Z",
    "price": null,
@@ -2723,7 +2096,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 227,
+   "id": 175,
    "title": "Brock Alexander",
    "start": "2027-01-06T07:00:00.284Z",
    "price": null,
@@ -2735,7 +2108,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 228,
+   "id": 176,
    "title": "**FREE ENTRY** Gulf (Front Bar)",
    "start": "2027-01-06T07:30:00.000Z",
    "price": null,
@@ -2747,7 +2120,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 229,
+   "id": 177,
    "title": "Creature Feature",
    "start": "2027-01-06T08:00:00.000Z",
    "price": 5,
@@ -2759,7 +2132,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 230,
+   "id": 178,
    "title": "The Robert Simone Big Band Sweet 16 year Anniversary Show",
    "start": "2027-01-06T08:30:00.000Z",
    "price": null,
@@ -2771,7 +2144,31 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 231,
+   "id": 179,
+   "title": "[FREE ENTRY] Orchestra Massive | JANUARY RESIDENCY",
+   "start": "2027-01-06T09:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/d200719f-9722-434b-ad1a-9b3ade643e8e",
+   "linkType": "tickets",
+   "venueId": "evelyn",
+   "venue": "The Evelyn",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 180,
+   "title": "ISMAY (USA)",
+   "start": "2027-01-06T09:00:00.000Z",
+   "price": 15,
+   "status": "onsale",
+   "url": "https://www.eventbrite.com.au/e/lomond-acoustica-presents-ismay-usa-tickets-2007019216504",
+   "linkType": "tickets",
+   "venueId": "lomond",
+   "venue": "The Lomond Hotel",
+   "suburb": "Brunswick East"
+  },
+  {
+   "id": 181,
    "title": "Clare Sands",
    "start": "2027-01-06T09:00:00.374Z",
    "price": 35,
@@ -2783,7 +2180,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 232,
+   "id": 182,
    "title": "Edinburgh Gardens Jazz Manouche",
    "start": "2027-01-07T07:00:00.881Z",
    "price": null,
@@ -2795,7 +2192,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 233,
+   "id": 183,
    "title": "**FREE ENTRY** Gabe Fatin // Brian Abrahams // Robbie Finch (Front Bar)",
    "start": "2027-01-07T07:30:00.000Z",
    "price": null,
@@ -2819,7 +2216,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 235,
+   "id": 185,
    "title": "Flook (IRE/UK)",
    "start": "2027-01-07T08:00:00.000Z",
    "price": 40.4,
@@ -2831,7 +2228,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 236,
+   "id": 186,
    "title": "Tony Yang",
    "start": "2027-01-07T08:00:00.197Z",
    "price": null,
@@ -2843,7 +2240,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 237,
+   "id": 187,
    "title": "NIMROD - LOVE IS A WASTELAND",
    "start": "2027-01-07T08:30:00.000Z",
    "price": null,
@@ -2855,7 +2252,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 238,
+   "id": 188,
    "title": "Natalie Ex in The Retreat Beer Garden",
    "start": "2027-01-08T07:00:00.000Z",
    "price": null,
@@ -2867,7 +2264,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 239,
+   "id": 189,
    "title": "Quentin Roth",
    "start": "2027-01-08T07:00:00.914Z",
    "price": null,
@@ -2879,7 +2276,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 240,
+   "id": 190,
    "title": "**FREE ENTRY** Monkey Stick (Front Bar)",
    "start": "2027-01-08T07:30:00.000Z",
    "price": null,
@@ -2915,7 +2312,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 243,
+   "id": 193,
    "title": "Cammi Kol",
    "start": "2027-01-08T08:30:00.000Z",
    "price": 20,
@@ -2927,7 +2324,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 244,
+   "id": 194,
    "title": "QUEER ELECTRIC",
    "start": "2027-01-08T08:30:00.000Z",
    "price": 17.84,
@@ -2939,7 +2336,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 245,
+   "id": 195,
    "title": "AKEY",
    "start": "2027-01-08T08:30:00.000Z",
    "price": null,
@@ -2949,6 +2346,18 @@
    "venueId": "retreat",
    "venue": "The Retreat Hotel",
    "suburb": "Brunswick"
+  },
+  {
+   "id": 196,
+   "title": "Screaming Vegetable Men",
+   "start": "2027-01-08T09:00:00.000Z",
+   "price": 13.8,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/97496866-a813-4027-85c8-bbf587c7c3e6",
+   "linkType": "tickets",
+   "venueId": "cactus",
+   "venue": "Cactus Room",
+   "suburb": "Thornbury"
   },
   {
    "id": 254,
@@ -2963,7 +2372,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 247,
+   "id": 198,
    "title": "System Olympia (IT/UK) (LIVE)",
    "start": "2027-01-08T09:00:00.000Z",
    "price": 45.4,
@@ -2975,7 +2384,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 248,
+   "id": 199,
    "title": "Tiana Young: Serendipity – Bennetts Lane",
    "start": "2027-01-08T09:00:00.000Z",
    "price": 40,
@@ -2987,7 +2396,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 249,
+   "id": 200,
+   "title": "Montague Street Bridge w/- Triúr & Aimee Francis (Solo)",
+   "start": "2027-01-08T09:00:00.000Z",
+   "price": 16.35,
+   "status": "onsale",
+   "url": "https://thetotehotel.oztix.com.au/outlet/event/23f7c3fc-b7f3-4ac0-b808-c3f4b07d00f2",
+   "linkType": "tickets",
+   "venueId": "tote",
+   "venue": "The Tote",
+   "suburb": "Collingwood"
+  },
+  {
+   "id": 201,
    "title": "Lunar Maria",
    "start": "2027-01-08T09:00:00.000Z",
    "price": 17.85,
@@ -2999,7 +2420,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 250,
+   "id": 202,
    "title": "Ania Reynolds",
    "start": "2027-01-08T09:00:00.428Z",
    "price": null,
@@ -3011,7 +2432,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 251,
+   "id": 203,
    "title": "Gracie Sann",
    "start": "2027-01-08T11:30:00.000Z",
    "price": null,
@@ -3023,7 +2444,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 252,
+   "id": 204,
    "title": "Anatreptix at The Retreat",
    "start": "2027-01-09T03:30:00.000Z",
    "price": null,
@@ -3047,7 +2468,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 254,
+   "id": 206,
    "title": "...and the mountain",
    "start": "2027-01-09T04:00:00.000Z",
    "price": 13,
@@ -3059,7 +2480,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 255,
+   "id": 207,
    "title": "A splendid afternoon in the front bar",
    "start": "2027-01-09T04:00:00.000Z",
    "price": null,
@@ -3071,7 +2492,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 256,
+   "id": 208,
    "title": "SUMMER'S CALL - Quiet Essence live with Calder Park and The Morningbirds",
    "start": "2027-01-09T04:00:00.761Z",
    "price": 20,
@@ -3107,7 +2528,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 259,
+   "id": 211,
    "title": "Lady Love Potion",
    "start": "2027-01-09T06:00:00.000Z",
    "price": null,
@@ -3131,7 +2552,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 261,
+   "id": 213,
    "title": "Phoenix & Freddie",
    "start": "2027-01-09T07:00:00.041Z",
    "price": null,
@@ -3143,7 +2564,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 262,
+   "id": 214,
    "title": "Firefly Horns",
    "start": "2027-01-09T08:00:00.000Z",
    "price": null,
@@ -3167,7 +2588,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 264,
+   "id": 216,
    "title": "LARGE MIRAGE - 'WATCHING' SINGLE TOUR w/ Neon Goblin // Fur Blossom",
    "start": "2027-01-09T08:30:00.000Z",
    "price": 24,
@@ -3179,7 +2600,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 265,
+   "id": 217,
    "title": "ANA",
    "start": "2027-01-09T08:30:00.000Z",
    "price": 40.4,
@@ -3191,7 +2612,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 266,
+   "id": 218,
    "title": "Michelle Nicolle Quartet – Bennetts Lane Jazz Club",
    "start": "2027-01-09T09:00:00.000Z",
    "price": 40,
@@ -3203,7 +2624,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 267,
+   "id": 219,
    "title": "OjiAji",
    "start": "2027-01-09T09:00:00.000Z",
    "price": null,
@@ -3215,7 +2636,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 268,
+   "id": 220,
    "title": "It's Your Fault - Single Launch",
    "start": "2027-01-09T09:00:00.000Z",
    "price": 16.35,
@@ -3227,7 +2648,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 269,
+   "id": 221,
    "title": "Groove Vultures - New Year's Groove",
    "start": "2027-01-09T09:00:00.000Z",
    "price": 17.85,
@@ -3239,7 +2660,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 270,
+   "id": 222,
    "title": "Glenn Waverley and the Mentones",
    "start": "2027-01-09T09:00:00.428Z",
    "price": null,
@@ -3251,7 +2672,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 271,
+   "id": 223,
    "title": "A Midsummer Nighthawks Dream",
    "start": "2027-01-09T09:00:00.447Z",
    "price": 15,
@@ -3263,7 +2684,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 272,
+   "id": 224,
    "title": "Chasing Astrid w/ celltowers and The Merge",
    "start": "2027-01-09T09:30:00.000Z",
    "price": 14.3,
@@ -3275,7 +2696,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 273,
+   "id": 225,
    "title": "DJ Arabella",
    "start": "2027-01-09T12:00:00.000Z",
    "price": null,
@@ -3287,7 +2708,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 274,
+   "id": 226,
    "title": "Rob Michel",
    "start": "2027-01-09T13:00:00.000Z",
    "timeTba": true,
@@ -3300,7 +2721,7 @@
    "suburb": "Clifton Hill"
   },
   {
-   "id": 275,
+   "id": 227,
    "title": "Shantael Raphael",
    "start": "2027-01-10T03:00:00.000Z",
    "price": null,
@@ -3312,7 +2733,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 276,
+   "id": 228,
    "title": "Ellen James and The Dream Jam",
    "start": "2027-01-10T04:30:00.000Z",
    "price": 15,
@@ -3336,7 +2757,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 278,
+   "id": 230,
    "title": "Back Alley Sally",
    "start": "2027-01-10T05:00:00.587Z",
    "price": null,
@@ -3348,7 +2769,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 279,
+   "id": 231,
    "title": "Winner Winner Chicken Dinner DJs",
    "start": "2027-01-10T06:00:00.000Z",
    "price": null,
@@ -3372,7 +2793,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 281,
+   "id": 233,
    "title": "Gabe Fatin & Brian Abrahams",
    "start": "2027-01-10T07:00:00.313Z",
    "price": null,
@@ -3384,7 +2805,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 282,
+   "id": 234,
    "title": "**FREE ENTRY** Monty Shnier Quartet (Front Bar)",
    "start": "2027-01-10T07:30:00.000Z",
    "price": null,
@@ -3396,7 +2817,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 283,
+   "id": 235,
    "title": "The Workers Comedy Club",
    "start": "2027-01-10T07:30:00.000Z",
    "price": 4.6,
@@ -3408,7 +2829,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 284,
+   "id": 236,
    "title": "Mr Dalliard",
    "start": "2027-01-10T08:00:00.000Z",
    "price": null,
@@ -3420,7 +2841,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 285,
+   "id": 237,
    "title": "DANIEL GASSIN TRIO (Paris/Melb)- JL Room",
    "start": "2027-01-10T08:30:00.000Z",
    "price": 25,
@@ -3432,7 +2853,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 286,
+   "id": 238,
    "title": "Moz Groove",
    "start": "2027-01-10T09:00:00.000Z",
    "price": null,
@@ -3444,7 +2865,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 287,
+   "id": 239,
    "title": "[FREE ENTRY] BODY LANGUAGE | WITH WALKING DISTANCE",
    "start": "2027-01-10T09:00:00.000Z",
    "price": null,
@@ -3456,7 +2877,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 288,
+   "id": 240,
    "title": "Sunflower Jam",
    "start": "2027-01-11T07:00:00.818Z",
    "price": null,
@@ -3468,7 +2889,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 289,
+   "id": 241,
    "title": "‘Social Sanctuary’ with Lalu, Celltowers + stockings",
    "start": "2027-01-11T08:00:00.000Z",
    "price": null,
@@ -3480,7 +2901,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 290,
+   "id": 242,
    "title": "Transients: Dasika/Anderson/Keller – JazzLab",
    "start": "2027-01-11T08:30:00.000Z",
    "price": 25,
@@ -3492,7 +2913,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 291,
+   "id": 243,
    "title": "Janina Berlin & Onur Puza Trio",
    "start": "2027-01-12T07:00:00.074Z",
    "price": null,
@@ -3504,7 +2925,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 292,
+   "id": 244,
    "title": "Make It Up Club",
    "start": "2027-01-12T08:30:00.000Z",
    "price": null,
@@ -3516,7 +2937,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 293,
+   "id": 245,
    "title": "Tessie Overmyer – The JazzLab",
    "start": "2027-01-12T08:30:00.000Z",
    "price": 30,
@@ -3528,7 +2949,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 294,
+   "id": 246,
    "title": "Creature Feature",
    "start": "2027-01-13T08:00:00.000Z",
    "price": 5,
@@ -3540,7 +2961,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 295,
+   "id": 247,
    "title": "DUO RUUT (EST) AUSTRALIAN TOUR",
    "start": "2027-01-13T08:00:00.000Z",
    "price": 38.7,
@@ -3552,7 +2973,19 @@
    "suburb": "Carlton"
   },
   {
-   "id": 296,
+   "id": 248,
+   "title": "Cross/Cook + Anderson/Dasika – JazzLab",
+   "start": "2027-01-13T08:30:00.000Z",
+   "price": 25,
+   "status": "onsale",
+   "url": "https://thejazzlab.com.au/event/claire-cross-jazzlab/",
+   "linkType": "tickets",
+   "venueId": "jazzlab",
+   "venue": "The Jazzlab",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 249,
    "title": "Agatha at The Retreat Hotel Brunswick",
    "start": "2027-01-13T08:30:00.000Z",
    "price": null,
@@ -3564,7 +2997,31 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 297,
+   "id": 250,
+   "title": "Matthew Kennedy w/ Mutual Friends Of Former Lovers + The Anti-Socials",
+   "start": "2027-01-13T09:00:00.000Z",
+   "price": 16,
+   "status": "onsale",
+   "url": "https://baropen.oztix.com.au/outlet/event/10f9c0f5-69ee-4d66-8503-dc68270434e2",
+   "linkType": "tickets",
+   "venueId": "baropen",
+   "venue": "Bar Open",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 251,
+   "title": "[FREE ENTRY] Orchestra Massive | JANUARY RESIDENCY",
+   "start": "2027-01-13T09:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/488eab77-b203-4f3b-8ec5-48c45f41ce5c",
+   "linkType": "tickets",
+   "venueId": "evelyn",
+   "venue": "The Evelyn",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 252,
    "title": "Bernard Alexander Trio",
    "start": "2027-01-14T07:00:00.750Z",
    "price": null,
@@ -3576,7 +3033,43 @@
    "suburb": "Northcote"
   },
   {
-   "id": 298,
+   "id": 253,
+   "title": "**FREE ENTRY** Ben Carr Quartet (Front Bar)",
+   "start": "2027-01-14T07:30:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://baropen.oztix.com.au/outlet/event/149524ab-2dc8-463e-9ef0-71203215c916",
+   "linkType": "tickets",
+   "venueId": "baropen",
+   "venue": "Bar Open",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 254,
+   "title": "SWAN DRY - EP Launch @ Cactus Room with Minibus & Limited Release",
+   "start": "2027-01-14T08:00:00.000Z",
+   "price": 18.9,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/3936e0e5-d434-4135-b5c2-0ca5d49152ae",
+   "linkType": "tickets",
+   "venueId": "cactus",
+   "venue": "Cactus Room",
+   "suburb": "Thornbury"
+  },
+  {
+   "id": 255,
+   "title": "The Funk Circuit ft. The Two Face Trio",
+   "start": "2027-01-14T08:00:00.000Z",
+   "price": 12.75,
+   "status": "onsale",
+   "url": "https://theworkersclub.oztix.com.au/outlet/event/9aec7625-f625-42c5-a6f0-ffe7d926214c",
+   "linkType": "tickets",
+   "venueId": "workers",
+   "venue": "The Workers Club",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 256,
    "title": "Georgia Rodgers",
    "start": "2027-01-14T08:00:00.778Z",
    "price": null,
@@ -3586,6 +3079,30 @@
    "venueId": "edi",
    "venue": "Edinburgh Castle",
    "suburb": "Brunswick"
+  },
+  {
+   "id": 257,
+   "title": "Charlie-Moon Meader – Bennetts Lane Jazz Club",
+   "start": "2027-01-14T08:30:00.000Z",
+   "price": 30,
+   "status": "onsale",
+   "url": "https://thejazzlab.com.au/event/charlie-moon-meader/",
+   "linkType": "tickets",
+   "venueId": "jazzlab",
+   "venue": "The Jazzlab",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 258,
+   "title": "Connor Stanton w/ Justus + Ivy",
+   "start": "2027-01-14T09:00:00.000Z",
+   "price": 13.3,
+   "status": "onsale",
+   "url": "https://baropen.oztix.com.au/outlet/event/cdec501e-8d06-4c37-b8f5-21043bce8a09",
+   "linkType": "tickets",
+   "venueId": "baropen",
+   "venue": "Bar Open",
+   "suburb": "Fitzroy"
   },
   {
    "id": 303,
@@ -3600,7 +3117,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 300,
+   "id": 260,
    "title": "Nocto Nocto",
    "start": "2027-01-14T10:00:00.000Z",
    "price": null,
@@ -3624,7 +3141,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 302,
+   "id": 262,
    "title": "Emma Volard (DJ)",
    "start": "2027-01-15T07:00:00.000Z",
    "price": null,
@@ -3636,7 +3153,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 303,
+   "id": 263,
    "title": "Rachel Clark",
    "start": "2027-01-15T07:00:00.940Z",
    "price": null,
@@ -3648,7 +3165,19 @@
    "suburb": "Northcote"
   },
   {
-   "id": 304,
+   "id": 264,
+   "title": "**FREE ENTRY** The Red 40 (Front Bar)",
+   "start": "2027-01-15T07:30:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://baropen.oztix.com.au/outlet/event/ce3a8cf6-fb26-4cd4-b005-52292bb900e5",
+   "linkType": "tickets",
+   "venueId": "baropen",
+   "venue": "Bar Open",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 265,
    "title": "MUSHROOM GIANT + BUSHIDO",
    "start": "2027-01-15T07:30:00.000Z",
    "price": 24,
@@ -3684,7 +3213,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 307,
+   "id": 268,
    "title": "SCHOLAR OF SIN",
    "start": "2027-01-15T08:30:00.000Z",
    "price": 14.8,
@@ -3696,7 +3225,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 308,
+   "id": 269,
    "title": "The Bancrofts",
    "start": "2027-01-15T09:00:00.000Z",
    "price": 18.9,
@@ -3708,7 +3237,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 309,
+   "id": 270,
    "title": "GRIM RHYTHM",
    "start": "2027-01-15T09:00:00.000Z",
    "price": 17.75,
@@ -3720,7 +3249,19 @@
    "suburb": "Carlton"
   },
   {
-   "id": 310,
+   "id": 271,
+   "title": "Rebecca Mendoza Quartet – Bennetts Lane",
+   "start": "2027-01-15T09:00:00.000Z",
+   "price": 40,
+   "status": "onsale",
+   "url": "https://thejazzlab.com.au/event/rebecca-mendoza-quartet-bennetts-lane/",
+   "linkType": "tickets",
+   "venueId": "jazzlab",
+   "venue": "The Jazzlab",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 272,
    "title": "DREAMWORM PRAXIS ALBUM LAUNCH FEATURING SERPENTRY, FLITCRAFT AND TERRA VALE",
    "start": "2027-01-15T09:00:00.000Z",
    "price": 23.5,
@@ -3732,7 +3273,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 311,
+   "id": 273,
    "title": "Caruso Live At The Workers Club",
    "start": "2027-01-15T09:00:00.000Z",
    "price": 17.85,
@@ -3744,7 +3285,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 312,
+   "id": 274,
    "title": "Ania Reynolds",
    "start": "2027-01-15T09:00:00.428Z",
    "price": null,
@@ -3756,7 +3297,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 313,
+   "id": 275,
    "title": "Max Konig",
    "start": "2027-01-15T11:00:00.000Z",
    "price": null,
@@ -3768,7 +3309,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 314,
+   "id": 276,
    "title": "DJ TIM",
    "start": "2027-01-15T12:00:00.000Z",
    "price": null,
@@ -3780,7 +3321,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 315,
+   "id": 277,
    "title": "The Coolabahs \"Tangover\" - Free Show at LC with RQTBL and Ropeable",
    "start": "2027-01-16T01:00:00.000Z",
    "price": null,
@@ -3804,7 +3345,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 317,
+   "id": 279,
+   "title": "Human Fly Takeover! · With...",
+   "start": "2027-01-16T03:00:00.000Z",
+   "price": null,
+   "status": "free",
+   "url": "https://deserthighways.com/pages/gigs",
+   "linkType": "details",
+   "venueId": "deserthighways",
+   "venue": "Desert Highways",
+   "suburb": "Reservoir"
+  },
+  {
+   "id": 280,
    "title": "Contact Sport",
    "start": "2027-01-16T04:00:00.196Z",
    "price": 20,
@@ -3816,7 +3369,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 318,
+   "id": 281,
    "title": "Kim Salmon",
    "start": "2027-01-16T04:30:00.000Z",
    "price": 28.3,
@@ -3828,7 +3381,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 319,
+   "id": 282,
    "title": "Kurt Paradise",
    "start": "2027-01-16T06:00:00.000Z",
    "price": null,
@@ -3840,7 +3393,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 320,
+   "id": 283,
    "title": "Forward Ever: O.B.F. (France)",
    "start": "2027-01-16T07:00:00.000Z",
    "price": 40,
@@ -3852,7 +3405,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 321,
+   "id": 284,
    "title": "Katankin",
    "start": "2027-01-16T07:00:00.544Z",
    "price": null,
@@ -3888,7 +3441,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 324,
+   "id": 287,
    "title": "Scrapyard EP Launch",
    "start": "2027-01-16T08:30:00.000Z",
    "price": 23.5,
@@ -3900,7 +3453,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 325,
+   "id": 288,
    "title": "GUN LAWS",
    "start": "2027-01-16T08:30:00.000Z",
    "price": 14.8,
@@ -3924,7 +3477,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 327,
+   "id": 290,
    "title": "R.M.F.C. Live at The Curtin",
    "start": "2027-01-16T09:00:00.000Z",
    "price": 33.45,
@@ -3936,7 +3489,7 @@
    "suburb": "Carlton"
   },
   {
-   "id": 328,
+   "id": 291,
    "title": "P.P. Rebel",
    "start": "2027-01-16T09:00:00.000Z",
    "price": 29.1,
@@ -3948,7 +3501,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 329,
+   "id": 292,
    "title": "LEGENDS OF MOTORSPORT - launch",
    "start": "2027-01-16T09:00:00.000Z",
    "price": 20,
@@ -3960,11 +3513,11 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 330,
+   "id": 293,
    "title": "Algor Mortis “Sickness & Suffering Across Australia” w/ Resurrect",
    "start": "2027-01-16T09:00:00.000Z",
-   "price": 28.6,
-   "status": "onsale",
+   "price": null,
+   "status": "unknown",
    "url": "https://thetotehotel.oztix.com.au/outlet/event/2bc549cf-3412-4249-a205-bc919361bc00",
    "linkType": "tickets",
    "venueId": "tote",
@@ -3972,7 +3525,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 331,
+   "id": 294,
    "title": "Glenn Waverley and the Mentones",
    "start": "2027-01-16T09:00:00.428Z",
    "price": null,
@@ -3984,7 +3537,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 332,
+   "id": 295,
    "title": "Salsodromo Plays The Music of El Gran Combo de Puerto Rico",
    "start": "2027-01-16T09:30:00.000Z",
    "price": 29.1,
@@ -4008,7 +3561,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 334,
+   "id": 297,
    "title": "DJ Arabella",
    "start": "2027-01-16T12:00:00.000Z",
    "price": null,
@@ -4020,7 +3573,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 335,
+   "id": 298,
    "title": "[FREE ENTRY] BODY LANGUAGE | WITH WALKING DISTANCE",
    "start": "2027-01-17T03:00:00.000Z",
    "price": null,
@@ -4032,7 +3585,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 336,
+   "id": 299,
    "title": "Guess What? I Love You Album & Book Release Tour",
    "start": "2027-01-17T04:00:00.360Z",
    "price": 20,
@@ -4044,7 +3597,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 337,
+   "id": 300,
    "title": "Rosario De Marco",
    "start": "2027-01-17T05:00:00.918Z",
    "price": null,
@@ -4056,7 +3609,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 338,
+   "id": 301,
    "title": "Lalady (DJ) in The Retreat Beer Garden",
    "start": "2027-01-17T06:00:00.000Z",
    "price": null,
@@ -4068,7 +3621,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 339,
+   "id": 302,
    "title": "Gabe Fatin & Brian Abrahams",
    "start": "2027-01-17T07:00:00.530Z",
    "price": null,
@@ -4080,7 +3633,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 340,
+   "id": 303,
    "title": "Moz Grooveq",
    "start": "2027-01-17T09:00:00.000Z",
    "price": null,
@@ -4092,7 +3645,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 341,
+   "id": 304,
    "title": "Sunflower Jam",
    "start": "2027-01-18T07:00:00.938Z",
    "price": null,
@@ -4104,7 +3657,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 342,
+   "id": 305,
    "title": "The Wesley Jamme",
    "start": "2027-01-19T08:00:00.015Z",
    "price": null,
@@ -4116,7 +3669,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 343,
+   "id": 306,
    "title": "Creature Feature",
    "start": "2027-01-20T08:00:00.000Z",
    "price": 5,
@@ -4128,7 +3681,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 344,
+   "id": 307,
    "title": "OGRE YOU ASSHOLE (JAPAN) AUSTRALIA TOUR 2027",
    "start": "2027-01-20T08:00:00.000Z",
    "price": 69.45,
@@ -4152,6 +3705,18 @@
    "suburb": "Brunswick"
   },
   {
+   "id": 309,
+   "title": "[FREE ENTRY] Orchestra Massive | JANUARY RESIDENCY",
+   "start": "2027-01-20T09:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/4b65325a-fc97-4fc5-acfe-f37547fb6143",
+   "linkType": "tickets",
+   "venueId": "evelyn",
+   "venue": "The Evelyn",
+   "suburb": "Fitzroy"
+  },
+  {
    "id": 346,
    "title": "GODDESS GROOVES - FINALE",
    "start": "2027-01-21T07:00:00.000Z",
@@ -4164,7 +3729,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 347,
+   "id": 311,
    "title": "Bernard Alexander Trio",
    "start": "2027-01-21T07:00:00.838Z",
    "price": null,
@@ -4200,7 +3765,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 350,
+   "id": 314,
    "title": "Alantica: supported by Arnold Drive and The Band Tamborine",
    "start": "2027-01-21T08:00:00.000Z",
    "price": 13.3,
@@ -4212,7 +3777,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 351,
+   "id": 315,
    "title": "Georgia Rodgers",
    "start": "2027-01-21T08:00:00.778Z",
    "price": null,
@@ -4224,7 +3789,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 352,
+   "id": 316,
    "title": "TULUA (IRE) Australian Tour",
    "start": "2027-01-21T08:30:00.541Z",
    "price": 35,
@@ -4236,7 +3801,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 353,
+   "id": 317,
    "title": "The Platinum Project : Launch of the Phunc",
    "start": "2027-01-21T09:00:00.000Z",
    "price": 17.85,
@@ -4248,7 +3813,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 354,
+   "id": 318,
    "title": "Mantell",
    "start": "2027-01-21T09:00:00.000Z",
    "price": null,
@@ -4272,7 +3837,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 356,
+   "id": 320,
    "title": "Totem Quartet",
    "start": "2027-01-21T10:00:00.000Z",
    "price": null,
@@ -4284,7 +3849,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 357,
+   "id": 321,
    "title": "AKA Zeb",
    "start": "2027-01-22T07:00:00.000Z",
    "price": null,
@@ -4308,7 +3873,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 359,
+   "id": 323,
    "title": "The Mouth",
    "start": "2027-01-22T08:00:00.000Z",
    "price": null,
@@ -4344,7 +3909,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 362,
+   "id": 326,
    "title": "Ghostsmoker",
    "start": "2027-01-22T08:30:00.000Z",
    "price": 23.8,
@@ -4356,7 +3921,19 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 363,
+   "id": 327,
+   "title": "Studio 178 Presents, Robbie Thunder",
+   "start": "2027-01-22T08:30:00.000Z",
+   "price": 16.35,
+   "status": "onsale",
+   "url": "https://thelastchance.oztix.com.au/outlet/event/8a70bc1f-d172-4d30-8542-cd69f4257bc5",
+   "linkType": "tickets",
+   "venueId": "lastchance",
+   "venue": "The Last Chance",
+   "suburb": "North Melbourne"
+  },
+  {
+   "id": 328,
    "title": "Devil's Jukebox @ The Retreat w/ The Earthquakes + Grim Things + Mercury Creeps + The Lost Tones",
    "start": "2027-01-22T08:30:00.000Z",
    "price": 17.85,
@@ -4368,7 +3945,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 364,
+   "id": 329,
    "title": "OFFSET VISION (TAS)",
    "start": "2027-01-22T09:00:00.000Z",
    "price": 29.1,
@@ -4380,19 +3957,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 365,
-   "title": "Lou Barlow (USA)",
-   "start": "2027-01-22T09:00:00.000Z",
-   "price": 67,
-   "status": "onsale",
-   "url": "https://tickets.northcotesocialclub.com/outlet/event/865b2e0c-d850-4775-a773-4dc5b35e265f",
-   "linkType": "tickets",
-   "venueId": "nsc",
-   "venue": "Northcote Social Club",
-   "suburb": "Northcote"
-  },
-  {
-   "id": 366,
+   "id": 330,
    "title": "Kinematic",
    "start": "2027-01-22T09:00:00.234Z",
    "price": null,
@@ -4404,7 +3969,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 367,
+   "id": 331,
    "title": "Oliver Jach and friends invite you to Come on Feel the Illinoise! A Sufjan Stevens tribute concert",
    "start": "2027-01-22T09:00:00.438Z",
    "price": 20,
@@ -4416,7 +3981,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 368,
+   "id": 332,
    "title": "MONEY TALKS @ NIGHTHAWKS!!! | Bigger Boot w/ katie dey & Opera",
    "start": "2027-01-22T09:15:00.266Z",
    "price": 20,
@@ -4428,7 +3993,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 369,
+   "id": 333,
    "title": "Rory Tiganis-Hannan",
    "start": "2027-01-22T10:00:00.000Z",
    "price": null,
@@ -4440,7 +4005,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 370,
+   "id": 334,
    "title": "Touch Of Funk - Melbourne",
    "start": "2027-01-22T10:00:00.000Z",
    "price": null,
@@ -4452,7 +4017,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 371,
+   "id": 335,
    "title": "DJ Arabella",
    "start": "2027-01-22T12:00:00.000Z",
    "price": null,
@@ -4464,7 +4029,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 372,
+   "id": 336,
    "title": "50 YEARS OF BAD DECISIONS",
    "start": "2027-01-23T06:00:00.000Z",
    "price": 25,
@@ -4476,7 +4041,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 373,
+   "id": 337,
    "title": "Janina Berlin & Onur Puza Trio",
    "start": "2027-01-23T07:00:00.766Z",
    "price": null,
@@ -4488,7 +4053,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 374,
+   "id": 338,
    "title": "Back From The Grave! Human Fly Zine Party at The Graveyard",
    "start": "2027-01-23T07:30:26.000Z",
    "price": 22.49,
@@ -4500,7 +4065,7 @@
    "suburb": "Coburg North"
   },
   {
-   "id": 375,
+   "id": 339,
    "title": "The Burrows",
    "start": "2027-01-23T08:00:00.000Z",
    "price": null,
@@ -4524,7 +4089,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 377,
+   "id": 341,
    "title": "The Kittyhawks EP Launch",
    "start": "2027-01-23T08:00:00.000Z",
    "price": 28.05,
@@ -4536,7 +4101,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 378,
+   "id": 342,
    "title": "TATYANA - Girl On The Loose",
    "start": "2027-01-23T09:00:00.000Z",
    "price": 29.1,
@@ -4548,7 +4113,19 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 379,
+   "id": 343,
+   "title": "BOB LOG III RETURNS - BACK IN OZ!!!",
+   "start": "2027-01-23T09:00:00.000Z",
+   "price": 23.5,
+   "status": "onsale",
+   "url": "https://thelastchance.oztix.com.au/outlet/event/39d969ba-95fe-448f-bebd-12bf9c6fedad",
+   "linkType": "tickets",
+   "venueId": "lastchance",
+   "venue": "The Last Chance",
+   "suburb": "North Melbourne"
+  },
+  {
+   "id": 344,
    "title": "Mango Zest - Nacho Libre Single Launch",
    "start": "2027-01-23T09:00:00.000Z",
    "price": 16.35,
@@ -4560,7 +4137,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 380,
+   "id": 345,
    "title": "Steamboat Whistlers",
    "start": "2027-01-23T09:00:00.621Z",
    "price": null,
@@ -4584,7 +4161,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 382,
+   "id": 347,
    "title": "Peter Jefferies (NZ)",
    "start": "2027-01-23T09:30:00.000Z",
    "price": 64.9,
@@ -4596,7 +4173,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 383,
+   "id": 348,
    "title": "Tandem Reserve",
    "start": "2027-01-23T12:00:00.000Z",
    "price": null,
@@ -4608,7 +4185,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 384,
+   "id": 349,
    "title": "[FREE ENTRY] BODY LANGUAGE | WITH WALKING DISTANCE",
    "start": "2027-01-24T03:00:00.000Z",
    "price": null,
@@ -4620,7 +4197,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 385,
+   "id": 350,
    "title": "The Cinematics",
    "start": "2027-01-24T03:00:00.000Z",
    "price": null,
@@ -4632,7 +4209,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 386,
+   "id": 351,
    "title": "Good Habits - 'Better for Now' Tour",
    "start": "2027-01-24T04:00:00.250Z",
    "price": 30,
@@ -4644,7 +4221,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 387,
+   "id": 352,
    "title": "Rosario De Marco",
    "start": "2027-01-24T05:00:00.918Z",
    "price": null,
@@ -4668,7 +4245,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 389,
+   "id": 354,
    "title": "Gracie Sann",
    "start": "2027-01-24T06:00:00.000Z",
    "price": null,
@@ -4692,7 +4269,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 391,
+   "id": 356,
    "title": "Aryan Shehran Trio",
    "start": "2027-01-24T07:00:00.921Z",
    "price": null,
@@ -4704,7 +4281,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 392,
+   "id": 357,
    "title": "Real Young & Lazy Horse (NY, USA)",
    "start": "2027-01-24T07:30:00.000Z",
    "price": 66.9,
@@ -4716,7 +4293,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 393,
+   "id": 358,
    "title": "PUNCHBOWL | El Niño Summer EP Launch",
    "start": "2027-01-24T08:00:00.000Z",
    "price": 12.75,
@@ -4728,7 +4305,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 394,
+   "id": 359,
    "title": "Moz Groove",
    "start": "2027-01-24T09:00:00.000Z",
    "price": null,
@@ -4740,7 +4317,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 395,
+   "id": 360,
    "title": "Sunflower Jam",
    "start": "2027-01-25T07:00:00.912Z",
    "price": null,
@@ -4764,7 +4341,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 397,
+   "id": 362,
    "title": "WAFT!",
    "start": "2027-01-25T12:00:00.000Z",
    "price": null,
@@ -4776,7 +4353,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 398,
+   "id": 363,
    "title": "Front Porch",
    "start": "2027-01-26T07:00:00.107Z",
    "price": null,
@@ -4788,7 +4365,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 399,
+   "id": 364,
    "title": "Creature Feature",
    "start": "2027-01-27T08:00:00.000Z",
    "price": 5,
@@ -4800,7 +4377,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 400,
+   "id": 365,
    "title": "Amadou Suso in The Retreat front bar",
    "start": "2027-01-27T08:00:00.000Z",
    "price": null,
@@ -4824,7 +4401,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 402,
+   "id": 367,
+   "title": "[FREE ENTRY] Orchestra Massive | JANUARY RESIDENCY",
+   "start": "2027-01-27T09:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/4bfabe7f-b137-4fc8-a1b5-78d7d63e850b",
+   "linkType": "tickets",
+   "venueId": "evelyn",
+   "venue": "The Evelyn",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 368,
    "title": "Onur Puza trio feat. Aaron McCoullough and Philip Rex",
    "start": "2027-01-28T07:00:00.256Z",
    "price": null,
@@ -4836,7 +4425,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 403,
+   "id": 369,
    "title": "Georgia Rodgers",
    "start": "2027-01-28T08:00:00.778Z",
    "price": null,
@@ -4848,7 +4437,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 404,
+   "id": 370,
    "title": "Dear Seattle | Self Titled EP 10 Year Anniversary Tour",
    "start": "2027-01-28T09:00:00.000Z",
    "price": 45.4,
@@ -4860,7 +4449,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 405,
+   "id": 371,
    "title": "Ella Jones",
    "start": "2027-01-28T09:00:00.268Z",
    "price": 20,
@@ -4872,7 +4461,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 406,
+   "id": 372,
    "title": "The AfroWestern Jazz Band",
    "start": "2027-01-28T10:00:00.000Z",
    "price": null,
@@ -4896,7 +4485,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 408,
+   "id": 374,
    "title": "Rakhi",
    "start": "2027-01-29T07:00:00.000Z",
    "price": null,
@@ -4920,10 +4509,10 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 410,
+   "id": 376,
    "title": "Sounds of Seattle",
    "start": "2027-01-29T08:00:00.000Z",
-   "price": 35.3,
+   "price": 40.4,
    "status": "onsale",
    "url": "https://tickets.northcotesocialclub.com/outlet/event/a7b2f17d-3497-4803-a1ee-79d3e94617f5",
    "linkType": "tickets",
@@ -4932,7 +4521,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 411,
+   "id": 377,
    "title": "DEATH TO ALL",
    "start": "2027-01-29T08:30:00.000Z",
    "price": 90.8,
@@ -4941,6 +4530,18 @@
    "linkType": "tickets",
    "venueId": "croxton",
    "venue": "The Croxton Bandroom",
+   "suburb": "Thornbury"
+  },
+  {
+   "id": 378,
+   "title": "Smooth Brains - EP LAUNCH",
+   "start": "2027-01-29T09:00:00.000Z",
+   "price": 24,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/9388319e-4e2b-4133-b0cb-92628462d87c",
+   "linkType": "tickets",
+   "venueId": "cactus",
+   "venue": "Cactus Room",
    "suburb": "Thornbury"
   },
   {
@@ -4956,7 +4557,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 413,
+   "id": 380,
+   "title": "Béton Armé - Montreal Oi Punk, live in Melbourne!",
+   "start": "2027-01-29T09:00:00.000Z",
+   "price": 43.8,
+   "status": "onsale",
+   "url": "https://johncurtinhotel.oztix.com.au/outlet/event/3a0f2171-722d-4c56-996a-0c305b460b66",
+   "linkType": "tickets",
+   "venueId": "curtin",
+   "venue": "John Curtin Hotel",
+   "suburb": "Carlton"
+  },
+  {
+   "id": 381,
    "title": "RAISING $$$ FOR PALESTINE",
    "start": "2027-01-29T09:00:00.000Z",
    "price": 17.35,
@@ -4968,7 +4581,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 414,
+   "id": 382,
    "title": "POWDERKEG – 'KEG TRAILER' EAST COAST AUS TOUR 26/27 [THE TOTE - MELBOURNE]",
    "start": "2027-01-29T09:00:00.000Z",
    "price": 16.35,
@@ -4980,7 +4593,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 415,
+   "id": 383,
    "title": "LITTLE QUIRKS",
    "start": "2027-01-29T09:00:00.000Z",
    "price": 33.95,
@@ -4992,7 +4605,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 416,
+   "id": 384,
    "title": "Kinematic",
    "start": "2027-01-29T09:00:00.234Z",
    "price": null,
@@ -5004,7 +4617,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 417,
+   "id": 385,
    "title": "Jeff Buckley Tribute",
    "start": "2027-01-29T09:00:00.415Z",
    "price": 25,
@@ -5016,7 +4629,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 418,
+   "id": 386,
    "title": "MissSkaTonic",
    "start": "2027-01-29T11:00:00.000Z",
    "price": null,
@@ -5028,7 +4641,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 419,
+   "id": 387,
    "title": "pHinioUS",
    "start": "2027-01-29T12:00:00.000Z",
    "price": null,
@@ -5064,7 +4677,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 422,
+   "id": 390,
    "title": "Klinger",
    "start": "2027-01-30T03:00:00.000Z",
    "price": null,
@@ -5076,7 +4689,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 423,
+   "id": 391,
    "title": "Your Embrace Single Launch / Sugartone",
    "start": "2027-01-30T04:00:00.750Z",
    "price": 20,
@@ -5100,7 +4713,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 425,
+   "id": 393,
    "title": "AKA Zeb",
    "start": "2027-01-30T06:00:00.000Z",
    "price": null,
@@ -5124,7 +4737,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 427,
+   "id": 395,
    "title": "Among The Restless ('The Seasons Tour' Album Launch)",
    "start": "2027-01-30T09:00:00.000Z",
    "price": 35.3,
@@ -5136,7 +4749,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 428,
+   "id": 396,
    "title": "Good Dogs Bite The Tote",
    "start": "2027-01-30T09:00:00.000Z",
    "price": null,
@@ -5148,7 +4761,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 429,
+   "id": 397,
    "title": "Glasshouse",
    "start": "2027-01-30T09:00:00.290Z",
    "price": null,
@@ -5160,7 +4773,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 430,
+   "id": 398,
    "title": "Chicabelly",
    "start": "2027-01-30T11:00:00.000Z",
    "price": null,
@@ -5172,7 +4785,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 431,
+   "id": 399,
    "title": "DJ Arabella",
    "start": "2027-01-30T12:00:00.000Z",
    "price": null,
@@ -5196,7 +4809,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 433,
+   "id": 401,
    "title": "[FREE ENTRY] BODY LANGUAGE | WITH WALKING DISTANCE",
    "start": "2027-01-31T03:00:00.000Z",
    "price": null,
@@ -5208,7 +4821,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 434,
+   "id": 402,
    "title": "Unfated Single Launch / An Afternoon with Orphia, featuring special guests Tom Hastings & Galena Marie",
    "start": "2027-01-31T03:00:00.447Z",
    "price": 15,
@@ -5220,7 +4833,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 435,
+   "id": 403,
    "title": "Evvy George & The Big Bird Band",
    "start": "2027-01-31T04:30:00.000Z",
    "price": 28.3,
@@ -5232,7 +4845,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 436,
+   "id": 404,
    "title": "Danny Ross",
    "start": "2027-01-31T05:00:00.095Z",
    "price": null,
@@ -5244,7 +4857,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 437,
+   "id": 405,
    "title": "Emma Volard (DJ)",
    "start": "2027-01-31T06:00:00.000Z",
    "price": null,
@@ -5256,7 +4869,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 438,
+   "id": 406,
    "title": "Get Rumpus",
    "start": "2027-01-31T07:00:00.612Z",
    "price": null,
@@ -5268,7 +4881,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 439,
+   "id": 407,
    "title": "Old Time Jam Session w/ Double Dole String Band",
    "start": "2027-01-31T07:30:00.000Z",
    "price": null,
@@ -5280,7 +4893,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 440,
+   "id": 408,
    "title": "Mox Groove",
    "start": "2027-01-31T09:00:00.000Z",
    "price": null,
@@ -5292,7 +4905,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 441,
+   "id": 409,
    "title": "Mike Frazier",
    "start": "2027-01-31T09:00:00.126Z",
    "price": 20,
@@ -5304,7 +4917,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 442,
+   "id": 410,
    "title": "Sunflower Jam",
    "start": "2027-02-01T07:00:00.541Z",
    "price": null,
@@ -5316,7 +4929,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 443,
+   "id": 411,
    "title": "Jazz School Hurt Me - Monthly Open Mic Jazz Jam",
    "start": "2027-02-01T08:00:00.000Z",
    "price": null,
@@ -5328,7 +4941,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 444,
+   "id": 412,
    "title": "Bluegrassic Park",
    "start": "2027-02-02T07:00:00.933Z",
    "price": null,
@@ -5340,7 +4953,19 @@
    "suburb": "Northcote"
   },
   {
-   "id": 445,
+   "id": 413,
+   "title": "Sing & Scoot - Line Dancing",
+   "start": "2027-02-02T08:30:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/d699538c-e441-4101-8357-efc3d260205c",
+   "linkType": "tickets",
+   "venueId": "retreat",
+   "venue": "The Retreat Hotel",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 414,
    "title": "Creature Feature",
    "start": "2027-02-03T08:00:00.000Z",
    "price": 5,
@@ -5352,7 +4977,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 446,
+   "id": 415,
    "title": "Two Bean Soup",
    "start": "2027-02-04T07:00:00.567Z",
    "price": null,
@@ -5376,7 +5001,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 448,
+   "id": 417,
    "title": "Creature Club",
    "start": "2027-02-04T08:00:00.000Z",
    "price": null,
@@ -5388,7 +5013,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 449,
+   "id": 418,
    "title": "Lottie O’Hare Single Launch",
    "start": "2027-02-04T08:00:00.000Z",
    "price": 23.5,
@@ -5400,7 +5025,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 450,
+   "id": 419,
    "title": "Slow Crush (BE) - Australia Tour 2027",
    "start": "2027-02-04T09:00:00.000Z",
    "price": 50.5,
@@ -5412,7 +5037,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 451,
+   "id": 420,
    "title": "Wage Cut w// Meisie and The Bad Health",
    "start": "2027-02-04T09:15:00.882Z",
    "price": 20,
@@ -5424,7 +5049,19 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 452,
+   "id": 421,
+   "title": "Emotive Experience",
+   "start": "2027-02-05T07:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/6f9a54e4-0e6e-4439-ab9b-4c034ca0ea5f",
+   "linkType": "tickets",
+   "venueId": "retreat",
+   "venue": "The Retreat Hotel",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 422,
    "title": "Toby Barrett",
    "start": "2027-02-05T07:00:00.177Z",
    "price": null,
@@ -5436,7 +5073,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 453,
+   "id": 423,
    "title": "The Saints ’73 - ’78",
    "start": "2027-02-05T08:00:00.000Z",
    "price": 89.95,
@@ -5448,11 +5085,11 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 454,
+   "id": 424,
    "title": "WA POWERHOUSE GRUB HIT THE GRAVEYARD",
    "start": "2027-02-05T08:00:52.000Z",
-   "price": 33.08,
-   "status": "onsale",
+   "price": null,
+   "status": "soldout",
    "url": "https://www.eventbrite.com.au/e/wa-powerhouse-grub-hit-the-graveyard-tickets-2005428159610",
    "linkType": "tickets",
    "venueId": "graveyard",
@@ -5460,7 +5097,7 @@
    "suburb": "Coburg North"
   },
   {
-   "id": 455,
+   "id": 425,
    "title": "TOTAL CHAOS (USA) + WOLFPACK and local supports",
    "start": "2027-02-05T08:30:00.000Z",
    "price": 29.6,
@@ -5484,7 +5121,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 457,
+   "id": 427,
    "title": "Stimpies ('Doing Good’ Aus Tour)",
    "start": "2027-02-05T09:00:00.000Z",
    "price": 29.1,
@@ -5496,7 +5133,19 @@
    "suburb": "Northcote"
   },
   {
-   "id": 458,
+   "id": 428,
+   "title": "Patterns ft. CHL",
+   "start": "2027-02-05T09:00:00.000Z",
+   "price": 28.6,
+   "status": "onsale",
+   "url": "https://theworkersclub.oztix.com.au/outlet/event/f9a9c3de-4bbd-41dc-810b-44ad10ded484",
+   "linkType": "tickets",
+   "venueId": "workers",
+   "venue": "The Workers Club",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 429,
    "title": "Rennie Pearson",
    "start": "2027-02-05T09:00:00.689Z",
    "price": 31,
@@ -5508,7 +5157,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 459,
+   "id": 430,
    "title": "T.K Reeve",
    "start": "2027-02-05T09:00:00.870Z",
    "price": null,
@@ -5517,6 +5166,54 @@
    "linkType": "details",
    "venueId": "edi",
    "venue": "Edinburgh Castle",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 431,
+   "title": "Salsodromo: Live band + Social Dancing at The Retreat Hotel Brunswick",
+   "start": "2027-02-05T09:30:00.000Z",
+   "price": 22.95,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/32616184-3a18-4635-a95a-ff1ee36a7f33",
+   "linkType": "tickets",
+   "venueId": "retreat",
+   "venue": "The Retreat Hotel",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 432,
+   "title": "Skins: 20 Year Anniversary Party - Melbourne",
+   "start": "2027-02-05T10:00:00.000Z",
+   "price": 17.85,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/e34c5b20-bb95-424d-b295-3d63d56617c9",
+   "linkType": "tickets",
+   "venueId": "evelyn",
+   "venue": "The Evelyn",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 433,
+   "title": "Paul Kidney Experience + Trappist Afterland - MATINEE SHOW",
+   "start": "2027-02-06T03:00:00.000Z",
+   "price": 18.9,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/b5c56837-5e89-4296-b3ea-5904cdca3452",
+   "linkType": "tickets",
+   "venueId": "cactus",
+   "venue": "Cactus Room",
+   "suburb": "Thornbury"
+  },
+  {
+   "id": 434,
+   "title": "Emmy Ryan Album Launch",
+   "start": "2027-02-06T03:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/970b6640-6908-41fd-a773-68ca32ce83d9",
+   "linkType": "tickets",
+   "venueId": "retreat",
+   "venue": "The Retreat Hotel",
    "suburb": "Brunswick"
   },
   {
@@ -5532,7 +5229,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 461,
+   "id": 436,
    "title": "Jasper Miles",
    "start": "2027-02-06T06:00:00.000Z",
    "price": null,
@@ -5556,7 +5253,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 463,
+   "id": 438,
    "title": "Pizza Death",
    "start": "2027-02-06T08:00:00.000Z",
    "price": 23.8,
@@ -5568,7 +5265,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 464,
+   "id": 439,
    "title": "The Offtopics",
    "start": "2027-02-06T08:30:00.000Z",
    "price": 20.4,
@@ -5580,7 +5277,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 465,
+   "id": 440,
    "title": "GRUB Album Tour",
    "start": "2027-02-06T09:00:00.000Z",
    "price": null,
@@ -5592,7 +5289,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 466,
+   "id": 441,
    "title": "Zipper LP Launch",
    "start": "2027-02-06T09:00:00.000Z",
    "price": 23.5,
@@ -5604,7 +5301,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 467,
+   "id": 442,
    "title": "AUSTRAL - DIASPORA NATIONAL ALBUM LAUNCH TOUR 2027",
    "start": "2027-02-07T05:00:00.000Z",
    "price": 18.4,
@@ -5616,7 +5313,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 468,
+   "id": 443,
    "title": "Get Rumpus",
    "start": "2027-02-07T05:00:00.428Z",
    "price": null,
@@ -5628,7 +5325,19 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 469,
+   "id": 444,
+   "title": "DJ WOLFIE",
+   "start": "2027-02-07T06:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.oztix.com.au/outlet/event/2b2d609d-092a-46bc-8bac-d4e8f62bf409",
+   "linkType": "tickets",
+   "venueId": "retreat",
+   "venue": "The Retreat Hotel",
+   "suburb": "Brunswick"
+  },
+  {
+   "id": 445,
    "title": "Tall Timber",
    "start": "2027-02-07T07:00:00.534Z",
    "price": null,
@@ -5640,7 +5349,19 @@
    "suburb": "Northcote"
   },
   {
-   "id": 470,
+   "id": 446,
+   "title": "GRUB",
+   "start": "2027-02-07T09:00:00.000Z",
+   "price": 35.2,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/fc45b169-c9ef-44a5-a3aa-9f927f6c3905",
+   "linkType": "tickets",
+   "venueId": "evelyn",
+   "venue": "The Evelyn",
+   "suburb": "Fitzroy"
+  },
+  {
+   "id": 447,
    "title": "Sunflower Jam",
    "start": "2027-02-08T07:00:00.575Z",
    "price": null,
@@ -5652,7 +5373,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 471,
+   "id": 448,
    "title": "Bluegrassic Park",
    "start": "2027-02-09T07:00:00.826Z",
    "price": null,
@@ -5664,7 +5385,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 472,
+   "id": 449,
    "title": "Creature Feature",
    "start": "2027-02-10T08:00:00.000Z",
    "price": 5,
@@ -5676,7 +5397,7 @@
    "suburb": "Brunswick East"
   },
   {
-   "id": 473,
+   "id": 450,
    "title": "Silent Planet (USA)",
    "start": "2027-02-10T08:00:00.000Z",
    "price": 64.9,
@@ -5688,7 +5409,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 474,
+   "id": 451,
    "title": "Two Bean Soup",
    "start": "2027-02-11T07:00:00.348Z",
    "price": null,
@@ -5712,7 +5433,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 476,
+   "id": 453,
    "title": "Wage Cut w/ Shot by Jane and Comedy",
    "start": "2027-02-11T09:00:00.916Z",
    "price": 20,
@@ -5724,7 +5445,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 477,
+   "id": 454,
    "title": "Toby Barrett",
    "start": "2027-02-12T07:00:00.285Z",
    "price": null,
@@ -5736,7 +5457,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 478,
+   "id": 455,
    "title": "Riley Pearce",
    "start": "2027-02-12T08:30:00.000Z",
    "price": 35.3,
@@ -5748,7 +5469,19 @@
    "suburb": "Northcote"
   },
   {
-   "id": 479,
+   "id": 456,
+   "title": "Sargent Baker \"Current State\" Album Launch",
+   "start": "2027-02-12T08:30:00.000Z",
+   "price": 16.35,
+   "status": "onsale",
+   "url": "https://thetotehotel.oztix.com.au/outlet/event/b9a1a4ba-735e-4207-8b04-6d5ad0260134",
+   "linkType": "tickets",
+   "venueId": "tote",
+   "venue": "The Tote",
+   "suburb": "Collingwood"
+  },
+  {
+   "id": 457,
    "title": "SKYSCRAPER STAN AND THE COMMISSION FLATS",
    "start": "2027-02-12T09:00:00.000Z",
    "price": 33.45,
@@ -5760,7 +5493,7 @@
    "suburb": "Carlton"
   },
   {
-   "id": 480,
+   "id": 458,
    "title": "Winterbourne | 'We Have Not Disappeared’",
    "start": "2027-02-12T09:00:00.000Z",
    "price": 48.45,
@@ -5772,7 +5505,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 481,
+   "id": 459,
    "title": "TV SMITH (THE ADVERTS) + PETER “BLACKIE” BLACK (HARD-ONS): A special acoustic evening at The Tote Upstairs",
    "start": "2027-02-12T09:00:00.000Z",
    "price": 34.2,
@@ -5784,7 +5517,7 @@
    "suburb": "Collingwood"
   },
   {
-   "id": 482,
+   "id": 460,
    "title": "T.K Reeve",
    "start": "2027-02-12T09:00:00.870Z",
    "price": null,
@@ -5796,7 +5529,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 483,
+   "id": 461,
    "title": "Belly Savalas",
    "start": "2027-02-12T11:00:00.000Z",
    "price": null,
@@ -5820,7 +5553,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 485,
+   "id": 463,
    "title": "SAVING FACE 'LOVE ABOVE ALL ELSE' ALBUM TOUR",
    "start": "2027-02-13T08:30:00.000Z",
    "price": 26.99,
@@ -5832,7 +5565,7 @@
    "suburb": "Carlton"
   },
   {
-   "id": 486,
+   "id": 464,
    "title": "RARA VIPER – Australian Album Tour",
    "start": "2027-02-13T09:00:00.000Z",
    "price": 34.19,
@@ -5844,7 +5577,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 487,
+   "id": 465,
    "title": "SPOONFUL PLAYS BEANO",
    "start": "2027-02-13T09:00:00.000Z",
    "price": 29.25,
@@ -5856,7 +5589,7 @@
    "suburb": "Thornbury"
   },
   {
-   "id": 488,
+   "id": 466,
    "title": "TV SMITH'S ADVERTS (HARD-ONS) live at Last Chance R N R Bar",
    "start": "2027-02-13T09:00:00.000Z",
    "price": 50.5,
@@ -5868,7 +5601,7 @@
    "suburb": "North Melbourne"
   },
   {
-   "id": 489,
+   "id": 467,
    "title": "David Cosma",
    "start": "2027-02-13T09:00:00.019Z",
    "price": null,
@@ -5880,7 +5613,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 490,
+   "id": 468,
    "title": "Nathan Ball \"What's new old friend?\" Australian Tour",
    "start": "2027-02-13T09:00:00.694Z",
    "price": 50,
@@ -5890,18 +5623,6 @@
    "venueId": "wesleyanne",
    "venue": "Wesley Anne",
    "suburb": "Northcote"
-  },
-  {
-   "id": 491,
-   "title": "Harrison Presents: Secret Rivalry Rave",
-   "start": "2027-02-13T10:00:00.000Z",
-   "price": null,
-   "status": "unknown",
-   "url": "https://tickets.oztix.com.au/outlet/event/1fa7a45e-2791-4b24-bf4d-156545c23437",
-   "linkType": "tickets",
-   "venueId": "retreat",
-   "venue": "The Retreat Hotel",
-   "suburb": "Brunswick"
   },
   {
    "id": 481,
@@ -5916,7 +5637,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 493,
+   "id": 470,
    "title": "Get Rumpus",
    "start": "2027-02-14T05:00:00.428Z",
    "price": null,
@@ -5928,7 +5649,7 @@
    "suburb": "Brunswick"
   },
   {
-   "id": 494,
+   "id": 471,
    "title": "Tall Timber",
    "start": "2027-02-14T07:00:00.620Z",
    "price": null,
@@ -5940,7 +5661,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 495,
+   "id": 472,
    "title": "The Workers Comedy Club",
    "start": "2027-02-14T07:30:00.000Z",
    "price": 4.6,
@@ -5950,6 +5671,42 @@
    "venueId": "workers",
    "venue": "The Workers Club",
    "suburb": "Fitzroy"
+  },
+  {
+   "id": 473,
+   "title": "Sunflower Jam",
+   "start": "2027-02-15T07:00:00.894Z",
+   "price": null,
+   "status": "free",
+   "url": "https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l-8bc7d-jflnf-lbdx8-3k488-h3psn-sdlxf-dc64e-4megl-ewj2h-9ge6h-7n6p6-r6kwt-rdhzx-5k3cm-je4d5-574fe",
+   "linkType": "details",
+   "venueId": "wesleyanne",
+   "venue": "Wesley Anne",
+   "suburb": "Northcote"
+  },
+  {
+   "id": 474,
+   "title": "‘Social Sanctuary’ Lunar New Year Party with Matahara, silver m00n water + Blood Lotus",
+   "start": "2027-02-15T08:00:00.000Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://tickets.northcotesocialclub.com/outlet/event/09766619-4ec0-4f76-9b40-e3c87c6be7be",
+   "linkType": "tickets",
+   "venueId": "nsc",
+   "venue": "Northcote Social Club",
+   "suburb": "Northcote"
+  },
+  {
+   "id": 475,
+   "title": "Bluegrassic Park",
+   "start": "2027-02-16T07:00:00.642Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://wesleyanne.com.au/events/bluegrassic-park-c879m-xzb48",
+   "linkType": "details",
+   "venueId": "wesleyanne",
+   "venue": "Wesley Anne",
+   "suburb": "Northcote"
   }
  ]
 }
