@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:40:49.093Z",
+ "generatedAt": "2026-12-19T10:29:12.208Z",
  "venues": [
   {
    "id": "tote",
@@ -37,7 +37,7 @@
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175"
+     "200 https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf"
     ]
    }
   },
@@ -211,13 +211,11 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
-    ]
+    "firstFetches": []
    }
   },
   {
@@ -306,18 +304,18 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 12,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 16,
+    "fetched": 15,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://nighthawksbar.com.au/allgigs?format=json",
-     "200 https://events.humanitix.com/years-end-rock-celebration",
-     "200 https://events.humanitix.com/good-dogs-bite-launch"
+     "200 https://events.humanitix.com/good-dogs-bite-launch",
+     "200 https://events.humanitix.com/the-modern-history-and-friends-at-nighthawks"
     ]
    }
   },
@@ -366,7 +364,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 6,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -382,17 +380,16 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 2,
+   "count": 1,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 3,
+    "fetched": 2,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/19/van-walker-amp-greg-field",
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/12/20/beer-garden-thomas-deer-and"
     ]
    }
@@ -452,18 +449,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 55,
+   "count": 54,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 80,
+    "fetched": 79,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/a-man-called-son",
-     "200 https://wesleyanne.com.au/events/kier-stevens-dec-mbllr"
+     "200 https://wesleyanne.com.au/events/kier-stevens-dec-mbllr",
+     "200 https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l"
     ]
    }
   },
@@ -504,7 +501,7 @@
   {
    "id": "creature",
    "name": "Creature Bar",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -524,24 +521,24 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 245,
+    "fetched": 233,
     "failed": [
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/northern-voices-social-choir/201346",
-     "403 https://www.moshtix.com.au/v2/event/northern-voices-social-choir/201346",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/immy-owusu-hole-in-my-name-single-laun",
-     "403 https://www.moshtix.com.au/v2/event/immy-owusu-hole-in-my-name-single-launch/202160",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A",
+     "403 https://www.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A0/201535",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen"
     ],
-    "ticketLinks": 61,
+    "ticketLinks": 58,
     "noEventData": [
-     "https://www.moshtix.com.au/v2/event/northern-voices-social-choir/201346",
-     "https://www.moshtix.com.au/v2/event/immy-owusu-hole-in-my-name-single-launch/202160",
-     "https://www.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A0/201535"
+     "https://www.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A0/201535",
+     "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871"
     ],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/northern-voices-social-choir/201346",
-     "403 https://www.moshtix.com.au/v2/event/northern-voices-social-choir/201346"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A",
+     "403 https://www.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A0/201535"
     ]
    }
   },
