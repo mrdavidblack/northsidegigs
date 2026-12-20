@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-20T10:37:01.650Z",
+ "generatedAt": "2026-12-20T22:12:29.601Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 25,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 36,
     "failed": [],
-    "ticketLinks": 34,
+    "ticketLinks": 33,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -26,31 +26,31 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 20,
+    "fetched": 18,
     "failed": [],
-    "ticketLinks": 13,
+    "ticketLinks": 12,
     "noEventData": [
-     "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf",
      "https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175",
+     "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf",
      "https://theoldbar.oztix.com.au/outlet/event/e6d4599f-6c85-4ab1-9132-6d62cc588e53"
     ],
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf"
+     "200 https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175"
     ]
    }
   },
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 24,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 43,
+    "fetched": 41,
     "failed": [],
-    "ticketLinks": 40,
+    "ticketLinks": 38,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,36 +62,36 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 22,
+   "count": 21,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 49,
+    "fetched": 48,
     "failed": [],
-    "ticketLinks": 47,
+    "ticketLinks": 46,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
      "200 (rendered) https://northcotesocialclub.com/gigs/",
-     "200 https://tickets.northcotesocialclub.com/outlet/event/693eae71-2ffe-4784-bf83-9729dfc144f7"
+     "200 https://tickets.northcotesocialclub.com/outlet/event/7d1e57a6-bb56-471c-bd6a-4eef79cd3c27"
     ]
    }
   },
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 24,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 56,
+    "fetched": 54,
     "failed": [],
-    "ticketLinks": 27,
+    "ticketLinks": 26,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-255019"
+     "200 https://evelynhotel.com.au/events/event-254675"
     ]
    }
   },
@@ -122,12 +122,12 @@
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 103,
+    "ticketLinks": 100,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/3d4703f6-b2d1-4b86-b2b7-95a762d57bc6",
-     "200 https://tickets.oztix.com.au/outlet/event/c21c052b-e69e-4d53-8087-aa6091ccda51"
+     "200 https://tickets.oztix.com.au/outlet/event/c0319a06-091a-41ba-9ed5-c8285d354169",
+     "200 https://tickets.oztix.com.au/outlet/event/3bd93313-cb38-4b00-8016-240dfed33294"
     ]
    }
   },
@@ -222,46 +222,46 @@
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 9,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 13,
+    "fetched": 11,
     "failed": [],
-    "ticketLinks": 12,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=256273",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=255921"
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=256148",
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=253761"
     ]
    }
   },
   {
    "id": "smith",
    "name": "Smith St Hotel",
-   "count": 6,
+   "count": 5,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 33,
     "failed": [
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-blac",
-     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-black-dave-ewan-cart",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770",
      "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n",
+     "403 https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/ratfest-2027/203213"
     ],
-    "ticketLinks": 9,
+    "ticketLinks": 8,
     "noEventData": [
-     "https://www.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-black-dave-ewan-cart",
      "https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill"
+     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
+     "https://www.moshtix.com.au/v2/event/ratfest-2027/203213"
     ],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-blac",
-     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-anne-nymphaea-nl-black-dave-ewan-cart"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770",
+     "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770"
     ]
    }
   },
@@ -289,7 +289,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 12,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -305,11 +305,11 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 22,
+   "count": 21,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 25,
+    "fetched": 24,
     "failed": [
      "404 https://events.humanitix.com/to-be-kind-single-tour-stella-eve"
     ],
@@ -317,8 +317,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://nighthawksbar.com.au/allgigs?format=json",
-     "200 https://www.trybooking.com/DRZBK",
-     "200 https://events.humanitix.com/a-knight-with-rosalie-chilvers"
+     "200 https://events.humanitix.com/a-knight-with-rosalie-chilvers",
+     "200 https://events.humanitix.com/yeast-with-blight"
     ]
    }
   },
@@ -349,7 +349,7 @@
   {
    "id": "hex",
    "name": "The Hex",
-   "count": 2,
+   "count": 1,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -383,8 +383,8 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 1,
-   "keptFromLastRun": true,
+   "count": 0,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 1,
@@ -399,25 +399,25 @@
   {
    "id": "graveyard",
    "name": "The Graveyard",
-   "count": 4,
+   "count": 3,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 5,
+    "fetched": 4,
     "failed": [],
-    "ticketLinks": 4,
+    "ticketLinks": 3,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.thegraveyardbar.com/shows-1",
-     "200 https://www.eventbrite.com.au/e/xmas-knock-off-with-walls-waves-otrera-and-liatris-tickets",
-     "200 https://www.eventbrite.com.au/e/back-from-the-grave-human-fly-zine-party-at-the-graveyard-"
+     "200 https://www.eventbrite.com.au/e/back-from-the-grave-human-fly-zine-party-at-the-graveyard-",
+     "200 https://www.eventbrite.com.au/e/nitro-burning-action-for-punx-who-rock-with-blown-cones-fr"
     ]
    }
   },
   {
    "id": "deserthighways",
    "name": "Desert Highways",
-   "count": 2,
+   "count": 1,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -468,7 +468,7 @@
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 20,
+   "count": 19,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -484,7 +484,7 @@
   {
    "id": "lomond",
    "name": "The Lomond Hotel",
-   "count": 4,
+   "count": 3,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -518,28 +518,28 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 33,
+   "count": 31,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 225,
+    "fetched": 221,
     "failed": [
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A",
-     "403 https://www.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A0/201535",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
+     "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
     ],
-    "ticketLinks": 56,
+    "ticketLinks": 55,
     "noEventData": [
-     "https://www.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A0/201535",
      "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871"
+     "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
+     "https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
     ],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A",
-     "403 https://www.moshtix.com.au/v2/event/wilbur-wildes-rock-royalty-review%C2%A0/201535"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040"
     ]
    }
   },
@@ -585,7 +585,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 6,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -649,25 +649,25 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 14,
+    "fetched": 13,
     "failed": [],
-    "ticketLinks": 13,
+    "ticketLinks": 12,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
-     "200 https://tickets.oztix.com.au/outlet/event/1408f14d-08b4-402f-91bf-aca52413ce5b",
-     "200 https://tickets.oztix.com.au/outlet/event/22b3f230-c1df-41ac-a220-d53ec304c8ab"
+     "200 https://tickets.oztix.com.au/outlet/event/22b3f230-c1df-41ac-a220-d53ec304c8ab",
+     "200 https://tickets.oztix.com.au/outlet/event/283d34c7-5395-410c-b685-249010e5ce06"
     ]
    }
   },
   {
    "id": "thornburylocal",
    "name": "Thornbury Local",
-   "count": 1,
+   "count": 0,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
