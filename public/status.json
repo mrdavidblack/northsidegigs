@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-20T22:12:29.601Z",
+ "generatedAt": "2026-12-21T12:39:48.934Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 24,
+   "count": 26,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 36,
+    "fetched": 39,
     "failed": [],
-    "ticketLinks": 33,
+    "ticketLinks": 36,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -22,13 +22,13 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 5,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 18,
+    "fetched": 21,
     "failed": [],
-    "ticketLinks": 12,
+    "ticketLinks": 15,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175",
      "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf",
@@ -37,7 +37,7 @@
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175"
+     "200 https://theoldbar.oztix.com.au/outlet/event/c6654210-d2fd-47d5-8593-0c48bb4403b8"
     ]
    }
   },
@@ -62,13 +62,13 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 21,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 49,
     "failed": [],
-    "ticketLinks": 46,
+    "ticketLinks": 47,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
@@ -80,13 +80,13 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 23,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 54,
+    "fetched": 58,
     "failed": [],
-    "ticketLinks": 26,
+    "ticketLinks": 28,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
@@ -138,18 +138,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 14,
+    "fetched": 8,
     "failed": [],
-    "ticketLinks": 10,
-    "noEventData": [
-     "https://tickets.oztix.com.au/outlet/event/e5d12f69-8202-464c-97d3-59820e804983",
-     "https://tickets.oztix.com.au/outlet/event/644be4b5-89be-4915-b2f2-db3a9930037b",
-     "https://tickets.oztix.com.au/outlet/event/5653fec9-d227-48f7-b08b-2691b5432064"
-    ],
+    "ticketLinks": 7,
+    "noEventData": [],
     "firstFetches": [
      "200 http://www.cactusroom.com.au/events.html",
-     "200 https://tickets.oztix.com.au/outlet/event/e5d12f69-8202-464c-97d3-59820e804983",
-     "200 (rendered) https://tickets.oztix.com.au/outlet/event/e5d12f69-8202-464c-97d3-59820e804983"
+     "200 https://tickets.oztix.com.au/outlet/event/97496866-a813-4027-85c8-bbf587c7c3e6",
+     "200 https://tickets.oztix.com.au/outlet/event/c54c18ed-e2ca-4f62-b3f7-e810774a3a0b"
     ]
    }
   },
@@ -289,7 +285,7 @@
   {
    "id": "jazzlab",
    "name": "The Jazzlab",
-   "count": 11,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -325,23 +321,23 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 27,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 49,
     "failed": [
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-2nd-feb-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027"
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-16th-feb-2027"
     ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec",
+     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec",
      "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
     ]
    }
@@ -367,7 +363,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 4,
+   "count": 3,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -383,16 +379,18 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 0,
+   "count": 2,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 3,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/11/8/beer-garden-retratos-ensembl",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/11/1/jazz-jam"
     ]
    }
   },
@@ -454,21 +452,21 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 78,
+    "fetched": 77,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l",
-     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr-emten-7x29y"
+     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr-emten-7x29y",
+     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 19,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -522,7 +520,7 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 221,
+    "fetched": 233,
     "failed": [
      "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
@@ -530,7 +528,7 @@
      "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
     ],
-    "ticketLinks": 55,
+    "ticketLinks": 58,
     "noEventData": [
      "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
@@ -649,13 +647,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 9,
+   "count": 19,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 13,
+    "fetched": 23,
     "failed": [],
-    "ticketLinks": 12,
+    "ticketLinks": 22,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
