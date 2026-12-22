@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-21T12:39:48.934Z",
+ "generatedAt": "2026-12-22T01:15:17.881Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 26,
+   "count": 27,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 39,
+    "fetched": 40,
     "failed": [],
-    "ticketLinks": 36,
+    "ticketLinks": 37,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -48,9 +48,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 41,
+    "fetched": 39,
     "failed": [],
-    "ticketLinks": 38,
+    "ticketLinks": 36,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,18 +62,18 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 22,
+   "count": 21,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 49,
+    "fetched": 48,
     "failed": [],
-    "ticketLinks": 47,
+    "ticketLinks": 46,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
      "200 (rendered) https://northcotesocialclub.com/gigs/",
-     "200 https://tickets.northcotesocialclub.com/outlet/event/7d1e57a6-bb56-471c-bd6a-4eef79cd3c27"
+     "200 https://tickets.northcotesocialclub.com/outlet/event/cf6cd910-74db-4ac4-bfcd-ea3dd0c07b8f"
     ]
    }
   },
@@ -98,36 +98,36 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 9,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 11,
+    "fetched": 10,
     "failed": [],
-    "ticketLinks": 10,
+    "ticketLinks": 9,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
-     "200 https://johncurtinhotel.oztix.com.au/outlet/event/18545417-8f71-445a-90d8-c7cfabe4f08f",
-     "200 https://johncurtinhotel.oztix.com.au/outlet/event/b15aad52-c718-4e7b-96d3-b46c3baafdbd"
+     "200 https://johncurtinhotel.oztix.com.au/outlet/event/b15aad52-c718-4e7b-96d3-b46c3baafdbd",
+     "200 https://johncurtinhotel.oztix.com.au/outlet/event/c033e7c3-365d-414d-a398-93dbd926eb97"
     ]
    }
   },
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 65,
+   "count": 66,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 100,
+    "ticketLinks": 99,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/c0319a06-091a-41ba-9ed5-c8285d354169",
-     "200 https://tickets.oztix.com.au/outlet/event/3bd93313-cb38-4b00-8016-240dfed33294"
+     "200 https://tickets.oztix.com.au/outlet/event/91736d0e-f386-413c-9047-2c4ffed5501f",
+     "200 https://tickets.oztix.com.au/outlet/event/28dc3fda-9df6-409e-a403-1343b5789a7a"
     ]
    }
   },
@@ -397,18 +397,18 @@
   {
    "id": "graveyard",
    "name": "The Graveyard",
-   "count": 3,
+   "count": 4,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 4,
+    "fetched": 5,
     "failed": [],
-    "ticketLinks": 3,
+    "ticketLinks": 4,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.thegraveyardbar.com/shows-1",
-     "200 https://www.eventbrite.com.au/e/back-from-the-grave-human-fly-zine-party-at-the-graveyard-",
-     "200 https://www.eventbrite.com.au/e/nitro-burning-action-for-punx-who-rock-with-blown-cones-fr"
+     "200 https://www.eventbrite.com.au/e/hail-freya-blazes-the-graveyard-with-a-night-of-top-stoner",
+     "200 https://www.eventbrite.com.au/e/back-from-the-grave-human-fly-zine-party-at-the-graveyard-"
     ]
    }
   },
@@ -482,7 +482,7 @@
   {
    "id": "lomond",
    "name": "The Lomond Hotel",
-   "count": 3,
+   "count": 2,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
