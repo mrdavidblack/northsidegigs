@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-22T01:15:17.881Z",
+ "generatedAt": "2026-12-22T12:26:56.419Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 27,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 40,
+    "fetched": 41,
     "failed": [],
-    "ticketLinks": 37,
+    "ticketLinks": 38,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -44,7 +44,7 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 22,
+   "count": 26,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -62,7 +62,7 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 21,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -152,7 +152,7 @@
   {
    "id": "baropen",
    "name": "Bar Open",
-   "count": 20,
+   "count": 19,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -186,7 +186,7 @@
   {
    "id": "croxton",
    "name": "The Croxton Bandroom",
-   "count": 4,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -240,24 +240,24 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 33,
+    "fetched": 37,
     "failed": [
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/2",
+     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770",
      "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n",
-     "403 https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/ratfest-2027/203213"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n"
     ],
-    "ticketLinks": 8,
+    "ticketLinks": 9,
     "noEventData": [
+     "https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969",
      "https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
-     "https://www.moshtix.com.au/v2/event/ratfest-2027/203213"
+     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill"
     ],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770",
-     "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/2",
+     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969"
     ]
    }
   },
@@ -325,7 +325,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 49,
+    "fetched": 48,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
@@ -337,8 +337,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://events.humanitix.com/edinburgh-castle-open-mic-night-22nd-dec",
-     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe"
+     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
+     "200 https://www.edinburghcastle.net.au/gig-guide/kier-stevens-aug-jms89-by4dl"
     ]
    }
   },
@@ -448,18 +448,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 55,
+   "count": 54,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 77,
+    "fetched": 76,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/fliryte-nov-p8gk5-sgpw7-4g83k-xcwma-zy7jr-emten-7x29y",
-     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa"
+     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa",
+     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z"
     ]
    }
   },
@@ -520,7 +520,7 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 233,
+    "fetched": 237,
     "failed": [
      "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
@@ -528,7 +528,7 @@
      "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
     ],
-    "ticketLinks": 58,
+    "ticketLinks": 59,
     "noEventData": [
      "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
@@ -583,7 +583,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 5,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
