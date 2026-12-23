@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-23T12:00:20.207Z",
+ "generatedAt": "2026-12-23T23:41:37.291Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 32,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 45,
+    "fetched": 35,
     "failed": [],
-    "ticketLinks": 42,
+    "ticketLinks": 32,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 26,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 35,
     "failed": [],
-    "ticketLinks": 34,
+    "ticketLinks": 32,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -80,18 +80,18 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 24,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 58,
+    "fetched": 56,
     "failed": [],
-    "ticketLinks": 28,
+    "ticketLinks": 27,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-254675"
+     "200 https://evelynhotel.com.au/events/event-256340"
     ]
    }
   },
@@ -122,12 +122,12 @@
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 99,
+    "ticketLinks": 98,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/28dc3fda-9df6-409e-a403-1343b5789a7a",
-     "200 https://tickets.oztix.com.au/outlet/event/a70612ca-fbc2-4384-a594-e6ff7fa602ef"
+     "200 https://tickets.oztix.com.au/outlet/event/a70612ca-fbc2-4384-a594-e6ff7fa602ef",
+     "200 https://tickets.oztix.com.au/outlet/event/983c76c3-a5fc-4194-9fb3-8cc529c7097b"
     ]
    }
   },
@@ -153,17 +153,16 @@
    "id": "baropen",
    "name": "Bar Open",
    "count": 19,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 2,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 0,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/0c57398c-d1bf-4dfa-b2f0-df3923feef42"
+     "200 (rendered) https://baropen.com.au/"
     ]
    }
   },
@@ -208,11 +207,13 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 1,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
+    ]
    }
   },
   {
@@ -240,7 +241,7 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 45,
     "failed": [
      "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/2",
      "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969",
@@ -248,7 +249,7 @@
      "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n"
     ],
-    "ticketLinks": 9,
+    "ticketLinks": 11,
     "noEventData": [
      "https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969",
      "https://www.moshtix.com.au/v2/event/nye-day-party/203770",
@@ -286,16 +287,14 @@
    "id": "jazzlab",
    "name": "The Jazzlab",
    "count": 12,
-   "keptFromLastRun": false,
-   "error": null,
+   "keptFromLastRun": true,
+   "error": "fetch failed",
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
-    "firstFetches": [
-     "200 https://thejazzlab.com.au/"
-    ]
+    "firstFetches": []
    }
   },
   {
@@ -500,7 +499,7 @@
   {
    "id": "creature",
    "name": "Creature Bar",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -516,35 +515,21 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 30,
+   "count": 29,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 233,
-    "failed": [
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
-     "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
-    ],
-    "ticketLinks": 58,
-    "noEventData": [
-     "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
-     "https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
-    ],
-    "firstFetches": [
-     "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040"
-    ]
+    "fetched": 0,
+    "failed": [],
+    "ticketLinks": 0,
+    "noEventData": [],
+    "firstFetches": []
    }
   },
   {
    "id": "uptown",
    "name": "Uptown Jazz Cafe",
-   "count": 4,
+   "count": 3,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -631,7 +616,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 4,
+   "count": 3,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
