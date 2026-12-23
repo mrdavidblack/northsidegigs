@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-22T23:44:47.361Z",
+ "generatedAt": "2026-12-23T12:00:20.207Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 28,
+   "count": 32,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 41,
+    "fetched": 45,
     "failed": [],
-    "ticketLinks": 38,
+    "ticketLinks": 42,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -22,13 +22,13 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 9,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 21,
+    "fetched": 22,
     "failed": [],
-    "ticketLinks": 15,
+    "ticketLinks": 17,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175",
      "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf",
@@ -62,13 +62,13 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 21,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 47,
+    "fetched": 48,
     "failed": [],
-    "ticketLinks": 45,
+    "ticketLinks": 46,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
@@ -163,7 +163,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/106c816c-7792-4e0a-a00c-623dc883d433"
+     "200 https://baropen.oztix.com.au/outlet/event/0c57398c-d1bf-4dfa-b2f0-df3923feef42"
     ]
    }
   },
@@ -218,7 +218,7 @@
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 7,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -321,7 +321,7 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 28,
+   "count": 30,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -337,8 +337,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/92pajgwn5she467-6snsg-as29k-9d2nb-edmrj-mzpbe",
-     "200 https://www.edinburghcastle.net.au/gig-guide/kier-stevens-aug-jms89-by4dl"
+     "200 https://www.edinburghcastle.net.au/gig-guide/kier-stevens-aug-jms89-by4dl",
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight"
     ]
    }
   },
@@ -379,18 +379,18 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 2,
+   "count": 3,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 3,
+    "fetched": 4,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.thebrunswickgreen.com/gigs-at-the-green?format=json",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/11/8/beer-garden-retratos-ensembl",
-     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/11/1/jazz-jam"
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2027/1/9/beer-garden-the-daz-hammond-t",
+     "200 https://www.thebrunswickgreen.com/gigs-at-the-green/2026/11/8/beer-garden-retratos-ensembl"
     ]
    }
   },
@@ -452,14 +452,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 76,
+    "fetched": 75,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa",
-     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z"
+     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z",
+     "200 https://wesleyanne.com.au/events/kier-stevens-dec-mbllr-3b2zl"
     ]
    }
   },
@@ -520,7 +520,7 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 237,
+    "fetched": 233,
     "failed": [
      "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
@@ -528,7 +528,7 @@
      "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
     ],
-    "ticketLinks": 59,
+    "ticketLinks": 58,
     "noEventData": [
      "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
@@ -583,7 +583,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 6,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
