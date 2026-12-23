@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:26:56.419Z",
+ "generatedAt": "2026-12-22T23:44:47.361Z",
  "venues": [
   {
    "id": "tote",
@@ -48,9 +48,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 39,
+    "fetched": 37,
     "failed": [],
-    "ticketLinks": 36,
+    "ticketLinks": 34,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,18 +62,18 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 22,
+   "count": 21,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 47,
     "failed": [],
-    "ticketLinks": 46,
+    "ticketLinks": 45,
     "noEventData": [],
     "firstFetches": [
      "200 https://northcotesocialclub.com/gigs/",
      "200 (rendered) https://northcotesocialclub.com/gigs/",
-     "200 https://tickets.northcotesocialclub.com/outlet/event/cf6cd910-74db-4ac4-bfcd-ea3dd0c07b8f"
+     "200 https://tickets.northcotesocialclub.com/outlet/event/2d2dd15e-9789-4b7c-a0d2-be6658ec47a4"
     ]
    }
   },
@@ -116,7 +116,7 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 66,
+   "count": 67,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -126,8 +126,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/91736d0e-f386-413c-9047-2c4ffed5501f",
-     "200 https://tickets.oztix.com.au/outlet/event/28dc3fda-9df6-409e-a403-1343b5789a7a"
+     "200 https://tickets.oztix.com.au/outlet/event/28dc3fda-9df6-409e-a403-1343b5789a7a",
+     "200 https://tickets.oztix.com.au/outlet/event/a70612ca-fbc2-4384-a594-e6ff7fa602ef"
     ]
    }
   },
@@ -516,7 +516,7 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 31,
+   "count": 30,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
@@ -631,7 +631,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 5,
+   "count": 4,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -647,13 +647,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 19,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 23,
+    "fetched": 24,
     "failed": [],
-    "ticketLinks": 22,
+    "ticketLinks": 23,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
