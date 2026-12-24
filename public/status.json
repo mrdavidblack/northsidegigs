@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-23T23:41:37.291Z",
+ "generatedAt": "2026-12-24T12:09:53.224Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 22,
+   "count": 32,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 35,
+    "fetched": 45,
     "failed": [],
-    "ticketLinks": 32,
+    "ticketLinks": 42,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -98,13 +98,13 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 8,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 10,
+    "fetched": 11,
     "failed": [],
-    "ticketLinks": 9,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
@@ -153,16 +153,17 @@
    "id": "baropen",
    "name": "Bar Open",
    "count": 19,
-   "keptFromLastRun": true,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 2,
+    "fetched": 22,
     "failed": [],
-    "ticketLinks": 0,
+    "ticketLinks": 20,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/"
+     "200 (rendered) https://baropen.com.au/",
+     "200 https://baropen.oztix.com.au/outlet/event/955b68e1-7bf4-40c6-9c69-b2ad0c48bef7"
     ]
    }
   },
@@ -207,13 +208,11 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
-    ]
+    "firstFetches": []
    }
   },
   {
@@ -287,14 +286,16 @@
    "id": "jazzlab",
    "name": "The Jazzlab",
    "count": 12,
-   "keptFromLastRun": true,
-   "error": "fetch failed",
+   "keptFromLastRun": false,
+   "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 1,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 https://thejazzlab.com.au/"
+    ]
    }
   },
   {
@@ -447,11 +448,11 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 54,
+   "count": 55,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 75,
+    "fetched": 76,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -519,11 +520,25 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 0,
-    "failed": [],
-    "ticketLinks": 0,
-    "noEventData": [],
-    "firstFetches": []
+    "fetched": 233,
+    "failed": [
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
+     "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
+    ],
+    "ticketLinks": 58,
+    "noEventData": [
+     "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
+     "https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
+    ],
+    "firstFetches": [
+     "200 (rendered) https://brunswickballroom.com.au/whats-on/",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
+     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040"
+    ]
    }
   },
   {
