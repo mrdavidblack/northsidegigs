@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-24T12:09:53.224Z",
+ "generatedAt": "2026-12-24T23:23:08.959Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 32,
+   "count": 31,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 45,
+    "fetched": 44,
     "failed": [],
-    "ticketLinks": 42,
+    "ticketLinks": 41,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -26,13 +26,12 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 20,
     "failed": [],
-    "ticketLinks": 17,
+    "ticketLinks": 16,
     "noEventData": [
      "https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175",
-     "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf",
-     "https://theoldbar.oztix.com.au/outlet/event/e6d4599f-6c85-4ab1-9132-6d62cc588e53"
+     "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf"
     ],
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
@@ -44,13 +43,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 24,
+   "count": 12,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 35,
+    "fetched": 19,
     "failed": [],
-    "ticketLinks": 32,
+    "ticketLinks": 16,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -116,18 +115,18 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 67,
+   "count": 65,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 98,
+    "ticketLinks": 96,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/a70612ca-fbc2-4384-a594-e6ff7fa602ef",
-     "200 https://tickets.oztix.com.au/outlet/event/983c76c3-a5fc-4194-9fb3-8cc529c7097b"
+     "200 https://tickets.oztix.com.au/outlet/event/764b34df-0d10-4ccb-bbc3-6895715b0e5d",
+     "200 https://tickets.oztix.com.au/outlet/event/6600fd01-3250-49ce-ae6f-45f557bd4931"
     ]
    }
   },
@@ -321,11 +320,11 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 30,
+   "count": 29,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 48,
+    "fetched": 47,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
@@ -337,8 +336,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/kier-stevens-aug-jms89-by4dl",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight"
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight",
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight-jdcwb"
     ]
    }
   },
@@ -448,18 +447,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 55,
+   "count": 54,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 76,
+    "fetched": 75,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/pierre-jacquinot-trio-sep-4896e-nyg9j-ldfny-g3jgp-b87g4-z",
-     "200 https://wesleyanne.com.au/events/kier-stevens-dec-mbllr-3b2zl"
+     "200 https://wesleyanne.com.au/events/kier-stevens-dec-mbllr-3b2zl",
+     "200 https://wesleyanne.com.au/events/edinburgh-gardens-jazz-manouche"
     ]
    }
   },
@@ -516,35 +515,35 @@
   {
    "id": "ballroom",
    "name": "Brunswick Ballroom",
-   "count": 29,
+   "count": 28,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 233,
+    "fetched": 225,
     "failed": [
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
      "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
+     "403 https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/20162"
     ],
-    "ticketLinks": 58,
+    "ticketLinks": 56,
     "noEventData": [
-     "https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
      "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
-     "https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
+     "https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
+     "https://www.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/201623"
     ],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040",
-     "403 https://www.moshtix.com.au/v2/event/thee-marshmallow-overcoat/201040"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
+     "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871"
     ]
    }
   },
   {
    "id": "uptown",
    "name": "Uptown Jazz Cafe",
-   "count": 3,
+   "count": 2,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -631,7 +630,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 3,
+   "count": 2,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
