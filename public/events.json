@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:23:08.959Z",
+ "generatedAt": "2026-12-25T11:58:11.607Z",
  "timezone": "Australia/Melbourne",
  "events": [
   {
@@ -5355,6 +5355,30 @@
    "venueId": "wesleyanne",
    "venue": "Wesley Anne",
    "suburb": "Northcote"
+  },
+  {
+   "id": 447,
+   "title": "Bluegrassic Park",
+   "start": "2027-02-23T07:00:00.459Z",
+   "price": null,
+   "status": "unknown",
+   "url": "https://wesleyanne.com.au/events/bluegrassic-park-c879m-xzb48-nd2fj",
+   "linkType": "details",
+   "venueId": "wesleyanne",
+   "venue": "Wesley Anne",
+   "suburb": "Northcote"
+  },
+  {
+   "id": 448,
+   "title": "TARA LILY [UK] DEBUT AUSTRALIA TOUR",
+   "start": "2027-02-23T09:00:00.000Z",
+   "price": 19.9,
+   "status": "onsale",
+   "url": "https://tickets.oztix.com.au/outlet/event/bbd739e8-46f1-49ef-9b2c-105a63e2ccc2",
+   "linkType": "tickets",
+   "venueId": "evelyn",
+   "venue": "The Evelyn",
+   "suburb": "Fitzroy"
   }
  ]
 }
