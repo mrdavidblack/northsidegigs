@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:58:11.607Z",
+ "generatedAt": "2026-12-25T23:22:33.162Z",
  "venues": [
   {
    "id": "tote",
@@ -43,13 +43,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 12,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 19,
+    "fetched": 35,
     "failed": [],
-    "ticketLinks": 16,
+    "ticketLinks": 32,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -97,18 +97,18 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 9,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 11,
+    "fetched": 10,
     "failed": [],
-    "ticketLinks": 10,
+    "ticketLinks": 9,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
-     "200 https://johncurtinhotel.oztix.com.au/outlet/event/b15aad52-c718-4e7b-96d3-b46c3baafdbd",
-     "200 https://johncurtinhotel.oztix.com.au/outlet/event/c033e7c3-365d-414d-a398-93dbd926eb97"
+     "200 https://johncurtinhotel.oztix.com.au/outlet/event/c033e7c3-365d-414d-a398-93dbd926eb97",
+     "200 https://johncurtinhotel.oztix.com.au/outlet/event/5fc95ec5-05e6-4b2b-a1a2-e3dff673e34e"
     ]
    }
   },
@@ -543,7 +543,7 @@
   {
    "id": "uptown",
    "name": "Uptown Jazz Cafe",
-   "count": 2,
+   "count": 1,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
