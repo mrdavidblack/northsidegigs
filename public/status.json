@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-26T11:28:46.638Z",
+ "generatedAt": "2026-12-26T22:40:11.933Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 32,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 44,
+    "fetched": 34,
     "failed": [],
-    "ticketLinks": 41,
+    "ticketLinks": 31,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -22,14 +22,15 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 12,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 20,
     "failed": [],
-    "ticketLinks": 16,
+    "ticketLinks": 15,
     "noEventData": [
+     "https://theoldbar.oztix.com.au/outlet/event/c6654210-d2fd-47d5-8593-0c48bb4403b8",
      "https://theoldbar.oztix.com.au/outlet/event/3d257210-86e8-4d0d-a76f-e7a3aa541175",
      "https://theoldbar.oztix.com.au/outlet/event/78708831-1bf3-4262-9d2b-14ab4d1e2dbf"
     ],
@@ -79,18 +80,18 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 24,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 56,
+    "fetched": 54,
     "failed": [],
-    "ticketLinks": 27,
+    "ticketLinks": 26,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-256340"
+     "200 https://evelynhotel.com.au/events/event-255020"
     ]
    }
   },
@@ -152,17 +153,16 @@
    "id": "baropen",
    "name": "Bar Open",
    "count": 19,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 2,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 0,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/e79cda11-5cb7-4a6d-8d17-370524d8a5a7"
+     "200 (rendered) https://baropen.com.au/"
     ]
    }
   },
@@ -207,11 +207,13 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 1,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
+    ]
    }
   },
   {
@@ -328,9 +330,9 @@
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
+     "503 https://www.edinburghcastle.net.au/gig-guide/dzks29t8xj3mnek",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-2nd-feb-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-16th-feb-2027"
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027"
     ],
     "ticketLinks": null,
     "noEventData": [],
@@ -465,7 +467,7 @@
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 20,
+   "count": 19,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -543,17 +545,16 @@
   {
    "id": "uptown",
    "name": "Uptown Jazz Cafe",
-   "count": 1,
+   "count": 0,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 3,
+    "fetched": 2,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.uptownjazzcafe.com/dec.php",
-     "200 https://www.uptownjazzcafe.com/jan.php",
      "200 https://www.uptownjazzcafe.com/feb.php"
     ]
    }
