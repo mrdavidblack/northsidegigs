@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T23:22:33.162Z",
+ "generatedAt": "2026-12-26T11:28:46.638Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 31,
+   "count": 32,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -162,7 +162,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/955b68e1-7bf4-40c6-9c69-b2ad0c48bef7"
+     "200 https://baropen.oztix.com.au/outlet/event/e79cda11-5cb7-4a6d-8d17-370524d8a5a7"
     ]
    }
   },
@@ -499,7 +499,7 @@
   {
    "id": "creature",
    "name": "Creature Bar",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -582,7 +582,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 7,
+   "count": 8,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
