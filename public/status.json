@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-26T22:40:11.933Z",
+ "generatedAt": "2026-12-27T11:37:48.604Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 22,
+   "count": 32,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 34,
+    "fetched": 44,
     "failed": [],
-    "ticketLinks": 31,
+    "ticketLinks": 41,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 24,
+   "count": 26,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 35,
+    "fetched": 37,
     "failed": [],
-    "ticketLinks": 32,
+    "ticketLinks": 34,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,7 +62,7 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 22,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -153,16 +153,17 @@
    "id": "baropen",
    "name": "Bar Open",
    "count": 19,
-   "keptFromLastRun": true,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 2,
+    "fetched": 22,
     "failed": [],
-    "ticketLinks": 0,
+    "ticketLinks": 20,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/"
+     "200 (rendered) https://baropen.com.au/",
+     "200 https://baropen.oztix.com.au/outlet/event/e79cda11-5cb7-4a6d-8d17-370524d8a5a7"
     ]
    }
   },
@@ -207,13 +208,11 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 1,
+    "fetched": 0,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
-    ]
+    "firstFetches": []
    }
   },
   {
@@ -302,14 +301,12 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 21,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 24,
-    "failed": [
-     "404 https://events.humanitix.com/to-be-kind-single-tour-stella-eve"
-    ],
+    "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
@@ -322,24 +319,24 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 29,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 47,
+    "fetched": 46,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
-     "503 https://www.edinburghcastle.net.au/gig-guide/dzks29t8xj3mnek",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-2nd-feb-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027"
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-16th-feb-2027"
     ],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight-jdcwb"
+     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight-jdcwb",
+     "200 https://www.edinburghcastle.net.au/gig-guide/joey-rossin-j92et-rs8wh"
     ]
    }
   },
@@ -364,7 +361,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 3,
+   "count": 2,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -380,11 +377,11 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 3,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 4,
+    "fetched": 7,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -449,7 +446,7 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 55,
+   "count": 56,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -521,7 +518,7 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 225,
+    "fetched": 229,
     "failed": [
      "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
      "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
@@ -529,7 +526,7 @@
      "403 https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/20162"
     ],
-    "ticketLinks": 56,
+    "ticketLinks": 57,
     "noEventData": [
      "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
      "https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
@@ -549,12 +546,13 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 2,
+    "fetched": 3,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.uptownjazzcafe.com/dec.php",
+     "200 https://www.uptownjazzcafe.com/jan.php",
      "200 https://www.uptownjazzcafe.com/feb.php"
     ]
    }
