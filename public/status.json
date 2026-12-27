@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T11:37:48.604Z",
+ "generatedAt": "2026-12-27T22:49:00.526Z",
  "venues": [
   {
    "id": "tote",
@@ -37,7 +37,7 @@
     "firstFetches": [
      "200 https://www.theoldbar.com.au/",
      "200 https://theoldbar.oztix.com.au/",
-     "200 https://theoldbar.oztix.com.au/outlet/event/c6654210-d2fd-47d5-8593-0c48bb4403b8"
+     "200 https://theoldbar.oztix.com.au/outlet/event/c19bdb0c-45b6-451e-921f-57e08a0ab5aa"
     ]
    }
   },
@@ -80,18 +80,18 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 23,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 54,
+    "fetched": 52,
     "failed": [],
-    "ticketLinks": 26,
+    "ticketLinks": 25,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-255020"
+     "200 https://evelynhotel.com.au/events/event-254676"
     ]
    }
   },
@@ -122,12 +122,12 @@
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 96,
+    "ticketLinks": 94,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/764b34df-0d10-4ccb-bbc3-6895715b0e5d",
-     "200 https://tickets.oztix.com.au/outlet/event/6600fd01-3250-49ce-ae6f-45f557bd4931"
+     "200 https://tickets.oztix.com.au/outlet/event/58fb12f3-f4a6-4a25-837c-2e0c71b3554a",
+     "200 https://tickets.oztix.com.au/outlet/event/e52aa1b2-939a-4be3-a78d-a8c6f05ee604"
     ]
    }
   },
@@ -204,7 +204,7 @@
   {
    "id": "bergy",
    "name": "Bergy Bandroom",
-   "count": 7,
+   "count": 6,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
@@ -240,31 +240,31 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 45,
+    "fetched": 41,
     "failed": [
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/2",
-     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770",
      "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n",
+     "403 https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/ratfest-2027/203213"
     ],
-    "ticketLinks": 11,
+    "ticketLinks": 10,
     "noEventData": [
-     "https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969",
      "https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill"
+     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
+     "https://www.moshtix.com.au/v2/event/ratfest-2027/203213"
     ],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/2",
-     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-ke-yen-xmas-edition/203969"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770",
+     "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770"
     ]
    }
   },
   {
    "id": "howler",
    "name": "Howler",
-   "count": 13,
+   "count": 12,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
@@ -361,7 +361,7 @@
   {
    "id": "punters",
    "name": "Punters Club",
-   "count": 2,
+   "count": 1,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -446,25 +446,25 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 56,
+   "count": 55,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 75,
+    "fetched": 74,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/kier-stevens-dec-mbllr-3b2zl",
-     "200 https://wesleyanne.com.au/events/edinburgh-gardens-jazz-manouche"
+     "200 https://wesleyanne.com.au/events/edinburgh-gardens-jazz-manouche",
+     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa-dab9c"
     ]
    }
   },
   {
    "id": "baroussou",
    "name": "Bar Oussou",
-   "count": 19,
+   "count": 18,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -518,24 +518,24 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 229,
+    "fetched": 225,
     "failed": [
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
-     "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
      "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
      "403 https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/20162"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/20162",
+     "403 https://www.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/201623",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/once-upon-a-home-%E2%80%94-stories-key"
     ],
-    "ticketLinks": 57,
+    "ticketLinks": 56,
     "noEventData": [
-     "https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871",
      "https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
-     "https://www.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/201623"
+     "https://www.moshtix.com.au/v2/event/alex-lloyd-up-close-and-personal/201623",
+     "https://www.moshtix.com.au/v2/event/once-upon-a-home-%E2%80%94-stories-keys-piano-live-ele"
     ],
     "firstFetches": [
      "200 (rendered) https://brunswickballroom.com.au/whats-on/",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presen",
-     "403 https://www.moshtix.com.au/v2/event/mr-mcclellands-finishing-school-presents-not-nye/19871"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615",
+     "403 https://www.moshtix.com.au/v2/event/donny-benet-new-years-eve/201615"
     ]
    }
   },
@@ -645,25 +645,25 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 20,
+   "count": 19,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 24,
+    "fetched": 23,
     "failed": [],
-    "ticketLinks": 23,
+    "ticketLinks": 22,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
-     "200 https://tickets.oztix.com.au/outlet/event/22b3f230-c1df-41ac-a220-d53ec304c8ab",
-     "200 https://tickets.oztix.com.au/outlet/event/283d34c7-5395-410c-b685-249010e5ce06"
+     "200 https://tickets.oztix.com.au/outlet/event/283d34c7-5395-410c-b685-249010e5ce06",
+     "200 https://tickets.oztix.com.au/outlet/event/bc8abfb8-ad47-41d5-8a78-cfba40bcb2e3"
     ]
    }
   },
   {
    "id": "thornburylocal",
    "name": "Thornbury Local",
-   "count": 0,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
