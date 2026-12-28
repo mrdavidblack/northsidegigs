@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:49:00.526Z",
+ "generatedAt": "2026-12-28T13:56:55.765Z",
  "venues": [
   {
    "id": "tote",
@@ -22,7 +22,7 @@
   {
    "id": "oldbar",
    "name": "The Old Bar",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -44,13 +44,13 @@
   {
    "id": "workers",
    "name": "The Workers Club",
-   "count": 26,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 37,
+    "fetched": 79,
     "failed": [],
-    "ticketLinks": 34,
+    "ticketLinks": 76,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,7 +62,7 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 23,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -80,13 +80,13 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 22,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 52,
+    "fetched": 54,
     "failed": [],
-    "ticketLinks": 25,
+    "ticketLinks": 26,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
@@ -186,7 +186,7 @@
   {
    "id": "croxton",
    "name": "The Croxton Bandroom",
-   "count": 5,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -319,7 +319,7 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 28,
+   "count": 29,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -446,7 +446,7 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 55,
+   "count": 57,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -581,7 +581,7 @@
   {
    "id": "gembar",
    "name": "The Gem Bar",
-   "count": 8,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -663,7 +663,7 @@
   {
    "id": "thornburylocal",
    "name": "Thornbury Local",
-   "count": 5,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
