@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:56:55.765Z",
+ "generatedAt": "2026-12-29T02:15:22.591Z",
  "timezone": "Australia/Melbourne",
  "events": [
   {
@@ -5478,18 +5478,6 @@
   },
   {
    "id": 457,
-   "title": "Faster Pussycat & Gilby Clarke - Sunset Strip Oz Rock Tour. Special Guests Heaven",
-   "start": "2027-02-26T08:00:00.000Z",
-   "price": 96.9,
-   "status": "onsale",
-   "url": "https://tickets.oztix.com.au/outlet/event/eb6c38fd-c965-4294-a035-f79de14ce74c",
-   "linkType": "tickets",
-   "venueId": "croxton",
-   "venue": "The Croxton Bandroom",
-   "suburb": "Thornbury"
-  },
-  {
-   "id": 458,
    "title": "Prannay Sastry",
    "start": "2027-02-26T09:00:00.000Z",
    "price": 35.3,
@@ -5501,7 +5489,7 @@
    "suburb": "Northcote"
   },
   {
-   "id": 459,
+   "id": 458,
    "title": "A. SWAYZE & THE GHOST",
    "start": "2027-02-26T09:00:00.000Z",
    "price": 23.5,
@@ -5513,7 +5501,7 @@
    "suburb": "Fitzroy"
   },
   {
-   "id": 460,
+   "id": 459,
    "title": "Georgia Gets By - Aotearoa & Australia Tour",
    "start": "2027-02-26T09:00:00.792Z",
    "price": 25,

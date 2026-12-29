@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-28T13:56:55.765Z",
+ "generatedAt": "2026-12-29T02:15:22.591Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 32,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 44,
+    "fetched": 32,
     "failed": [],
-    "ticketLinks": 41,
+    "ticketLinks": 31,
     "noEventData": [],
     "firstFetches": [
-     "200 https://thetotehotel.com/",
-     "200 (rendered) https://thetotehotel.com/",
-     "200 https://thetotehotel.oztix.com.au/"
+     "200 https://thetotehotel.oztix.com.au/",
+     "200 https://thetotehotel.oztix.com.au/Default.aspx?Event=256743",
+     "200 https://thetotehotel.oztix.com.au/Default.aspx?Event=257013"
     ]
    }
   },
@@ -153,18 +153,14 @@
    "id": "baropen",
    "name": "Bar Open",
    "count": 19,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 0,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": [
-     "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/e79cda11-5cb7-4a6d-8d17-370524d8a5a7"
-    ]
+    "firstFetches": []
    }
   },
   {
@@ -186,7 +182,7 @@
   {
    "id": "croxton",
    "name": "The Croxton Bandroom",
-   "count": 6,
+   "count": 5,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -320,24 +316,14 @@
    "id": "edi",
    "name": "Edinburgh Castle",
    "count": 29,
-   "keptFromLastRun": false,
-   "error": null,
+   "keptFromLastRun": true,
+   "error": "fetch failed",
    "debug": {
-    "fetched": 46,
-    "failed": [
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-2nd-feb-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027",
-     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-16th-feb-2027"
-    ],
+    "fetched": 0,
+    "failed": [],
     "ticketLinks": null,
     "noEventData": [],
-    "firstFetches": [
-     "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2026/12/27/david-knight-jdcwb",
-     "200 https://www.edinburghcastle.net.au/gig-guide/joey-rossin-j92et-rs8wh"
-    ]
+    "firstFetches": []
    }
   },
   {
