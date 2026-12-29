@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-29T02:15:22.591Z",
+ "generatedAt": "2026-12-29T13:20:10.723Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 22,
+   "count": 34,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 32,
+    "fetched": 45,
     "failed": [],
-    "ticketLinks": 31,
+    "ticketLinks": 42,
     "noEventData": [],
     "firstFetches": [
-     "200 https://thetotehotel.oztix.com.au/",
-     "200 https://thetotehotel.oztix.com.au/Default.aspx?Event=256743",
-     "200 https://thetotehotel.oztix.com.au/Default.aspx?Event=257013"
+     "200 https://thetotehotel.com/",
+     "200 (rendered) https://thetotehotel.com/",
+     "200 https://thetotehotel.oztix.com.au/"
     ]
    }
   },
@@ -48,9 +48,9 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 79,
+    "fetched": 77,
     "failed": [],
-    "ticketLinks": 76,
+    "ticketLinks": 74,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.theworkersclub.com.au/",
@@ -62,7 +62,7 @@
   {
    "id": "nsc",
    "name": "Northcote Social Club",
-   "count": 24,
+   "count": 25,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -98,7 +98,7 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 8,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -116,18 +116,18 @@
   {
    "id": "retreat",
    "name": "The Retreat Hotel",
-   "count": 65,
+   "count": 66,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 94,
+    "ticketLinks": 93,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/58fb12f3-f4a6-4a25-837c-2e0c71b3554a",
-     "200 https://tickets.oztix.com.au/outlet/event/e52aa1b2-939a-4be3-a78d-a8c6f05ee604"
+     "200 https://tickets.oztix.com.au/outlet/event/e52aa1b2-939a-4be3-a78d-a8c6f05ee604",
+     "200 https://tickets.oztix.com.au/outlet/event/84835f80-41b2-4d63-aa4d-7460b6aa9915"
     ]
    }
   },
@@ -152,15 +152,19 @@
   {
    "id": "baropen",
    "name": "Bar Open",
-   "count": 19,
-   "keptFromLastRun": true,
+   "count": 20,
+   "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 22,
     "failed": [],
-    "ticketLinks": 0,
+    "ticketLinks": 20,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 https://baropen.com.au/",
+     "200 (rendered) https://baropen.com.au/",
+     "200 https://baropen.oztix.com.au/outlet/event/67ba57ed-009c-4928-a5f0-d9e1f36bb048"
+    ]
    }
   },
   {
@@ -182,7 +186,7 @@
   {
    "id": "croxton",
    "name": "The Croxton Bandroom",
-   "count": 5,
+   "count": 6,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -214,18 +218,18 @@
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 8,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 11,
+    "fetched": 12,
     "failed": [],
-    "ticketLinks": 10,
+    "ticketLinks": 11,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=256148",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=253761"
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=257140",
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=256148"
     ]
    }
   },
@@ -297,7 +301,7 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 22,
+   "count": 23,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -316,14 +320,24 @@
    "id": "edi",
    "name": "Edinburgh Castle",
    "count": 29,
-   "keptFromLastRun": true,
-   "error": "fetch failed",
+   "keptFromLastRun": false,
+   "error": null,
    "debug": {
-    "fetched": 0,
-    "failed": [],
+    "fetched": 45,
+    "failed": [
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-2nd-feb-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-9th-feb-2027",
+     "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-16th-feb-2027"
+    ],
     "ticketLinks": null,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
+     "200 https://www.edinburghcastle.net.au/gig-guide/joey-rossin-j92et-rs8wh",
+     "200 https://www.edinburghcastle.net.au/gig-guide/2027/1/2/dan-dinnen-and-shorty"
+    ]
    }
   },
   {
@@ -432,18 +446,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 57,
+   "count": 58,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 74,
+    "fetched": 81,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/edinburgh-gardens-jazz-manouche",
-     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa-dab9c"
+     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa-dab9c",
+     "200 https://wesleyanne.com.au/events/rachel-clark-psp8t-hlwkw-s3h6k"
     ]
    }
   },
@@ -615,7 +629,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 2,
+   "count": 1,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -631,7 +645,7 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 19,
+   "count": 20,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
