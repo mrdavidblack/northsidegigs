@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T13:20:10.723Z",
+ "generatedAt": "2026-12-30T12:35:27.165Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 34,
+   "count": 35,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -98,13 +98,13 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 10,
+    "fetched": 11,
     "failed": [],
-    "ticketLinks": 9,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
@@ -163,7 +163,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/67ba57ed-009c-4928-a5f0-d9e1f36bb048"
+     "200 https://baropen.oztix.com.au/outlet/event/37506511-df58-4a37-a95e-43675e0e1cf2"
     ]
    }
   },
@@ -240,19 +240,19 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 41,
+    "fetched": 45,
     "failed": [
      "403 (alt) https://alternate.moshtix.com.au/v2/event/nye-day-party/203770",
      "403 https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n",
-     "403 https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
-     "403 (alt) https://alternate.moshtix.com.au/v2/event/ratfest-2027/203213"
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/i-hate-mondays-w-julian-fijma-nl/20404",
+     "403 https://www.moshtix.com.au/v2/event/i-hate-mondays-w-julian-fijma-nl/204047",
+     "403 (alt) https://alternate.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2n"
     ],
-    "ticketLinks": 10,
+    "ticketLinks": 11,
     "noEventData": [
      "https://www.moshtix.com.au/v2/event/nye-day-party/203770",
-     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill",
-     "https://www.moshtix.com.au/v2/event/ratfest-2027/203213"
+     "https://www.moshtix.com.au/v2/event/i-hate-mondays-w-julian-fijma-nl/204047",
+     "https://www.moshtix.com.au/v2/event/%E2%98%80%EF%B8%8F-sol-%E2%80%94-day2nite-feat-the-ill"
     ],
     "firstFetches": [
      "200 https://smithsthotel.com.au/gigs/",
@@ -301,11 +301,11 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 23,
+   "count": 25,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 24,
+    "fetched": 26,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -323,7 +323,7 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 45,
+    "fetched": 44,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
@@ -335,8 +335,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/joey-rossin-j92et-rs8wh",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2027/1/2/dan-dinnen-and-shorty"
+     "200 https://www.edinburghcastle.net.au/gig-guide/2027/1/2/dan-dinnen-and-shorty",
+     "200 https://www.edinburghcastle.net.au/gig-guide/jadepaw-aweb2-kynxc-aacf9-tzglm-gtwws"
     ]
    }
   },
@@ -377,11 +377,11 @@
   {
    "id": "brunswickgreen",
    "name": "Brunswick Green",
-   "count": 6,
+   "count": 7,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 7,
+    "fetched": 8,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -450,14 +450,14 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 81,
+    "fetched": 80,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/ania-reynolds-oct-cslj8-pcxxa-dab9c",
-     "200 https://wesleyanne.com.au/events/rachel-clark-psp8t-hlwkw-s3h6k"
+     "200 https://wesleyanne.com.au/events/rachel-clark-psp8t-hlwkw-s3h6k",
+     "200 https://wesleyanne.com.au/events/sonia-serinjan2027"
     ]
    }
   },
