@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-30T12:35:27.165Z",
+ "generatedAt": "2026-12-31T00:23:43.807Z",
  "venues": [
   {
    "id": "tote",
    "name": "The Tote",
-   "count": 35,
+   "count": 25,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 45,
+    "fetched": 35,
     "failed": [],
-    "ticketLinks": 42,
+    "ticketLinks": 32,
     "noEventData": [],
     "firstFetches": [
      "200 https://thetotehotel.com/",
@@ -80,18 +80,18 @@
   {
    "id": "evelyn",
    "name": "The Evelyn",
-   "count": 23,
+   "count": 22,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 54,
+    "fetched": 52,
     "failed": [],
-    "ticketLinks": 26,
+    "ticketLinks": 25,
     "noEventData": [],
     "firstFetches": [
      "200 https://evelynhotel.com.au/events",
      "200 (rendered) https://evelynhotel.com.au/events",
-     "200 https://evelynhotel.com.au/events/event-254676"
+     "200 https://evelynhotel.com.au/events/event-251451"
     ]
    }
   },
@@ -122,12 +122,12 @@
    "debug": {
     "fetched": 81,
     "failed": [],
-    "ticketLinks": 93,
+    "ticketLinks": 92,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://retreathotelbrunswick.com.au/events",
-     "200 https://tickets.oztix.com.au/outlet/event/e52aa1b2-939a-4be3-a78d-a8c6f05ee604",
-     "200 https://tickets.oztix.com.au/outlet/event/84835f80-41b2-4d63-aa4d-7460b6aa9915"
+     "200 https://tickets.oztix.com.au/outlet/event/84835f80-41b2-4d63-aa4d-7460b6aa9915",
+     "200 https://tickets.oztix.com.au/outlet/event/86210c03-5bcd-4ec3-8d23-14567702c522"
     ]
    }
   },
@@ -153,17 +153,16 @@
    "id": "baropen",
    "name": "Bar Open",
    "count": 20,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 2,
     "failed": [],
-    "ticketLinks": 20,
+    "ticketLinks": 0,
     "noEventData": [],
     "firstFetches": [
      "200 https://baropen.com.au/",
-     "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/37506511-df58-4a37-a95e-43675e0e1cf2"
+     "200 (rendered) https://baropen.com.au/"
     ]
    }
   },
@@ -208,11 +207,13 @@
    "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 0,
+    "fetched": 1,
     "failed": [],
     "ticketLinks": 0,
     "noEventData": [],
-    "firstFetches": []
+    "firstFetches": [
+     "200 (rendered) https://thebergy.com.au/index.php/live-music-brunswick/"
+    ]
    }
   },
   {
@@ -498,7 +499,7 @@
   {
    "id": "creature",
    "name": "Creature Bar",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -629,7 +630,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 1,
+   "count": 0,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -646,25 +647,23 @@
    "id": "shotkickers",
    "name": "Shotkickers",
    "count": 20,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
-    "fetched": 23,
+    "fetched": 1,
     "failed": [],
-    "ticketLinks": 22,
+    "ticketLinks": 0,
     "noEventData": [],
     "firstFetches": [
-     "200 (rendered) https://www.shotkickers.com/gigs",
-     "200 https://tickets.oztix.com.au/outlet/event/283d34c7-5395-410c-b685-249010e5ce06",
-     "200 https://tickets.oztix.com.au/outlet/event/bc8abfb8-ad47-41d5-8a78-cfba40bcb2e3"
+     "200 (rendered) https://www.shotkickers.com/gigs"
     ]
    }
   },
   {
    "id": "thornburylocal",
    "name": "Thornbury Local",
-   "count": 11,
-   "keptFromLastRun": false,
+   "count": 10,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
     "fetched": 1,
