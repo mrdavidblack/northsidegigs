@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:09:20.355Z",
+ "generatedAt": "2027-01-01T13:26:42.701Z",
  "venues": [
   {
    "id": "tote",
@@ -163,7 +163,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/7078fd1b-d90d-45b1-81f5-a7a103cc6b8a"
+     "200 https://baropen.oztix.com.au/outlet/event/2a2078b0-1c31-4470-bcc4-d4fbd4deab12"
     ]
    }
   },
@@ -218,18 +218,18 @@
   {
    "id": "lastchance",
    "name": "The Last Chance",
-   "count": 10,
+   "count": 9,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 12,
+    "fetched": 11,
     "failed": [],
-    "ticketLinks": 11,
+    "ticketLinks": 10,
     "noEventData": [],
     "firstFetches": [
      "200 https://thelastchance.oztix.com.au/",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=257140",
-     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=256148"
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=256148",
+     "200 https://thelastchance.oztix.com.au/Default.aspx?Event=253761"
     ]
    }
   },
@@ -264,7 +264,7 @@
   {
    "id": "howler",
    "name": "Howler",
-   "count": 11,
+   "count": 10,
    "keptFromLastRun": true,
    "error": null,
    "debug": {
@@ -301,11 +301,11 @@
   {
    "id": "nighthawks",
    "name": "Nighthawks",
-   "count": 25,
+   "count": 27,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 26,
+    "fetched": 28,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
@@ -613,7 +613,7 @@
   {
    "id": "tramway",
    "name": "Tramway Hotel",
-   "count": 0,
+   "count": 1,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -629,7 +629,7 @@
   {
    "id": "drunkenpoet",
    "name": "The Drunken Poet",
-   "count": 42,
+   "count": 41,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
