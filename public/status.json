@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:31:52.667Z",
+ "generatedAt": "2027-01-02T11:58:47.125Z",
  "venues": [
   {
    "id": "tote",
@@ -98,13 +98,13 @@
   {
    "id": "curtin",
    "name": "John Curtin Hotel",
-   "count": 10,
+   "count": 11,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 11,
+    "fetched": 12,
     "failed": [],
-    "ticketLinks": 10,
+    "ticketLinks": 11,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.johncurtinhotel.com/gigs",
@@ -163,7 +163,7 @@
     "firstFetches": [
      "200 https://baropen.com.au/",
      "200 (rendered) https://baropen.com.au/",
-     "200 https://baropen.oztix.com.au/outlet/event/2a2078b0-1c31-4470-bcc4-d4fbd4deab12"
+     "200 https://baropen.oztix.com.au/outlet/event/e6c6a9f9-ca73-4a0d-b2c9-7e4bd9ed2b27"
     ]
    }
   },
@@ -319,11 +319,11 @@
   {
    "id": "edi",
    "name": "Edinburgh Castle",
-   "count": 29,
+   "count": 28,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 44,
+    "fetched": 43,
     "failed": [
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-19th-jan-2027",
      "404 https://events.humanitix.com/edinburgh-castle-open-mic-night-26th-jan-2027",
@@ -335,8 +335,8 @@
     "noEventData": [],
     "firstFetches": [
      "200 https://www.edinburghcastle.net.au/gig-guide?format=json",
-     "200 https://www.edinburghcastle.net.au/gig-guide/2027/1/2/dan-dinnen-and-shorty",
-     "200 https://www.edinburghcastle.net.au/gig-guide/jadepaw-aweb2-kynxc-aacf9-tzglm-gtwws"
+     "200 https://www.edinburghcastle.net.au/gig-guide/jadepaw-aweb2-kynxc-aacf9-tzglm-gtwws",
+     "200 https://www.edinburghcastle.net.au/gig-guide/tony-yangapril-lpw35-ynrsr"
     ]
    }
   },
@@ -362,7 +362,7 @@
    "id": "punters",
    "name": "Punters Club",
    "count": 1,
-   "keptFromLastRun": false,
+   "keptFromLastRun": true,
    "error": null,
    "debug": {
     "fetched": 1,
@@ -446,18 +446,18 @@
   {
    "id": "wesleyanne",
    "name": "Wesley Anne",
-   "count": 59,
+   "count": 58,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 80,
+    "fetched": 79,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://wesleyanne.com.au/events?format=json",
-     "200 https://wesleyanne.com.au/events/rachel-clark-psp8t-hlwkw-s3h6k",
-     "200 https://wesleyanne.com.au/events/sonia-serinjan2027"
+     "200 https://wesleyanne.com.au/events/sonia-serinjan2027",
+     "200 https://wesleyanne.com.au/events/pzxtd4j9ds8zd6n-r7kgf-y4n3x-bwpnz-wrggm-rryk3-l3mmx-7hh3l"
     ]
    }
   },
@@ -498,7 +498,7 @@
   {
    "id": "creature",
    "name": "Creature Bar",
-   "count": 9,
+   "count": 10,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
@@ -546,12 +546,13 @@
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 2,
+    "fetched": 3,
     "failed": [],
     "ticketLinks": null,
     "noEventData": [],
     "firstFetches": [
      "200 https://www.uptownjazzcafe.com/jan.php",
+     "200 https://www.uptownjazzcafe.com/feb.php",
      "200 https://www.uptownjazzcafe.com/mar.php"
     ]
    }
@@ -644,13 +645,13 @@
   {
    "id": "shotkickers",
    "name": "Shotkickers",
-   "count": 19,
+   "count": 24,
    "keptFromLastRun": false,
    "error": null,
    "debug": {
-    "fetched": 22,
+    "fetched": 29,
     "failed": [],
-    "ticketLinks": 21,
+    "ticketLinks": 28,
     "noEventData": [],
     "firstFetches": [
      "200 (rendered) https://www.shotkickers.com/gigs",
